@@ -1,0 +1,41 @@
+{
+  "slug": "mahamrityunjaya-mantra-meaning-rigveda-tryambakam",
+  "articleFile": "lib/mahamrityunjaya-mantra-article.ts",
+  "images": [
+    {
+      "role": "featured",
+      "file": "tryambakam-light.svg",
+      "alt": "Three shafts of golden light over a sacred mountain and a central flame symbolizing Tryambaka Rudra",
+      "caption": "Original symbolic illustration of the Vedic Tryambakam prayer.",
+      "prompt": "Create an elegant original 16:9 SVG editorial illustration for the Mahamrityunjaya Mantra. Three restrained golden shafts of light converge near a solitary glowing flame before a dark blue mountain at dawn, symbolizing the three-eyed Rudra without imagining a canonical murti. Beautiful solemn atmosphere, no text, watermark, scripts or external assets.",
+      "source": "original-svg"
+    },
+    {
+      "role": "inline",
+      "file": "sanskrit-syllables-light.svg",
+      "sectionHeading": "What is the original Sanskrit mantra?",
+      "alt": "Three concentric circles of warm light above a resting manuscript and ritual flame, symbolizing careful Vedic recitation",
+      "caption": "A conceptual image for reading the received Sanskrit text; not a manuscript facsimile.",
+      "prompt": "Create original wide SVG symbolic illustration of a closed sacred manuscript resting near a lamp, three concentric circles of sound or light above, elegant brown and gold palette, without fabricated letters, Sanskrit glyphs or fake archival claims. Reverent image for the Rigveda Tryambakam prayer, script-free and locally hosted.",
+      "source": "original-svg"
+    },
+    {
+      "role": "inline",
+      "file": "fruit-and-stem.svg",
+      "sectionHeading": "Why does the mantra compare liberation to a ripe fruit?",
+      "alt": "A ripe golden gourd separating gently from its stem under a soft twilight sky, illustrating urvarukam iva",
+      "caption": "The mantra uses the natural release of a ripe fruit as its image for liberation.",
+      "prompt": "Original wide SVG teaching diagram with a beautiful recognizable ripe golden gourd gently separating from a slender green vine at dusk. Emphasize the small gap at the stalk, botanical symbolism grounded in urvarukam iva of Rigveda 7.59.12, no text labels, no gods or weapons invented, no scripts or external assets.",
+      "source": "original-svg"
+    },
+    {
+      "role": "inline",
+      "file": "shiva-triple-light.svg",
+      "sectionHeading": "How does the mantra address the fear of death?",
+      "alt": "Three gentle rays converge over a sacred mountain horizon with a steady central flame",
+      "caption": "Original symbolic illustration of Tryambaka, the three-eyed Lord, without depicting a canonical murti.",
+      "prompt": "Original 16:9 artful SVG symbolic scene of three beams of sacred golden light gathering above a still flame in a mountain cave, open indigo sky beyond. Grounded in three-eyed Rudra devotional understanding and the Mahamrityunjaya prayer; no literal deity reconstruction, anatomy, scripts or text. Calm, reverent and luminous.",
+      "source": "original-svg"
+    }
+  ]
+}
