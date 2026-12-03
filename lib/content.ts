@@ -44,6 +44,10 @@ import {gita635Article} from './gita-635-article';
 import {vibhishanaSharanagatiArticle} from './vibhishana-sharanagati-article';
 import {damodaraLilaArticle} from './damodara-lila-article';
 
+import {mahishasuramardiniArticle} from './mahishasuramardini-article';
+import {annapurnaDeviArticle} from './annapurna-devi-article';
+import {mahamrityunjayaMantraArticle} from './mahamrityunjaya-mantra-article';
+
 const originalArticles:Article[]=[
   {slug:'why-rudranaada-exists',title:'Why We Sing the Old Stories',dek:'Because a story remembered only as information grows distant. A story sung can enter the breath.',description:'Why RudraNāda brings music, story and reflection together around India’s epic and devotional traditions.',publishedAt:'2026-09-21',readingMinutes:5,category:'RudraNāda',author:'Pratap Sharma',tags:['RudraNāda','Indian epics','devotional music'],body:[
     {paragraphs:['The stories of Krishna, Rama, Shiva, Devi and Hanuman have never lived only in books. They have travelled through recitation, song, temple courtyards, family memory, festivals, theatre, argument and prayer. Every generation has received them through a living voice.','RudraNāda began with a simple feeling: music can make an old story suddenly feel present. A line enters the ear, an image stays behind, and a question begins. Who was Karna before the battlefield? Why did Arjuna lower his bow? What does Kali destroy? Why does Hanuman’s strength always bend toward service?']},
@@ -66,7 +70,7 @@ const originalArticles:Article[]=[
   ],relatedLinks:[{label:'Explore Guru Bodha',href:'/guru'}]}
 ];
 
-export const articles:Article[]=[gita635Article,vibhishanaSharanagatiArticle,damodaraLilaArticle,hanumanOceanEncountersArticle,gita247Article,ganeshaVighneshwaraArticle,gajendraMokshaArticle,kanakadharaArticle,bhajaGovindamArticle,rasaLilaArticle,dakshinamurtiArticle,neelkanthaArticle,adiShankaracharyaArticle,narasimhaPillarArticle,vishvarupaArticle,hanumanForgotPowersArticle,...researchArticles.filter(article=>article.category!=='Festivals'),...originalArticles];
+export const articles:Article[]=[mahishasuramardiniArticle,annapurnaDeviArticle,mahamrityunjayaMantraArticle,gita635Article,vibhishanaSharanagatiArticle,damodaraLilaArticle,hanumanOceanEncountersArticle,gita247Article,ganeshaVighneshwaraArticle,gajendraMokshaArticle,kanakadharaArticle,bhajaGovindamArticle,rasaLilaArticle,dakshinamurtiArticle,neelkanthaArticle,adiShankaracharyaArticle,narasimhaPillarArticle,vishvarupaArticle,hanumanForgotPowersArticle,...researchArticles.filter(article=>article.category!=='Festivals'),...originalArticles];
 
 export const deityHubs=[
   {slug:'krishna',name:'Krishna',description:'Friend, charioteer, teacher and the divine presence at the heart of the Bhagavad Gita.'},
