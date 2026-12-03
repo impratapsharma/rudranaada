@@ -1,0 +1,32 @@
+{
+  "slug": "mahishasuramardini-devi-mahatmya-story-meaning",
+  "articleFile": "lib/mahishasuramardini-article.ts",
+  "images": [
+    {
+      "role": "featured",
+      "file": "mahishasuramardini-radiance.svg",
+      "alt": "A luminous lotus and golden Devi radiance rising over a lion-shaped mountain ridge beneath an indigo sky",
+      "caption": "Original symbolic RudraNāda illustration inspired by the protective radiance of Devi Mahatmya.",
+      "prompt": "A reverent, self-contained original 16:9 SVG symbolic illustration inspired by Devi Mahatmya chapter 2. A brilliant golden lotus and divine radiance appear above dark mountain silhouettes, with a dignified lion-shaped ridge. Do not invent an anatomical portrait, sacred hand gestures or weapons. Indigo, vermilion and warm gold, luminous painterly shapes, no typography.",
+      "source": "original-svg"
+    },
+    {
+      "role": "inline",
+      "file": "devi-radiance-and-lotus.svg",
+      "sectionHeading": "In which scripture is Mahishasuramardini’s story told?",
+      "alt": "Radiant lotus amid converging golden streams representing the devas gathering before the Divine Mother",
+      "caption": "Symbolic illustration of the radiance described in Devi Mahatmya, chapter 2.",
+      "prompt": "Original source-faithful horizontal SVG educational illustration of Devi Mahatmya chapter 2. Distinct golden streams of divine light converge upon a central lotus, with no invented divine figures. Beautiful atmospheric gradients, gold particles, deep blue background, restrained temple architectural framing, exact image as a locally stored SVG, no external resources or text.",
+      "source": "original-svg"
+    },
+    {
+      "role": "inline",
+      "file": "lion-and-buffalo-symbols.svg",
+      "sectionHeading": "How does Mahishasura confront the Goddess?",
+      "alt": "Golden lion on a ridge opposite a dark buffalo silhouette beneath the rising light of Devi",
+      "caption": "An original symbolic composition for the final confrontation in Devi Mahatmya, chapter 3.",
+      "prompt": "Original wide SVG symbolic illustration of Devi Mahatmya chapter 3, placing a noble lion profile on a golden ridge on one side and the silhouette of a dark buffalo in the distant valley, separated by rays of sunrise. Avoid literal battle reconstruction, anatomical deity depictions, speculative weapons or extra arms. Reverent gold and amber palette, no text.",
+      "source": "original-svg"
+    }
+  ]
+}
