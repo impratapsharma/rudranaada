@@ -1,19 +1,39 @@
-# RudraNāda editorial recovery queue — 3 December 2026
+# RudraNāda publishing ledger and editorial backlog
 
-## Verified publication deficit
-The recurring job ran November 29, December 1 and December 3 without producing any new live article. The 28 November release shipped three earlier recovered manuscripts; count those once only. Exactly three subsequent publishing slots require recovery.
+Last updated: 2026-12-03 IST.
 
-## Three completed candidates (draft branch)
-- Mahishasuramardini — `mahishasuramardini-devi-mahatmya-story-meaning`. Primary: Devi Mahatmya 2–4; Śṛṅgeri Sharannavaratri and the 2016 Chamundeshwari discourse. Article, original featured SVG and two inline SVGs, visual manifest. Editorial review: source distinction checked, especially 10.5 belonging to Shumbha, not Mahishasura. Next: preview build, publish, production checks.
-- Annapurna Devi — `annapurna-devi-stotram-meaning-food-wisdom`. Primary: Annapurna Stotram in Kanchi's published text; Śṛṅgeri Tattvaloka and Annapoorna alankara at Śṛṅgeri. Article, original featured SVG and two inline SVGs, visual manifest. Editorial review: separate traditional Shiva story from exact hymn, avoid unverified verse count. Next: preview build, publish, production checks.
-- Mahamrityunjaya Mantra — `mahamrityunjaya-mantra-meaning-rigveda-tryambakam`. Primary: Rigveda 7.59.12; Śṛṅgeri Tattvaloka and New Delhi branch's worship records. Article, original featured SVG and three inline SVGs, visual manifest. Editorial review: Vedic text vs later ritual prefaces and health claims separated. Next: preview build, publish, production checks.
+## Recovery completed on 2026-12-03
 
-## Publishing rules
-Do not call a slot successful on a scheduled-task completion, git push, or Vercel READY alone. Verify the production H1, metadata, canonical, 7 FAQ, real 16:9 featured image, 2+ in-body images (HTTP 200 and image MIME), sitemap and internal links. Log a release only once the final URL passes. Restart from this queue rather than redoing topic research.
+Three missed publication slots (29 November, 1 December, 3 December) were recovered with new articles published on the actual date, with production URLs verified. Release commit: c44dddb8b39a2bddc8a0e934cd6c6d467d41817c. Vercel production deployment: dpl_Cr4NNimeDdDE8NUfxMh3YF1dQZW9, READY.
 
-## Future backlog seeds (not yet manuscripts)
-1. Bhagavad Gita 12.13–14, qualities of a devotee — compare Śṛṅgeri Gita exposition and Śankara's commentary; avoid 2.47 and 6.35 overlap.
-2. The story of Dhruva and the meaning of his tapas — Bhāgavata fourth skandha, check Śṛṅgeri teachings before manuscript.
-3. Vishnu Sahasranama origin in Anushasana Parva — avoid cannibalization with existing stotra translation hub, focus on Bhishma-Yudhishthira dialogue.
+| Live article | Status | Visuals |
+| --- | --- | --- |
+| /articles/mahishasuramardini-devi-mahatmya-story-meaning | LIVE, verified, 7 FAQs | 1 hero + 2 inline SVG |
+| /articles/annapurna-devi-stotram-meaning-food-wisdom | LIVE, verified, 7 FAQs | 1 hero + 2 inline SVG |
+| /articles/mahamrityunjaya-mantra-meaning-rigveda-tryambakam | LIVE, verified, 7 FAQs | 1 hero + 3 inline SVG |
 
-Maintain three ready drafts on this branch after release, not three empty topics.
+These are ALREADY PUBLISHED. Do not select them again as candidates. Their draft manuscripts remain in git history. All 10 images returned HTTP 200 image/svg+xml on the production host; pages, social previews, sitemap, article listing and RSS included these articles.
+
+The 28 November recovery already published three DIFFERENT articles (Gita 6.35, Vibhishana Sharanagati and Damodara Lila). Do not count them again or backdate.
+
+## Queue for next scheduled article slots: RESEARCH REQUIRED
+
+No additional fully prepared manuscripts currently exist after today's recovery. Do not falsely describe topic seeds as ready drafts.
+
+1. Bhagavad Gita 12.13–14, qualities of a devotee. Separate from published 2.47 and 6.35. Verify Sringeri and classical commentaries first.
+2. Dhruva's tapas and Vishnu's blessing. Primary Bhagavata Purana book 4, check the exact chapter and Sringeri material before writing.
+3. Bhishma's Vishnu Sahasranama teaching to Yudhishthira in Mahabharata Anushasana Parva. Different intent from RudraNāda's existing full stotra translation page. Verify Sringeri's Sahasranama teaching.
+
+For each future candidate save the ENTIRE 1,800–2,800-word researched manuscript and verified Sanskrit/source notes, seven FAQs, unique SEO title/slug, actual 1280x720 hero SVG or approved WebP, two or more actual inline images and manifest into the dedicated editorial-backlog branch. Only call the candidate READY after preview build and image checks pass.
+
+## Publishing definition of DONE
+- source-first scripture and devotional review passed
+- real hero plus 2+ distinct inline assets and unique alt text
+- build and image checks passed
+- main publication index updated
+- deployment for exact commit is READY
+- production page and image paths HTTP 200; H1/title/description/canonical/FAQ/author/references/internal links/index/RSS/sitemap and OG/Twitter media verified
+- report exact live URL with actual date, no invented asynchronous completion
+
+## Scheduled task failure diagnosis
+The automation for Dec 3 ran ~53 seconds and returned 'Publishing slot missed' but recorded its run as completed. This is NOT publication success. Its previous 15,458-character prompt included stale one-time overrides and lacked a durable executable draft queue. The prompt was shortened on Dec 3 to prioritize execution, reuse backlog and image production. Environment selection remains inherited, not explicitly Work; task prompts cannot force a model/mode. If this prevents execution, report the specific capability missing and preserve progress rather than running audit-only.
