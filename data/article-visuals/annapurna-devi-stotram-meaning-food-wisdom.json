@@ -1,0 +1,32 @@
+{
+  "slug": "annapurna-devi-stotram-meaning-food-wisdom",
+  "articleFile": "lib/annapurna-devi-article.ts",
+  "images": [
+    {
+      "role": "featured",
+      "file": "annapurna-offering-bowl.svg",
+      "alt": "A luminous brass food bowl surrounded by grain stalks and soft Kashi temple silhouettes at sunrise",
+      "caption": "Original symbolic illustration of the Divine Mother's gift of nourishment.",
+      "prompt": "Create an original reverent SVG 16:9 illustration of Annapurna's generosity without a speculative goddess portrait. A luminous brass vessel filled with rice rests in a temple courtyard, golden stalks of grain and softly illuminated Kashi ghats in the background. Deep indigo to saffron atmospheric gradients, precise architectural motifs, no scripts, no text, no external resources.",
+      "source": "original-svg"
+    },
+    {
+      "role": "inline",
+      "file": "kashi-river-temple.svg",
+      "sectionHeading": "Why is Annapurna associated with Kashi and Lord Shiva?",
+      "alt": "A symbolic Kashi riverside shrine in warm lamplight with an offering vessel in the foreground",
+      "caption": "An original artistic evocation of Kashi's Annapurneshwari and Vishwanatha tradition, not a documentary temple portrait.",
+      "prompt": "Original rich wide SVG editorial illustration of the sacred Kashi riverfront at golden hour, with stepped temple silhouettes and an offering bowl in foreground. Atmospheric Ganga water, distinct Indian temple spires, glowing lamps, no attempt at an exact existing shrine photograph, no text, script, or external link.",
+      "source": "original-svg"
+    },
+    {
+      "role": "inline",
+      "file": "food-and-wisdom-lamp.svg",
+      "sectionHeading": "Why does the hymn ask for knowledge and dispassion?",
+      "alt": "An earthen grain bowl and an oil lamp illuminated by a shared circle of golden light",
+      "caption": "Symbolic illustration of the hymn's prayer for nourishment, jnana and vairagya.",
+      "prompt": "Create an original reverent wide SVG educational symbolic image of the spiritual meaning of Annapurna Stotram. A modest grain bowl and a small steady oil lamp share one golden halo, representing physical food and spiritual wisdom without words. Rich terracotta, indigo and golden gradients, precise recognizable objects, no speculative deity iconography, text, watermark or external resources.",
+      "source": "original-svg"
+    }
+  ]
+}
