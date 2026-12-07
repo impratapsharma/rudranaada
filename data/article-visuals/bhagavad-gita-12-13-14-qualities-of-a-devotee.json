@@ -1,0 +1,32 @@
+{
+  "slug": "bhagavad-gita-12-13-14-qualities-of-a-devotee",
+  "articleFile": "lib/gita-1213-14-article.ts",
+  "images": [
+    {
+      "role": "featured",
+      "file": "lotus.svg",
+      "alt": "A golden lotus surrounded by a calm luminous halo, with balanced arcs on an indigo field",
+      "caption": "Symbolic illustration of the steady, compassionate devotee described in Gita 12.13–14.",
+      "prompt": "Original symbolic 16:9 locally rendered SVG: A golden lotus surrounded by a calm luminous halo, with balanced arcs on an indigo field. No externally hosted elements.",
+      "source": "original-svg"
+    },
+    {
+      "role": "inline",
+      "file": "triad.svg",
+      "sectionHeading": "Adveshta, maitra and karuna: three dimensions of kindness",
+      "alt": "Three linked luminous circles illustrating non-hatred, friendship and compassion",
+      "caption": "The three opening qualities are related, but each adds a distinct dimension of conduct.",
+      "prompt": "Original symbolic 16:9 locally rendered SVG: Three linked luminous circles illustrating non-hatred, friendship and compassion. No externally hosted elements.",
+      "source": "original-svg"
+    },
+    {
+      "role": "inline",
+      "file": "converge.svg",
+      "sectionHeading": "What does it mean to offer mind and intellect to Krishna?",
+      "alt": "Two golden paths converge on a lotus representing the offering of mind and intellect",
+      "caption": "Conceptual illustration of mayyarpita-mano-buddhi, not a literal depiction of Krishna.",
+      "prompt": "Original symbolic 16:9 locally rendered SVG: Two golden paths converge on a lotus representing the offering of mind and intellect. No externally hosted elements.",
+      "source": "original-svg"
+    }
+  ]
+}

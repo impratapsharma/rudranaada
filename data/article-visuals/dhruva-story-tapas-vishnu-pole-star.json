@@ -1,0 +1,32 @@
+{
+  "slug": "dhruva-story-tapas-vishnu-pole-star",
+  "articleFile": "lib/dhruva-tapas-article.ts",
+  "images": [
+    {
+      "role": "featured",
+      "file": "star.svg",
+      "alt": "A single luminous star above a deep forest and a winding river under an indigo night sky",
+      "caption": "Symbolic original artwork inspired by Dhruva's journey from Madhuvana to his celestial abode.",
+      "prompt": "Original symbolic 16:9 locally rendered SVG: A single luminous star above a deep forest and a winding river under an indigo night sky. No externally hosted elements.",
+      "source": "original-svg"
+    },
+    {
+      "role": "inline",
+      "file": "conch.svg",
+      "sectionHeading": "Vishnu's darshan and the touch of the shankha",
+      "alt": "A golden conch and lotus surrounded by a luminous halo against a forest silhouette",
+      "caption": "The shankha recalls the act of grace narrated in Bhagavata Purana 4.9.",
+      "prompt": "Original symbolic 16:9 locally rendered SVG: A golden conch and lotus surrounded by a luminous halo against a forest silhouette. No externally hosted elements.",
+      "source": "original-svg"
+    },
+    {
+      "role": "inline",
+      "file": "orbit.svg",
+      "sectionHeading": "What is Dhruvaloka and why is Dhruva associated with the pole star?",
+      "alt": "Concentric celestial arcs surround a bright central star in a symbolic cosmological diagram",
+      "caption": "A conceptual visualization of the Puranic fixed centre, not an astronomical chart.",
+      "prompt": "Original symbolic 16:9 locally rendered SVG: Concentric celestial arcs surround a bright central star in a symbolic cosmological diagram. No externally hosted elements.",
+      "source": "original-svg"
+    }
+  ]
+}

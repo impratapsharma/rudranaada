@@ -1,0 +1,32 @@
+{
+  "slug": "vishnu-sahasranama-origin-bhishma-yudhishthira",
+  "articleFile": "lib/vishnu-sahasranama-origin-article.ts",
+  "images": [
+    {
+      "role": "featured",
+      "file": "manuscript.svg",
+      "alt": "An open palm-leaf manuscript with a golden lotus and luminous concentric halo in a temple-like space",
+      "caption": "Original symbolic artwork honouring the transmission of Vishnu Sahasranama.",
+      "prompt": "Original symbolic 16:9 locally rendered SVG: An open palm-leaf manuscript with a golden lotus and luminous concentric halo in a temple-like space. No externally hosted elements.",
+      "source": "original-svg"
+    },
+    {
+      "role": "inline",
+      "file": "six.svg",
+      "sectionHeading": "Yudhishthira's six questions in Sanskrit",
+      "alt": "Six golden nodes around a central lotus representing the questions about the highest refuge",
+      "caption": "A conceptual diagram of the six questions, not a depiction of a historical scene.",
+      "prompt": "Original symbolic 16:9 locally rendered SVG: Six golden nodes around a central lotus representing the questions about the highest refuge. No externally hosted elements.",
+      "source": "original-svg"
+    },
+    {
+      "role": "inline",
+      "file": "sequence.svg",
+      "sectionHeading": "Purva peethika, stotra and phalashruti",
+      "alt": "Three illuminated manuscript panels linked by golden lines showing the sequence of the devotional text",
+      "caption": "The epic dialogue, names and concluding fruit statements form the core sequence; liturgical additions vary.",
+      "prompt": "Original symbolic 16:9 locally rendered SVG: Three illuminated manuscript panels linked by golden lines showing the sequence of the devotional text. No externally hosted elements.",
+      "source": "original-svg"
+    }
+  ]
+}
