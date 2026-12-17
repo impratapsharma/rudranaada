@@ -1,0 +1,32 @@
+{
+  "slug": "bhagavad-gita-18-66-sarva-dharman-parityajya-meaning",
+  "articleFile": "lib/gita-1866-article.ts",
+  "images": [
+    {
+      "role": "featured",
+      "file": "refuge.svg",
+      "alt": "Golden chariot wheel under a luminous shelter against an indigo sky",
+      "caption": "A symbolic illustration of Krishna’s battlefield teaching and promise of refuge.",
+      "prompt": "Original symbolic 16:9 SVG: Golden chariot wheel under a luminous shelter against an indigo sky. No externally hosted elements.",
+      "source": "original-svg"
+    },
+    {
+      "role": "inline",
+      "file": "paths.svg",
+      "sectionHeading": "How Śaṅkara and Rāmānuja understand relinquishment",
+      "alt": "Two distinct luminous paths approach a central golden light",
+      "caption": "Two interpretive traditions are shown symbolically, without equating their doctrines.",
+      "prompt": "Original symbolic 16:9 SVG: Two distinct luminous paths approach a central golden light. No externally hosted elements.",
+      "source": "original-svg"
+    },
+    {
+      "role": "inline",
+      "file": "bow.svg",
+      "sectionHeading": "Why Arjuna resolves to act",
+      "alt": "A stylized golden bow beside a rising sun over a dark horizon",
+      "caption": "Arjuna’s renewed resolve is the narrative response to the instruction.",
+      "prompt": "Original symbolic 16:9 SVG: A stylized golden bow beside a rising sun over a dark horizon. No externally hosted elements.",
+      "source": "original-svg"
+    }
+  ]
+}
