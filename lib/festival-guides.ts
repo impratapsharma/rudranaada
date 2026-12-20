@@ -3,6 +3,7 @@ import {diwaliArticles} from './diwali-articles';
 import {researchArticles} from './research-articles';
 import {coreFestivalGuidesA} from './festival-guides-core-a';
 import {coreFestivalGuidesB} from './festival-guides-core-b';
+import {vaikunthaEkadashiArticle} from './vaikuntha-ekadashi-article';
 
 const evergreenSlugByLegacy:Record<string,string>={
   'diwali-2026-date-meaning-five-days-stories':'diwali',
@@ -36,6 +37,7 @@ const migrateLinks=(article:Article):Article=>({
 const navratri=researchArticles.find(article=>article.slug==='navratri-2026-nine-forms-of-durga');
 
 export const festivalGuides:Article[]=[
+  vaikunthaEkadashiArticle,
   ...coreFestivalGuidesA,
   ...coreFestivalGuidesB,
   ...diwaliArticles.map(migrateLinks),

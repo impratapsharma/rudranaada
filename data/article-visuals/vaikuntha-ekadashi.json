@@ -1,0 +1,32 @@
+{
+  "slug": "vaikuntha-ekadashi",
+  "articleFile": "lib/vaikuntha-ekadashi-article.ts",
+  "images": [
+    {
+      "role": "featured",
+      "file": "vaikuntha-dwaram.webp",
+      "prompt": "Cinematic realistic editorial illustration of a South Indian granite temple gateway with oil lamps at dawn and distant devotees walking toward it, representing the devotional significance of Vaikuntha Dwaram. Respectful and restrained, no identifying claim.",
+      "src": "/images/articles/vaikuntha-ekadashi/vaikuntha-dwaram.webp",
+      "alt": "A stone South Indian temple gateway illuminated by rows of oil lamps before sunrise",
+      "caption": "The Vaikuntha gateway expresses a living devotional tradition. Conceptual illustration, not a photograph of a particular temple."
+    },
+    {
+      "role": "inline",
+      "file": "krishna-arjuna.webp",
+      "sectionHeading": "Why Gita Jayanti falls on this Ekadashi",
+      "prompt": "Devotional depiction of Krishna as charioteer teaching Arjuna, traditional iconography, lowered bow, quiet attentive expression, dawn mist at Kurukshetra, editorial cinematic realism and respectful composure.",
+      "src": "/images/articles/vaikuntha-ekadashi/krishna-arjuna.webp",
+      "alt": "Devotional illustration of Krishna teaching a listening Arjuna beside his chariot on Kurukshetra",
+      "caption": "Gita Jayanti remembers the dialogue of Sri Krishna and Arjuna. Artistic interpretation."
+    },
+    {
+      "role": "inline",
+      "file": "home-puja.webp",
+      "sectionHeading": "How to observe Vaikuntha Ekadashi at home",
+      "prompt": "A quiet domestic Vishnu puja with brass diya, tulasi, flowers and a small scripture book in soft natural daylight; restrained documentary-style devotional illustration, no text or watermark.",
+      "src": "/images/articles/vaikuntha-ekadashi/home-puja.webp",
+      "alt": "An oil lamp, tulasi leaves, flowers and scripture arranged for a quiet Vishnu puja",
+      "caption": "A simple home observance can focus on remembrance, study and devotion."
+    }
+  ]
+}

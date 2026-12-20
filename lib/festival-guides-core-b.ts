@@ -251,6 +251,6 @@ body:[
 {heading:'Why does RudraNāda return to the Gita?',paragraphs:['Much of RudraNāda’s Mahabharata music lives near the tension the Gita addresses: fear, duty, mortality, pride, action and surrender.','The Gita is not background philosophy for the epic. It is what happens when the epic’s moral pressure becomes unbearable.']}
 ],
 sources:[{label:'Bhagavad Gita, Chapters 1–18',note:'Primary text for Krishna’s teaching to Arjuna.'},{label:'Mahabharata, Bhishma Parva',note:'Epic context in which the Bhagavad Gita appears.'}],
-relatedLinks:[{label:'Explore the Mahabharata',href:'/mahabharata'},{label:'Listen to Uth Parth',href:'/music/uth-parth'}]
+relatedLinks:[{label:'Vaikuntha Ekadashi and Mokshada Ekadashi',href:'/festivals/vaikuntha-ekadashi'},{label:'Explore the Mahabharata',href:'/mahabharata'},{label:'Listen to Uth Parth',href:'/music/uth-parth'}]
 }
 ];

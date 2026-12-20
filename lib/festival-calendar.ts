@@ -41,7 +41,8 @@ export const festivalCalendar2026:FestivalEntry[]=[
   {date:'2026-11-11',name:'Bhai Dooj',tithi:'Kartika Shukla Dwitiya',tradition:'Sibling bond',region:'North, West & parts of India',meaning:'A festival celebrating the bond between brothers and sisters.',href:'/festivals/bhai-dooj'},
   {date:'2026-11-15',name:'Chhath Puja',tithi:'Kartika Shukla Shashthi',tradition:'Surya',region:'Bihar · Jharkhand · eastern Uttar Pradesh · diaspora',meaning:'A rigorous festival of offerings to the Sun, water, fasting and gratitude.',href:'/festivals/chhath-puja'},
   {date:'2026-11-24',name:'Kartik Purnima',tithi:'Kartika Shukla Purnima',tradition:'Shiva · Vishnu · regional traditions',region:'Pan-India with strong local traditions',meaning:'A sacred full moon associated with pilgrimage, lamps, river worship and several Shaiva and Vaishnava traditions.',href:'/festivals/kartik-purnima'},
-  {date:'2026-12-20',name:'Gita Jayanti / Mokshada Ekadashi',tithi:'Margashirsha Shukla Ekadashi',tradition:'Krishna · Bhagavad Gita',region:'Vaishnava and Gita traditions',meaning:'Commemorates the teaching of the Bhagavad Gita to Arjuna on Kurukshetra.',href:'/festivals/gita-jayanti'}
+  {date:'2026-12-20',name:'Gita Jayanti',tithi:'Margashirsha Shukla Ekadashi',tradition:'Krishna · Bhagavad Gita',region:'Vaishnava and Gita traditions',meaning:'Commemorates the teaching of the Bhagavad Gita to Arjuna on Kurukshetra.',href:'/festivals/gita-jayanti'},
+  {date:'2026-12-20',name:'Vaikuntha Ekadashi / Mokshada Ekadashi',tithi:'Margashirsha Shukla Ekadashi · Dhanurmasa',tradition:'Vishnu · Vaishnava traditions',region:'Pan-India, especially South India',meaning:'A sacred vrata of Vishnu, with the opening of Vaikuntha Dwaram in many temples.',href:'/festivals/vaikuntha-ekadashi'}
 ];
 
 export const monthNames=['January','February','March','April','May','June','July','August','September','October','November','December'];
