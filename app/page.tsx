@@ -1,6 +1,8 @@
+import {publishedArticles} from '@/lib/publications';
+export const dynamic = 'force-dynamic';
 import {MusicCard} from '@/components/MusicCard';
 import Link from 'next/link';
-import {articles,deityHubs,fullSongs} from '@/lib/content';
+import {deityHubs,fullSongs} from '@/lib/content';
 import {site} from '@/lib/site';
 
 const pillars=[
@@ -43,7 +45,7 @@ export default function Home(){return <>
 
   <section className="section"><div className="shell">
     <div className="sectionHead"><div><div className="eyebrow">Stories & reflections</div><h2>When the song leaves you with a question.</h2></div><Link href="/articles">Read all →</Link></div>
-    {articles.map(a=><Link className="listLink" href={'/articles/'+a.slug} key={a.slug}><div><div className="cardMeta">{a.category} · {a.readingMinutes} min</div><h3>{a.title}</h3><p>{a.dek}</p></div><span>→</span></Link>)}
+    {publishedArticles().map(a=><Link className="listLink" href={'/articles/'+a.slug} key={a.slug}><div><div className="cardMeta">{a.category} · {a.readingMinutes} min</div><h3>{a.title}</h3><p>{a.dek}</p></div><span>→</span></Link>)}
   </div></section>
 
   <section className="section"><div className="shell">

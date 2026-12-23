@@ -1,0 +1,29 @@
+{
+  "slug": "bhagavad-gita-9-26-patram-pushpam-phalam-toyam",
+  "articleFile": "lib/leaf-article.ts",
+  "images": [
+    {
+      "file": "guide.svg",
+      "role": "featured",
+      "src": "/images/articles/bhagavad-gita-9-26-patram-pushpam-phalam-toyam/guide.svg",
+      "alt": "The offering — A leaf, A flower, A fruit, Water",
+      "caption": "Four examples Krishna gives in the opening of Bhagavad Gita 9.26."
+    },
+    {
+      "file": "reading.svg",
+      "role": "inline",
+      "sectionHeading": "Why does Krishna say bhakti twice?",
+      "src": "/images/articles/bhagavad-gita-9-26-patram-pushpam-phalam-toyam/reading.svg",
+      "alt": "Two mentions of bhakti — Bhaktyā, Bhaktyupahṛtam",
+      "caption": "The giver offers with devotion. Krishna receives something brought with devotion."
+    },
+    {
+      "file": "reflection.svg",
+      "role": "inline",
+      "sectionHeading": "Sudama and the bundle he hesitated to open",
+      "src": "/images/articles/bhagavad-gita-9-26-patram-pushpam-phalam-toyam/reflection.svg",
+      "alt": "From worship to daily life — 9.26   Gift, 9.27   Action, 9.28   Freedom",
+      "caption": "Follow the argument from a single gift to dedication and freedom from the bonds of karma."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "bhagavad-gita-17-15-discipline-of-speech",
+  "articleFile": "lib/speech-article.ts",
+  "images": [
+    {
+      "file": "guide.svg",
+      "role": "featured",
+      "src": "/images/articles/bhagavad-gita-17-15-discipline-of-speech/guide.svg",
+      "alt": "The discipline of speech — Gentle, True, Pleasing, Helpful",
+      "caption": "The four qualities in Bhagavad Gita 17.15 work together when addressing someone."
+    },
+    {
+      "file": "reading.svg",
+      "role": "inline",
+      "sectionHeading": "What does anudvegakaram mean?",
+      "src": "/images/articles/bhagavad-gita-17-15-discipline-of-speech/reading.svg",
+      "alt": "Where speech sits — 17.14   Body, 17.15   Speech, 17.16   Mind",
+      "caption": "Read verse fifteen between the disciplines of the body and mind."
+    },
+    {
+      "file": "reflection.svg",
+      "role": "inline",
+      "sectionHeading": "The word vatsa in Shankara’s example",
+      "src": "/images/articles/bhagavad-gita-17-15-discipline-of-speech/reflection.svg",
+      "alt": "Two questions for the speaker — Priya   /   Agreeable, Hita   /   Beneficial",
+      "caption": "Consider what the listener can welcome now and what will serve their welfare later."
+    }
+  ]
+}

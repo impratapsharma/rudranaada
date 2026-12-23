@@ -1,5 +1,7 @@
+import {publishedArticles} from '@/lib/publications';
+export const dynamic = 'force-dynamic';
 import type {MetadataRoute} from 'next';
-import {articles,fullSongs,deityHubs} from '@/lib/content';
+import {fullSongs,deityHubs} from '@/lib/content';
 import {site} from '@/lib/site';
 import {festivalGuides} from '@/lib/festival-guides';
 import {kandaGuides,ramayanaUpdatedAt} from '@/lib/ramayana';
@@ -56,7 +58,7 @@ export default function sitemap():MetadataRoute.Sitemap{
       changeFrequency:'monthly' as const,
       priority:majorFestivalSlugs.has(guide.slug)?0.86:0.78
     })),
-    ...articles.map(article=>({
+    ...publishedArticles().map(article=>({
       url:site.url+'/articles/'+article.slug,
       lastModified:new Date(article.updatedAt??article.publishedAt),
       changeFrequency:'monthly' as const,

@@ -1,8 +1,10 @@
+import {publishedArticles} from '@/lib/publications';
+export const dynamic = 'force-dynamic';
 import type {Metadata} from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
 import {notFound} from 'next/navigation';
-import {articles,getArticle} from '@/lib/content';
+
 import {site} from '@/lib/site';
 import {Breadcrumbs} from '@/components/Breadcrumbs';
 import {JsonLd} from '@/components/JsonLd';
@@ -21,11 +23,11 @@ const markdownSlugs=new Set([
   'karna-mahabharata-story-text-popular-retellings'
 ]);
 
-export function generateStaticParams(){return articles.map(a=>({slug:a.slug}))}
+
 
 export async function generateMetadata({params}:{params:Promise<{slug:string}>}):Promise<Metadata>{
   const {slug}=await params;
-  const a=getArticle(slug);
+  const a=publishedArticles().find(item=>item.slug===slug);
   if(!a)return{};
   return {
     title:a.seoTitle??a.title,
@@ -39,7 +41,7 @@ export async function generateMetadata({params}:{params:Promise<{slug:string}>})
 
 export default async function Page({params}:{params:Promise<{slug:string}>}){
   const {slug}=await params;
-  const a=getArticle(slug);
+  const a=publishedArticles().find(item=>item.slug===slug);
   if(!a)notFound();
   const author=a.author??'Pratap Sharma';
   const storedEnhancement=getArticleEnhancement(a.slug);

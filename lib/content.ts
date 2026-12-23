@@ -52,6 +52,7 @@ import {gita121314Article} from './gita-1213-14-article';
 import {dhruvaTapasArticle} from './dhruva-tapas-article';
 import {vishnuSahasranamaOriginArticle} from './vishnu-sahasranama-origin-article';
 
+import {leaf} from './leaf-article';
 import {gita1866Article} from './gita-1866-article';
 
 const originalArticles:Article[]=[
@@ -76,7 +77,7 @@ const originalArticles:Article[]=[
   ],relatedLinks:[{label:'Explore Guru Bodha',href:'/guru'}]}
 ];
 
-export const articles:Article[]=[gita1866Article,gita121314Article,dhruvaTapasArticle,vishnuSahasranamaOriginArticle,mahishasuramardiniArticle,annapurnaDeviArticle,mahamrityunjayaMantraArticle,gita635Article,vibhishanaSharanagatiArticle,damodaraLilaArticle,hanumanOceanEncountersArticle,gita247Article,ganeshaVighneshwaraArticle,gajendraMokshaArticle,kanakadharaArticle,bhajaGovindamArticle,rasaLilaArticle,dakshinamurtiArticle,neelkanthaArticle,adiShankaracharyaArticle,narasimhaPillarArticle,vishvarupaArticle,hanumanForgotPowersArticle,...researchArticles.filter(article=>article.category!=='Festivals'),...originalArticles];
+export const articles:Article[]=[leaf,gita1866Article,gita121314Article,dhruvaTapasArticle,vishnuSahasranamaOriginArticle,mahishasuramardiniArticle,annapurnaDeviArticle,mahamrityunjayaMantraArticle,gita635Article,vibhishanaSharanagatiArticle,damodaraLilaArticle,hanumanOceanEncountersArticle,gita247Article,ganeshaVighneshwaraArticle,gajendraMokshaArticle,kanakadharaArticle,bhajaGovindamArticle,rasaLilaArticle,dakshinamurtiArticle,neelkanthaArticle,adiShankaracharyaArticle,narasimhaPillarArticle,vishvarupaArticle,hanumanForgotPowersArticle,...researchArticles.filter(article=>article.category!=='Festivals'),...originalArticles];
 
 export const deityHubs=[
   {slug:'krishna',name:'Krishna',description:'Friend, charioteer, teacher and the divine presence at the heart of the Bhagavad Gita.'},

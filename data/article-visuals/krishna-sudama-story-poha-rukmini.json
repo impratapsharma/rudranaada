@@ -1,0 +1,29 @@
+{
+  "slug": "krishna-sudama-story-poha-rukmini",
+  "articleFile": "lib/sudama-article.ts",
+  "images": [
+    {
+      "file": "guide.svg",
+      "role": "featured",
+      "src": "/images/articles/krishna-sudama-story-poha-rukmini/guide.svg",
+      "alt": "The journey of the rice — Four gathered, One eaten, Second stopped",
+      "caption": "From the four handfuls collected in 10.80.14 to the first and second in 10.81.10."
+    },
+    {
+      "file": "reading.svg",
+      "role": "inline",
+      "sectionHeading": "Who moves first in the palace?",
+      "src": "/images/articles/krishna-sudama-story-poha-rukmini/reading.svg",
+      "alt": "Two memories of friendship — 10.80.27   Palace, 10.80.38   Forest",
+      "caption": "Hands held in the palace recall hands held during the storm."
+    },
+    {
+      "file": "reflection.svg",
+      "role": "inline",
+      "sectionHeading": "What Rukmini says when she stops Him",
+      "src": "/images/articles/krishna-sudama-story-poha-rukmini/reflection.svg",
+      "alt": "Who knows what? — Krishna knows, Sudama wonders, Home reveals",
+      "caption": "Compare Krishna’s intention in 10.81.6–7 with Sudama’s thoughts and his arrival home."
+    }
+  ]
+}

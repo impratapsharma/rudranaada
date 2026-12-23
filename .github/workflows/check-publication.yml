@@ -1,0 +1,16 @@
+name: Verify RudraNada publications
+on:
+  schedule:
+    - cron: '42 2 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: node scripts/check-release.mjs

@@ -1,3 +1,20 @@
+# Automatic releases from 25 December 2026
+
+The only future queue is lib/editions.ts on main. Never requeue a recovery manuscript from an old branch. On each fresh request the server uses its own clock to reveal reviewed entries whose publishedAt has arrived. Time is 08:00 IST every 48 hours from 25 December, including weekends and month boundaries. Keep past entries in editions.ts. Do not register scheduled items in lib/content.ts. Ready assets in public are accessible by direct path in advance.
+
+## Refill one article
+
+1. Read /api/publication-status on rudranaada.com. Target seven consecutive future slots. Read firstUnfilled in UTC and convert to IST. If a past slot is missing, report it and arrange a separate current release without backdating. Compare slugs and intent with /articles and all entries in lib/editions.ts.
+2. Choose the first suitable unused topic or an original evergreen question. Ideas include the Yaksha’s lake and Nakula, why Hanuman gives Rama’s ring to Sita, Gita 2.14 on endurance, Markandeya’s vision of the child on the banyan leaf, the dialogue of Gargi and Yajnavalkya, and the bridge in the Yuddha Kanda. Verify the actual primary text. Check Sringeri first wherever relevant. Separate scripture, commentary, regional tradition and reflection. Preserve the devotional tone.
+3. Copy the exact file format in lib/nachiketa-article.ts with a new identifier and JSON object, unique slug, dated references, byline Pratap Sharma, SEO metadata, In brief, 3–5 key takeaways, two working internal links, 1,800–2,800 words including seven FAQ answers of 40–100 words apiece. Set publishedAt to YYYY-MM-DDT08:00:00+05:30. Never set a past date or mark an unfinished article ready.
+4. Save an original hero and two explanatory images to public/images/articles/<slug>/ with alt text, captions and a matching data/article-visuals/<slug>.json manifest. Use real local images or original standalone 1280x720 SVG teaching diagrams exceeding 2,000 bytes. No scripts, external assets or paid API. Add one named import and append the identifier in lib/editions.ts. Match existing spacing for the build check.
+5. Use a branch off current main. Run npm run build or verify the exact Vercel preview reaches READY. This runs calendar, manuscript, image and Next.js checks. Promote only that tested commit, fast-forward only. Check Vercel production READY and confirm firstUnfilled advanced on production. An unpublished article must stay out of the index, sitemap and RSS and give a 404 on its direct route. Save unfinished work on the draft branch and resume it next run.
+6. After release run node scripts/check-release.mjs. It checks the expected production URL, markup, listing, author, homepage, RSS, sitemap and image responses, and reports low stock separately. An automation completion or build alone does not establish publication. The public status endpoint describes the deployed queue only.
+
+## History before automatic releases
+
+23 December was a late recovery with Bhagavad Gita 9.26. Older manual recovery records below are historical, including the obsolete queue. Do not use them as the next assignment.
+
 # RudraNāda publishing ledger and editorial backlog
 
 Last updated: 2026-12-17 IST.
@@ -16,7 +33,7 @@ These are ALREADY PUBLISHED. Do not select them again as candidates. Their draft
 
 The 28 November recovery already published three DIFFERENT articles (Gita 6.35, Vibhishana Sharanagati and Damodara Lila). Do not count them again or backdate.
 
-## Queue for next scheduled article slots: RESEARCH REQUIRED
+## Archived December 3 topics, all released on December 7
 
 No additional fully prepared manuscripts currently exist after today's recovery. Do not falsely describe topic seeds as ready drafts.
 

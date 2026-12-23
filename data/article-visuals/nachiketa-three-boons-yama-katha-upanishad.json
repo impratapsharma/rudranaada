@@ -1,0 +1,29 @@
+{
+  "slug": "nachiketa-three-boons-yama-katha-upanishad",
+  "articleFile": "lib/nachiketa-article.ts",
+  "images": [
+    {
+      "file": "guide.svg",
+      "role": "featured",
+      "src": "/images/articles/nachiketa-three-boons-yama-katha-upanishad/guide.svg",
+      "alt": "Three boons of Nachiketa — Homecoming, Sacred fire, Life after death",
+      "caption": "The three requests unfold in order in the first vallī of the Kaṭha Upaniṣad."
+    },
+    {
+      "file": "reading.svg",
+      "role": "inline",
+      "sectionHeading": "Why Yama grants three boons",
+      "src": "/images/articles/nachiketa-three-boons-yama-katha-upanishad/reading.svg",
+      "alt": "Three nights as a guest — Night one, Night two, Night three",
+      "caption": "In 1.1.9 Yama offers a boon for each of the three nights his guest went without food."
+    },
+    {
+      "file": "reflection.svg",
+      "role": "inline",
+      "sectionHeading": "The third boon that Yama asks him to change",
+      "src": "/images/articles/nachiketa-three-boons-yama-katha-upanishad/reflection.svg",
+      "alt": "A question survives the gifts — Wealth, Long life, Pleasure",
+      "caption": "In 1.1.23–29 Nachiketa weighs the alternatives Yama offers in place of his third boon."
+    }
+  ]
+}
