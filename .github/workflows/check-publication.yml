@@ -1,5 +1,10 @@
 name: Verify RudraNada publications
 on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/check-publication.yml'
+      - 'scripts/check-release.mjs'
   schedule:
     - cron: '42 2 * * *'
   workflow_dispatch:
