@@ -62,3 +62,7 @@ The automation for Dec 3 ran ~53 seconds and returned 'Publishing slot missed' b
 
 ## December 17 recovery
 Five slots (December 9, 11, 13, 15, 17) missed without new commits or ready drafts. bhagavad-gita-18-66-sarva-dharman-parityajya-meaning (2026 body words, 7 FAQs, 3 original SVGs) registered on the recovery branch. Published December 17 on production commit 4d1a60e342ba419ab89f2a1587195189fad0d6c8, deployment dpl_HCH34n3Sv19b8hKgrhPWoUff69R5 READY. Article, all three SVGs, article listing and sitemap verified HTTP 200; canonical, title, description, author, visible FAQ, OG/Twitter metadata verified. FAQPage schema was not present. RSS verified. Four missed slots remain; no other ready drafts identified.
+
+## Copy review for every scheduled release
+
+Write in plain Indian English. Start with a named person doing something, a particular line from the text, or a question the article actually answers. Use familiar Sanskrit terms with a brief explanation. Read the title, description, opening and headings aloud in a final edit. Cut forced philosophy, slogans, false contrasts, stock invitations to go deeper, dramatic fragments, repeated summaries and generic moral lessons. Show where scripture, commentary, local custom and musical interpretation differ through specific examples. Put editorial process notes in Sources. Keep original verse wording and references intact. Give every FAQ its own useful answer.

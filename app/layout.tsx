@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import './globals.css';
+import "./edition.css";
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { JsonLd } from '@/components/JsonLd';
@@ -8,7 +9,7 @@ import { site } from '@/lib/site';
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: 'RudraNāda | Stories, Music & Meaning',
+    default: 'RudraNāda | Devotional Music, Hindu Stories & Stotrams',
     template: '%s | RudraNāda',
   },
   description: site.description,
@@ -18,12 +19,12 @@ export const metadata: Metadata = {
     locale: site.locale,
     url: site.url,
     siteName: site.name,
-    title: 'RudraNāda | Stories, Music & Meaning',
+    title: 'RudraNāda | Devotional Music, Hindu Stories & Stotrams',
     description: site.description,
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'RudraNāda | Stories, Music & Meaning',
+    title: 'RudraNāda | Devotional Music, Hindu Stories & Stotrams',
     description: site.description,
   },
   robots: {

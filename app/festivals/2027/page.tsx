@@ -1,3 +1,4 @@
+import {Calendar} from '@/components/Calendar';
 import type {Metadata} from 'next';
 import Link from 'next/link';
 import {Breadcrumbs} from '@/components/Breadcrumbs';
@@ -38,37 +39,8 @@ export default function Page(){
       <div className="calendarNotice">
         <p>For exact puja and parana times, check your local temple or city panchanga. <a href="#sources">Calendar sources ↓</a></p>
       </div>
-      <nav className="monthJump" aria-label="Jump to month">
-        {festivalsByMonth2027.filter(m=>m.festivals.length).map(m=><a href={'#'+m.name.toLowerCase()} key={m.name}>{m.name}</a>)}
-      </nav>
     </div></section>
-
-    <section className="section"><div className="shell festivalCalendar">
-      {festivalsByMonth2027.filter(month=>month.festivals.length).map(month=><section className="festivalMonth" id={month.name.toLowerCase()} key={month.name}>
-        <div className="festivalMonthHead"><span>{String(month.month).padStart(2,'0')}</span><h2>{month.name}</h2></div>
-        <div className="festivalRows">
-          {month.festivals.map(item=><article className="festivalRow" key={item.date+item.name}>
-            <time dateTime={item.date}>
-              <strong>{new Date(item.date+'T12:00:00').toLocaleDateString('en-IN',{day:'numeric'})}</strong>
-              <span>{new Date(item.date+'T12:00:00').toLocaleDateString('en-IN',{weekday:'short'})}</span>
-            </time>
-            <div className="festivalRowMain">
-              <div className="festivalNameLine"><h3>{item.name}</h3><span className="festivalTradition">{item.tradition}</span></div>
-              {item.tithi&&<div className="festivalTithi">{item.tithi}</div>}
-              <p>{item.meaning}</p>
-              <div className="festivalRegion">{item.region}</div>
-              <div className="festivalNote">
-                {isProvisional(item)&&<strong>Provisional · </strong>}
-                <a href={'#source-'+sourceNumbers.get(item.source)} aria-label={'Source for '+item.name}>Source {sourceNumbers.get(item.source)} ↓</a>
-              </div>
-              {item.note&&<div className="festivalNote">{item.note}</div>}
-            </div>
-            <div className="festivalRowAction">{item.href?<Link href={item.href}>Read more →</Link>:<span>Calendar entry</span>}</div>
-          </article>)}
-        </div>
-      </section>)}
-    </div></section>
-
+    <Calendar/>
     <section className="section"><div className="shell copyColumns">
       <div><div className="eyebrow">How to read the calendar</div><h2>Why can two festivals share a tithi but fall on different days?</h2></div>
       <div className="sectionCopy">

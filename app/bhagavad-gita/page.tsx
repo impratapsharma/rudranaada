@@ -5,25 +5,25 @@ import {JsonLd} from '@/components/JsonLd';
 import {FaqSection} from '@/components/FaqSection';
 import {site} from '@/lib/site';
 
-const updatedAt='2026-10-07';
+const updatedAt='2026-12-23';
 
 export const metadata:Metadata={
   title:'Bhagavad Gita: 18 Chapters, Meaning & Key Teachings',
-  description:'A source-aware guide to the Bhagavad Gita: its place in the Mahabharata, all 18 chapters, karma, jnana, bhakti, dhyana, key verses and Shankara’s commentary.',
+  description:'A guide to the Bhagavad Gita: its place in the Mahabharata, all 18 chapters, karma, jnana, bhakti, dhyana, key verses and Shankara’s commentary.',
   alternates:{canonical:'/bhagavad-gita'},
   authors:[{name:'Pratap Sharma',url:'/authors/pratap'}],
   robots:{index:true,follow:true},
   openGraph:{
     type:'article',
     title:'Bhagavad Gita: 18 Chapters, Meaning & Key Teachings',
-    description:'A source-aware guide to Krishna and Arjuna’s dialogue on Kurukshetra, the 18 chapters, major teachings and how to read the Gita without reducing it to isolated quotes.',
+    description:'A guide to Krishna and Arjuna’s dialogue on Kurukshetra, the 18 chapters, major teachings and how to read the Gita without reducing it to isolated quotes.',
     url:site.url+'/bhagavad-gita',
     modifiedTime:updatedAt
   },
   twitter:{
     card:'summary_large_image',
     title:'Bhagavad Gita: 18 Chapters, Meaning & Key Teachings',
-    description:'A source-aware guide to the Bhagavad Gita, its 18 chapters and major teachings.'
+    description:'A guide to the Bhagavad Gita, its 18 chapters and major teachings.'
   }
 };
 
@@ -83,17 +83,16 @@ export default function Page(){
   const citation=sources.map(source=>source[1]);
   return <article className="ramayanaGuide">
     <JsonLd data={[
-      {'@context':'https://schema.org','@type':'Article',headline:'Bhagavad Gita: 18 Chapters, Meaning & Key Teachings',description:'A source-aware guide to the Bhagavad Gita, its place in the Mahabharata, 18 chapters and major teachings.',mainEntityOfPage:site.url+'/bhagavad-gita',dateModified:updatedAt,inLanguage:'en-IN',author:{'@type':'Person','@id':site.url+'/authors/pratap#person',name:'Pratap Sharma',url:site.url+'/authors/pratap'},publisher:{'@id':site.url+'/#organization'},citation},
+      {'@context':'https://schema.org','@type':'Article',headline:'Bhagavad Gita: 18 Chapters, Meaning & Key Teachings',description:'A guide to the Bhagavad Gita, its place in the Mahabharata, 18 chapters and major teachings.',mainEntityOfPage:site.url+'/bhagavad-gita',dateModified:updatedAt,inLanguage:'en-IN',author:{'@type':'Person','@id':site.url+'/authors/pratap#person',name:'Pratap Sharma',url:site.url+'/authors/pratap'},publisher:{'@id':site.url+'/#organization'},citation},
       {'@context':'https://schema.org','@type':'FAQPage',mainEntity:faq.map(item=>({'@type':'Question',name:item.question,acceptedAnswer:{'@type':'Answer',text:item.answer}}))}
     ]}/>
 
     <header className="guideHero shell">
       <Breadcrumbs items={[{label:'Mahabharata',href:'/mahabharata'},{label:'Bhagavad Gita',href:'/bhagavad-gita'}]}/>
-      <div className="eyebrow">Mahabharata · Bhagavad Gita</div>
-      <h1>Bhagavad Gita: the 18 chapters, the battlefield, and Krishna’s teaching</h1>
-      <p className="guideDek">The Gita begins with Arjuna unable to fight. Krishna does not give him one slogan. Across eighteen chapters, the dialogue moves through the Self, action, knowledge, meditation, devotion, the guṇas, dharma, renunciation and liberation.</p>
-      <div className="guideMeta"><span>By <Link href="/authors/pratap">Pratap Sharma</Link></span><span>Updated <time dateTime={updatedAt}>7 October 2026</time></span><span>Source-aware reading guide</span></div>
-      <div className="guideQuickAnswer"><strong>In brief</strong><p>The Bhagavad Gita is Krishna and Arjuna’s dialogue in the Bhishma Parva of the Mahabharata, spoken on Kurukshetra before battle. The commonly received text has 18 chapters and about 700 verses. Its argument cannot be reduced to “do your duty” or “do not care about results”: it asks what the Self is, what binds action, what freedom means, how knowledge and devotion relate, and how a person should act when every available choice carries consequence.</p></div>
+      <h1>Bhagavad Gita</h1>
+      <p className="guideDek">In chapter 2, Arjuna asks Krishna to be his teacher. By chapter 18, Krishna has one question for him. Has his confusion cleared?</p>
+      <div className="scriptLinks"><a href="#eighteen-chapters">All 18 chapters</a><a href="#key-verses">Key verses</a><a href="#shankara">Shankara’s commentary</a></div>
+      <div className="guideMeta"><span>By <Link href="/authors/pratap">Pratap Sharma</Link></span><span>Updated <time dateTime={updatedAt}>23 December 2026</time></span></div>
     </header>
 
     <div className="shell guideLayout">
@@ -115,11 +114,9 @@ export default function Page(){
 
       <div className="guideBody">
         <section id="where-it-begins">
-          <div className="eyebrow">The setting matters</div>
-          <h2>The Gita begins before Krishna teaches anything.</h2>
-          <p>Two armies face one another at Kurukshetra. Arjuna asks Krishna, his charioteer, to place the chariot between them. He then sees teachers, elders, cousins, friends and kin on both sides. The problem is no longer an abstract question about right and wrong. Whatever he does will wound a world to which he belongs.</p>
-          <p>That collapse is essential to the text. The first chapter is not a disposable introduction. Arjuna’s grief exposes the limits of inherited certainty, and in 2.7 he explicitly asks Krishna to teach him what is truly for his good. The Gita therefore unfolds as instruction given to a person whose ordinary moral reasoning has reached a breaking point.</p>
-          <p>The dialogue sits inside the <Link href="/mahabharata">Mahabharata</Link>, not outside it. Reading it with the epic around it keeps dharma from becoming a clean formula. Arjuna is not deciding whether action has consequences. He is deciding how to act when consequences are unavoidable.</p>
+          <h2>Why does Arjuna lay down his bow?</h2>
+          <p>Krishna brings the chariot to a halt in front of Bhishma and Drona. Arjuna sees the men who brought him up and taught him how to fight. He asks what good a kingdom would do him if he had to kill the people he would share it with.</p>
+          <p>This conversation takes place in the Bhishma Parva of the <Link href="/mahabharata">Mahabharata</Link>. In verse 2.7, Arjuna asks Krishna to tell him what will truly benefit him. The commonly received text of the Gita contains 700 verses.</p>
         </section>
 
         <section id="eighteen-chapters">
@@ -136,24 +133,21 @@ export default function Page(){
         </section>
 
         <section id="main-teachings">
-          <div className="eyebrow">Do not flatten the text</div>
-          <h2>The Gita is not one idea repeated for 700 verses.</h2>
-          <p><strong>Ātman and the body.</strong> Krishna’s early response to Arjuna separates the enduring Self from the changing body. This is not offered as a way to deny grief, but as a radical revision of what death ultimately destroys.</p>
-          <p><strong>Karma Yoga.</strong> Action is unavoidable, but bondage to action is not. The Gita repeatedly asks whether action is driven by possessiveness, craving and ego, or performed as disciplined responsibility without clinging to its fruits.</p>
-          <p><strong>Jñāna.</strong> Knowledge in the Gita is not merely collecting correct propositions. It transforms the knower’s understanding of Self, agency, prakṛti and Brahman, and therefore changes the basis from which action occurs.</p>
-          <p><strong>Dhyāna.</strong> Chapter 6 makes mental discipline concrete. The mind wanders, practice is difficult, and moderation matters. Meditation belongs inside the Gita’s larger discipline rather than floating free of ethics and action.</p>
-          <p><strong>Bhakti.</strong> Devotion grows in importance as Krishna reveals His relation to the cosmos. Bhakti is not presented only as emotion; it includes remembrance, surrender, orientation of action and qualities such as non-hatred, compassion and steadiness.</p>
-          <p><strong>Guṇas and prakṛti.</strong> Sattva, rajas and tamas provide a language for understanding why people know, desire, act, worship and give differently. The goal is not simply to become “more sattvic” forever, but ultimately to become free from bondage to the guṇas.</p>
-          <p><strong>Svadharma and renunciation.</strong> The closing chapters return to action with greater precision. Renunciation is examined alongside one’s own duty, disposition and place in the larger order. The Gita’s conclusion does not leave Arjuna in philosophical suspension. He says he will act.</p>
+          <h2>What does Krishna teach Arjuna?</h2>
+          <p><strong>Ātman.</strong> In 2.22, Krishna compares the body to worn clothes. Just as a person puts on fresh clothes, the embodied Self takes on another body.</p>
+          <p><strong>Karma yoga.</strong> If Arjuna cannot control the result of a battle, why fight at all? Read <Link href="/articles/bhagavad-gita-2-47-meaning-karma-yoga">verse 2.47</Link> to the end. Krishna also warns him against inaction.</p>
+          <p><strong>Jñāna.</strong> Chapter 13 calls the body a field, or kṣetra. Who knows what happens in that field? Krishna calls the knower kṣetrajña.</p>
+          <p><strong>Dhyāna.</strong> Arjuna compares controlling the mind to holding back the wind. In <Link href="/articles/bhagavad-gita-6-35-meaning-restless-mind">6.35</Link>, Krishna acknowledges the difficulty and recommends practice and detachment.</p>
+          <p><strong>Bhakti.</strong> In <Link href="/articles/bhagavad-gita-9-26-patram-pushpam-phalam-toyam">9.26</Link>, Krishna names four things a devotee can offer him. Even a leaf offered with devotion is enough.</p>
+          <p><strong>The guṇas.</strong> In chapter 14, Krishna explains how sattva, rajas and tamas bind a person through attachment to happiness and knowledge, to action, or to negligence and sleep.</p>
+          <p><strong>Svadharma.</strong> Verse 18.47 returns to Arjuna’s predicament. Krishna says that carrying out one’s own duty imperfectly is preferable to performing someone else’s well.</p>
         </section>
 
         <section id="key-verses">
-          <div className="eyebrow">Verses worth reading in context</div>
-          <h2>Twelve passages that open the larger argument</h2>
-          <p>These are entry points, not a substitute for reading the surrounding verses. The most quoted line of the Gita can change meaning when its neighbouring verses are ignored.</p>
+          <h2>Twelve key verses</h2>
           <div className="referenceList">{keyVerses.map(([verse,note])=><div className="referenceItem" key={verse}><div className="referenceVerse">Bhagavad Gita {verse}</div><p>{note}</p></div>)}</div>
           <div className="guideRelated">
-            <h2>Continue inside RudraNāda</h2>
+            <h2>Related stories and music</h2>
             <ul>
               <li><Link href="/articles/why-krishna-showed-arjuna-vishvarupa-bhagavad-gita">Why Krishna showed Arjuna the Viśvarūpa →</Link></li>
               <li><Link href="/music/uth-parth">Uth Parth: Kurukshetra, lyrics and Gita references →</Link></li>
@@ -164,21 +158,16 @@ export default function Page(){
         </section>
 
         <section id="shankara">
-          <div className="eyebrow">Commentary changes the reading</div>
-          <h2>Adi Shankaracharya does not treat the Gita as a book of motivational quotations.</h2>
-          <p>Shankara’s Bhagavad Gita Bhāṣya is the earliest known complete extant commentary on the text. In the Advaita tradition, the Gita is read alongside the Upanishads and Brahma Sutras as part of the prasthāna-traya, the foundational textual triad for Vedānta.</p>
-          <p>That matters because familiar English summaries can make every verse sound as though it teaches the same thing: work hard, stay calm, believe in God. Shankara instead reads distinctions carefully, including action and knowledge, the qualified aspirant, renunciation, the nature of the Self and the role of devotion and meditation within a path oriented toward liberating knowledge.</p>
-          <p>RudraNāda will therefore distinguish between <strong>what the Sanskrit verse says</strong>, <strong>how a traditional commentator reads it</strong>, and <strong>our own explanatory or artistic interpretation</strong>. Those layers can speak to one another without pretending they are identical.</p>
-          <p>For a deeper biography and the wider Advaita context, read our <Link href="/articles/adi-shankaracharya-life-sannyasa-peethams">Adi Shankaracharya guide</Link>.</p>
+          <h2>Adi Shankaracharya’s Gita Bhashya</h2>
+          <p>In his commentary on 2.47, Shankara asks what Arjuna is qualified to do at this point in the conversation. His answer helps explain why Krishna asks Arjuna to act even after teaching him about the Self.</p>
+          <p>For Shankara, action performed without craving the result helps prepare the mind for knowledge. His commentary belongs to the Advaita tradition, which studies the Gita alongside the Upanishads and the Brahma Sutras.</p>
+          <p><Link href="/articles/adi-shankaracharya-life-sannyasa-peethams">Read about Adi Shankaracharya’s life and teachers →</Link></p>
         </section>
 
         <section id="how-to-read">
-          <div className="eyebrow">A practical reading path</div>
-          <h2>Read the Gita as a conversation that develops, not a quote collection.</h2>
-          <p><strong>First pass:</strong> read all eighteen chapters in sequence, even when a section feels difficult. Notice how Arjuna’s questions change and how Krishna revisits earlier ideas from new angles.</p>
-          <p><strong>Second pass:</strong> return to Chapters 2, 3, 6, 11, 12, 13 and 18. These give a strong map of Self, action, meditation, the universal form, devotion, field and knower, and the final synthesis.</p>
-          <p><strong>Third pass:</strong> compare commentaries. A verse such as 18.66 carries different philosophical weight in Advaita, Viśiṣṭādvaita and Dvaita. Translation alone can hide the interpretive decisions already being made for you.</p>
-          <p><strong>Keep the Mahabharata nearby:</strong> the Gita is spoken to Arjuna in a particular crisis. The epic prevents the teaching from becoming weightless philosophy detached from family, politics, promises, violence and consequence.</p>
+          <h2>Three verses to read together</h2>
+          <p>Read Arjuna’s request for guidance in 2.7. Turn to 18.63, where Krishna asks him to consider what he has heard and decide for himself. Then read Arjuna’s reply in 18.73. What has changed since he put down his bow?</p>
+          <p>To compare commentaries, start with <Link href="/articles/bhagavad-gita-18-66-sarva-dharman-parityajya-meaning">Krishna’s invitation to take refuge in him</Link>.</p>
         </section>
 
         <div id="questions"><FaqSection items={faq}/></div>

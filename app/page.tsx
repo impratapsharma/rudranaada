@@ -1,62 +1,41 @@
-import {publishedArticles} from '@/lib/publications';
-export const dynamic = 'force-dynamic';
-import {MusicCard} from '@/components/MusicCard';
 import Link from 'next/link';
-import {deityHubs,fullSongs} from '@/lib/content';
-import {site} from '@/lib/site';
+import {publishedArticles} from '@/lib/publications';
+import {getMusic} from '@/lib/music';
+import {MusicCard} from '@/components/MusicCard';
+import {UpcomingFestivals} from '@/components/UpcomingFestivals';
+import {chariot,forest,Gallery,Picks,Stories,ScriptLinks} from '@/components/Edition';
+import {Player} from '@/components/Player';
+import {Verse} from '@/components/Verse';
+export const dynamic='force-dynamic';
 
-const pillars=[
-  ['Mahabharata','Dharma becomes difficult when every choice has a cost. Enter through Krishna, Arjuna, Karna, Draupadi, Bhishma and Abhimanyu.','/mahabharata'],
-  ['Ramayana','Exile, loyalty, love, kingship, loss and return across one of India’s most beloved story traditions.','/ramayana'],
-  ['Festivals','Explore the 2027 Hindu festival calendar, regional traditions and stories behind each celebration.','/festivals'],
-  ['Deities','Meet Krishna, Shiva, Devi, Hanuman, Narasimha and Parashurama through story, song and devotion.','/deities'],
-  ['Guru Bodha','Reflections on the guru, the student, inquiry, discipline and what it means to truly learn.','/guru'],
-  ['Mantras','Listen, understand and learn the difference between mantra, stotra, nāma-japa and sacred sayings.','/mantras'],
-  ['Stotrams','Read carefully sourced Sanskrit stotras in English/IAST, Devanagari, Telugu and Kannada scripts.','/stotrams']
-];
-
-export default function Home(){return <>
-  <section className="hero"><div className="shell heroGrid"><div>
-    <div className="eyebrow">Devotional music · Epics · Wisdom</div>
-    <h1>Listen first.<br/>Then go deeper.</h1>
-    <p>RudraNāda brings the Mahabharata, Ramayana, bhakti and sacred sound into one living space through original music, stories and reflection.</p>
-    <div className="heroActions"><Link className="button" href="/music">Listen to RudraNāda</Link><Link className="button buttonGhost" href="/articles">Read the stories</Link></div>
-  </div><div className="heroSeal logoSeal" aria-label="RudraNāda mark"><img src="/icon.svg" alt=""/></div></div></section>
-
-  <section className="section"><div className="shell">
-    <div className="sectionHead"><div><div className="eyebrow">Where to begin</div><h2>Follow the question that brought you here.</h2></div><p>A battlefield, a name of God, a teacher, a mantra, a story heard in childhood. There is no single doorway into these traditions.</p></div>
-    <div className="grid5">{pillars.map(([title,text,href])=><Link className="card pillarCard" href={href} key={href}><div><strong>{title}</strong><p>{text}</p></div></Link>)}</div>
-  </div></section>
-
-  <section className="section compactSection"><div className="shell">
-    <div className="festivalCalendarFeature">
-      <div><div className="eyebrow">Festivals</div>
-        <h2>2027 Hindu Festival Calendar</h2>
-        <p>Makara Sankranti and Pongal fall on 15 January, Maha Shivaratri on 6 March and Ugadi on 7 April. Find dates and regional traditions for the rest of the year.</p>
+export default function Home(){
+  const articles=publishedArticles();
+  return <>
+    <header className="shell front">
+      <div><Link className="rubric" href="/mahabharata">Mahabharata</Link>
+        <h1>Krishna and Arjuna at Kurukshetra</h1>
+        <p>Arjuna asks Krishna to take his chariot between the two armies. When he sees Bhishma and Drona across the field, his bow begins to slip from his hand.</p>
+        <Link className="ink" href="/bhagavad-gita">Read the Bhagavad Gita guide →</Link>
       </div>
-      <Link className="button" href="/festivals/2027">Browse by month →</Link>
+      <div><Player song={getMusic('uth-parth')!} art={chariot} alt="Krishna speaking to Arjuna in the chariot at Kurukshetra"/>
+        <div className="credit"><Link href="/music/uth-parth">Uth Parth · Lyrics and meaning</Link><Link href="/music">All songs →</Link></div>
+      </div>
+    </header>
+    <Verse/>
+    <div className="shell edition">
+      <section><h2>Featured stories <Link href="/articles">All stories →</Link></h2><Picks items={articles}/></section>
+      <section className="epics">
+        <Link href="/mahabharata"><img loading="lazy" src={chariot} alt=""/><h2>Mahabharata</h2><p>The Kuru family, the eighteen Parvas and the war at Kurukshetra →</p></Link>
+        <Link href="/ramayana"><img loading="lazy" src={forest} alt=""/><h2>Ramayana</h2><p>Follow Rama, Sita and Lakshmana through the seven Kandas →</p></Link>
+      </section>
+      <section><h2>Devotional music <Link href="/music">Music library →</Link></h2><div className="grid3">{['mahakali','ram-naam','krishna-flute-meditation'].map(slug=><MusicCard entry={getMusic(slug)!} key={slug}/>)}</div></section>
+      <section><h2>Upcoming festivals <Link href="/festivals/2027">2027 calendar →</Link></h2><UpcomingFestivals limit={3}/></section>
+      <section><h2>Deities <Link href="/deities">View all →</Link></h2><Gallery/></section>
+      <section className="readingPair"><div><h2>Vishnu Sahasranama</h2><ScriptLinks/><Link href="/stotrams">Stotrams →</Link></div>
+        <div><h2>Mantras</h2><p lang="sa">ॐ नमः शिवाय</p><Link href="/mantras">Listen and read the meanings →</Link></div></section>
+      <section><h2>Latest stories <Link href="/articles">Browse the archive →</Link></h2><Stories items={articles.slice(0,6)}/></section>
+      <section className="editorNote"><h2>About RudraNāda</h2><div><p>I started RudraNāda to share the stories behind the songs we make. If you’ve wondered where a line comes from, you’ll find the verse and the story here alongside the music.</p>
+      <Link href="/authors/pratap">Pratap Sharma, founder and editor</Link> · <Link href="/about">About the project →</Link></div></section>
     </div>
-  </div></section>
-
-  <section className="section"><div className="shell">
-    <div className="sectionHead"><div><div className="eyebrow">Original music</div><h2>Songs born from the stories.</h2></div><Link href="/music">Hear the full catalogue →</Link></div>
-    <div className="grid3">{fullSongs.slice(0,3).map(e=><MusicCard key={e.videoId} entry={e}/>)}</div>
-  </div></section>
-
-  <section className="section"><div className="shell">
-    <div className="sectionHead"><div><div className="eyebrow">Stories & reflections</div><h2>When the song leaves you with a question.</h2></div><Link href="/articles">Read all →</Link></div>
-    {publishedArticles().map(a=><Link className="listLink" href={'/articles/'+a.slug} key={a.slug}><div><div className="cardMeta">{a.category} · {a.readingMinutes} min</div><h3>{a.title}</h3><p>{a.dek}</p></div><span>→</span></Link>)}
-  </div></section>
-
-  <section className="section"><div className="shell">
-    <div className="sectionHead"><div><div className="eyebrow">Devotion has many forms</div><h2>Different names. Different moods of the sacred.</h2></div><Link href="/deities">Explore all →</Link></div>
-    <div className="grid3">{deityHubs.map(d=><Link className="card" href={'/deities/'+d.slug} key={d.slug}><h3>{d.name}</h3><p>{d.description}</p></Link>)}</div>
-  </div></section>
-
-  <section className="section sacredStatement"><div className="shell">
-    <div className="eyebrow">RudraNāda</div>
-    <h2>A mantra is not a caption. A deity is not an aesthetic. An epic is not a list of trivia.</h2>
-    <p>We make devotional art with reverence, and we keep the difference between scripture, later tradition and our own artistic interpretation visible.</p>
-    <div className="heroActions"><Link className="button buttonGhost" href="/about">Why we do this</Link><a href={site.youtube} target="_blank" rel="noreferrer">YouTube ↗</a></div>
-  </div></section>
-</>}
+  </>
+}

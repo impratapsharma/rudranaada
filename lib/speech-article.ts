@@ -1,9 +1,9 @@
 import type {Article} from './content';
 export const speech:Article={
   "slug": "bhagavad-gita-17-15-discipline-of-speech",
-  "title": "Before You Correct Someone, Read Bhagavad Gita 17.15",
+  "title": "Bhagavad Gita 17.15 and the Art of Correcting a Student",
   "seoTitle": "Bhagavad Gita 17.15 Meaning | The Discipline of Speech",
-  "dek": "A teacher hears a mistake in a verse. What should the student hear next? Shankara gives a surprisingly tender example in his commentary on speech.",
+  "dek": "How should a teacher point out a mistake? Shankara gives an example in his commentary on Krishna’s teaching about speech.",
   "description": "Explore anudvegakaram vakyam, the four qualities of speech in Gita 17.15, Shankara’s example and the place of svadhyaya in daily practice.",
   "publishedAt": "2026-12-29T08:00:00+05:30",
   "category": "Bhagavad Gita",
@@ -32,7 +32,7 @@ export const speech:Article={
       "id": "section-1",
       "heading": "The moment after a mistake",
       "paragraphs": [
-        "A child has learnt a śloka and wants to recite it for the family. Halfway through the second line a vowel comes out short where it should be long. Someone in the room knows the verse well. A correction is coming. What will the child remember tomorrow morning when it is time to open the book again?",
+        "Imagine a child reciting a shloka at home. Halfway through the second line, she shortens a vowel that should be long. How would you correct her?",
         "There are two things of great value in that room. One is the care with which a verse has travelled from teacher to student for generations. The other is a young person’s willingness to stand up and try. Is there a way to take equal care of both in the few words that follow?",
         "In the seventeenth chapter of the Bhagavad Gita, Krishna devotes a verse to the discipline of speech. In his commentary on it, Ādi Śaṅkarācārya supplies a little scene of his own. Someone addresses a younger person with affection and offers guidance about study. A passage that might seem abstract suddenly has a voice we can imagine hearing."
       ]

@@ -2,7 +2,7 @@ export const site = {
   name:'RudraNāda',
   asciiName:'RudraNaada',
   url:'https://rudranaada.com',
-  description:'Original devotional music and thoughtful writing on the Mahabharata, Ramayana, deities, mantras, teachers and the inner questions carried by these traditions.',
+  description:'Listen to original devotional songs, read stories from the Mahabharata and Ramayana, find festival dates and recite Sanskrit stotrams in four scripts.',
   youtube:'https://www.youtube.com/@rudranaada',
   instagram:'https://www.instagram.com/rudranaadamusic/',
   x:'https://x.com/rudranaada',

@@ -5,7 +5,7 @@ export function Footer(){return <footer className="footer">
   <div className="shell footerGrid">
     <div className="footerIntro">
       <Link className="brand footerBrand brandLogo" href="/" aria-label="RudraNāda home"><img src="/rudranaada-logo.svg" alt="RudraNāda"/></Link>
-      <p>Original devotional music, epic stories and reflections for people who want to stay with the meaning a little longer.</p>
+      <p>Devotional songs, stories from the Itihasas and Puranas, and Sanskrit texts for recitation.</p>
     </div>
 
     <div className="footerColumn">
@@ -37,6 +37,6 @@ export function Footer(){return <footer className="footer">
 
   <div className="shell footerBottom">
     <span>© {new Date().getFullYear()} RudraNāda.</span>
-    <span>Listen deeply. Read carefully.</span>
+    <Link href="/authors/pratap">Pratap Sharma · Founder and editor</Link>
   </div>
 </footer>}

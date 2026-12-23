@@ -1,0 +1,133 @@
+/* A light reading surface. Colour comes from the illustrations. */
+:root{--bg:#fffcf5;--text:#29241f;--muted:#5c5349;--ink:#863931;--gold-soft:#815120;--gold:#90571c;--line:#e2d9c9;--serif:Georgia,"Times New Roman",serif}
+.siteHeader{background:#fffcf5f7;border-top:3px solid #ce954a;backdrop-filter:none}
+.siteHeader .headerYoutube,.siteHeader .headerYoutube:hover{color:var(--ink);border:0;background:none;padding-inline:0}
+.navList a{font-weight:550}
+.navList a[aria-current],.navList a:hover,.ink:hover,.edition a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:5px}
+.mobileMenuPanel{max-height:75dvh;overflow:auto}
+html{scroll-padding-top:96px}
+:focus-visible{outline:3px solid #176b71;outline-offset:4px}
+button,summary{cursor:pointer}
+.editionHead{padding-block:30px 26px}
+.editionHead h1,.front h1,.ramayanaGuide .guideHero h1,.pageHero:not(.stotraHero) h1{font:500 clamp(2.5rem,4.55vw,4.1rem)/1.04 var(--serif);letter-spacing:-.04em;text-wrap:balance;margin:12px 0 16px}
+.editionHead p,.illustrated p,.editorNote p,.front p,.profileIntro p{font:1.2rem/1.55 var(--serif);color:#4f463b;max-width:64ch;margin:12px 0 20px}
+.front,.illustrated{display:grid;grid-template-columns: .88fr 1.38fr;align-items:center;gap:clamp(28px,4.3vw,72px);padding-block:42px}
+.illustrated{grid-template-columns:1.16fr 1fr;padding:0}
+.front>* ,.illustrated>*,.musicUnit,.chant,.edition>*{min-width:0}
+.illustrated img,.coverPlayer img,.picks img,.epics img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.front .rubric,.picks small,.storyList small,.chant small{font:600 .8rem/1.4 system-ui,sans-serif;color:var(--ink);letter-spacing:.025em}
+.front .rubric{display:inline-flex;align-items:center;gap:10px;font-size:.96rem}
+.front .rubric:before{content:"";width:34px;height:2px;background:#c08736}
+.ink,.edition h2>a,.readingPair a,.verseBand a,.editorNote a{color:var(--ink);font:600 .96rem/1.5 system-ui,sans-serif;letter-spacing:0}
+.coverPlayer button,.trackPlayer button,.playing button{background:none;border:0;padding:0;font:inherit;color:inherit}
+.coverPlayer button{position:relative;display:block;width:100%}
+.playLabel{display:inline-flex;align-items:center;gap:10px;font:600 .95rem/1.3 system-ui,sans-serif;color:var(--ink);min-height:44px}
+.coverPlayer .playLabel{position:absolute;bottom:16px;left:16px;padding:9px 16px 9px 10px;background:#fffcf5;box-shadow:0 2px 8px #20120a20;color:var(--text);border-radius:4px}
+.playLabel>span{width:32px;height:32px;border-radius:50%;background:var(--ink);color:white;display:grid;place-items:center;font-size:.78rem;padding-left:2px}
+button:hover .playLabel>span{background:#a05419}
+.playLabel small{color:var(--muted);font-weight:400}
+.credit,.playing>div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;font-size:.84rem;margin-top:9px;color:var(--muted)}
+.playing iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
+.playing button,.playing a,.credit a:last-child{color:var(--ink);font-weight:600}
+.verseBand{background:#f8f1e1;border-block:1px solid #ded1b7}
+.verseBand>.shell{display:grid;grid-template-columns:.72fr 1.38fr 1.25fr;gap:3.8%;padding-block:28px;align-items:center}
+.verseBand h2{font:normal 1.7rem/1.15 var(--serif);letter-spacing:-.02em;margin:0 0 6px}
+.verseBand p{margin:0;font:1.08rem/1.52 var(--serif)}
+.verseBand [lang=sa]{font:1.23rem/1.75 "Noto Serif Devanagari",serif}
+.verseBand summary{color:var(--ink);font-size:.85rem}
+.verseBand details p{margin-top:8px}
+.edition{padding-bottom:32px}
+.edition>section{padding:40px 0;border-bottom:1px solid var(--line)}
+.edition h2,.section h2:not(.articleTitle){font:500 clamp(1.8rem,3vw,2.6rem)/1.13 var(--serif);letter-spacing:-.025em;margin-bottom:22px}
+.edition h2:has(>a){display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px}
+.edition h2>a:only-child:first-child{color:inherit}
+.edition h2>a[href^="/stotrams/"]{font:inherit;letter-spacing:inherit}
+.edition h2>a[href]:hover{color:var(--ink)}
+.edition h3,.musicUnit h3{font:500 1.48rem/1.22 var(--serif);letter-spacing:-.018em;margin:6px 0 8px}
+.picks,.edition .upcomingFestivalGrid,.branches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.picks img{margin-bottom:12px}
+.epics,.storyList,.readingPair,.editorNote,.books,.lineage{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.epics h2{margin:16px 0 6px}
+.epics p,.readingPair p{margin:0;color:var(--muted)}
+.musicUnit .card,.section .card,.edition .upcomingFestivalCard{background:transparent;box-shadow:none;border:0;border-radius:0;padding:0}
+.musicUnit .musicCard{display:block;height:auto}
+.musicUnit .musicThumb,.musicUnit .musicThumb img{border-radius:2px}
+.musicUnit .musicCardBody{padding:12px 0 0}
+.musicUnit .musicCardBody p{margin-bottom:4px}
+.musicUnit .musicCardBody time{font-size:.83rem}
+.edition .upcomingFestivalCard{border-top:2px solid #c49c5d;padding-top:14px;display:block}
+.portraits{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px;text-align:center}
+.portrait{display:block;width:100%;aspect-ratio:1;background:url('/images/edition/portraits.webp') no-repeat;background-size:300% 200%}
+.portraits h3{margin:14px 0}
+.fullGallery{grid-template-columns:repeat(3,minmax(0,1fr));text-align:left;gap:30px}
+.fullGallery p{margin:0}
+.profileIntro{display:grid;grid-template-columns:minmax(120px,290px) 1fr;align-items:center;gap:5%}
+.scriptLinks,.find,.journey,.sizeControl{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:18px 0}
+.scriptLinks a,.sizeControl button,.find button,.find input,.find select,.edition>section>button{font:500 1rem/1.35 system-ui,sans-serif;padding:10px 14px;border:1px solid #cbbda8;background:#fff;color:var(--ink);border-radius:4px;min-height:44px}
+.scriptLinks a:hover,.sizeControl button[aria-pressed=true]{color:white;background:var(--ink)}
+.readingPair p{font-size:1.7rem;margin:15px 0}
+.storyList{column-gap:42px;row-gap:0}
+.storyList a{display:flex;align-items:center;gap:18px;border-top:1px solid var(--line);padding:16px 0}
+.storyList img{width:26%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.storyList h3{font-size:1.24rem}
+.editorNote{grid-template-columns:1fr 2fr}
+.editorNote p{margin-top:0}
+.find{align-items:end}
+.find label{display:grid;gap:4px;font-weight:600;min-width:0;flex:1 1 245px;font-size:.9rem}
+.find input,.find select{width:100%;min-width:0;color:var(--text)}
+.chant{border-top:1px solid #cbbda8;padding-block:22px}
+.chant h2{font-size:1.7rem;margin:14px 0}
+.chant .musicUnit{margin-top:16px}
+.stotraReaderPage[data-size="0"] :is(.stotraLine,.stotraStandalone){font-size:1rem}
+.stotraReaderPage[data-size="2"] :is(.stotraLine,.stotraStandalone){font-size:clamp(1.35rem,3vw,2rem)}
+.stotraUtility{flex-wrap:wrap}
+.sizeControl{margin:0}
+.sizeControl button{min-width:44px}
+.lineage>div,.branches>div,.timeline{padding:16px 0;border-top:1px solid #bd944e}
+.branches .portrait{float:left;width:60px;margin:0 16px 8px 0}
+.branches p{margin:8px 0}
+.books{gap:0 32px;align-items:start}
+.books details{padding:13px 0;border-top:1px solid var(--line)}
+.books summary{font:1.25rem/1.5 var(--serif)}
+.books b,.timeline b{color:var(--ink);margin-inline:10px}
+.timeline{display:grid;grid-template-columns:145px 1fr}
+.journey{margin-top:30px}
+.journey a{color:var(--ink);font-weight:550}
+.journey a+a:before{content:"→";color:var(--gold);padding-right:10px}
+.pageHero:not(.stotraHero),.section{padding-block:clamp(28px,4vw,52px);min-height:auto}
+.section .featuredEssay{background:transparent;border:0;border-top:2px solid #c6a05d;border-radius:0;padding:20px 0}
+@media(max-width:1000px){
+ .front,.illustrated{gap:24px;grid-template-columns:1fr 1fr}
+ .front h1{font-size:2.6rem}
+ .verseBand>.shell{grid-template-columns:1fr 1fr;gap:15px}
+ .verseBand>.shell>div:first-child{grid-column:1/-1;display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
+ .portraits{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .storyList{grid-template-columns:1fr}
+}
+@media(max-width:740px){
+ .front,.illustrated,.verseBand>.shell,.picks,.epics,.edition .upcomingFestivalGrid,.readingPair,.editorNote,.books,.branches,.lineage{grid-template-columns:1fr}
+ .front{padding-block:18px 26px;gap:20px}
+ .front h1{font-size:clamp(2rem,8.9vw,2.7rem);margin:8px 0;line-height:1.07}
+ .front p,.illustrated p,.editionHead p{font-size:1.08rem;line-height:1.48;margin:10px 0}
+ .coverPlayer .playLabel{bottom:9px;left:9px;padding:6px 12px 6px 7px;font-size:.88rem}
+ .credit{font-size:.78rem}
+ .verseBand>.shell{padding-block:20px;gap:10px}
+ .verseBand h2{font-size:1.42rem}
+ .verseBand [lang=sa]{font-size:1.1rem}
+ .editionHead{padding:22px 0 12px}
+ .edition>section{padding:26px 0}
+ .portraits,.fullGallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+ .portraits h3{font-size:1.23rem;overflow-wrap:anywhere}
+ .fullGallery p{font-size:.91rem}
+ .profileIntro{grid-template-columns:1fr;gap:10px}
+ .profileIntro .portrait{max-width:230px}
+ .books,.editorNote,.lineage,.branches{gap:0}
+ .timeline{grid-template-columns:1fr;gap:4px}
+ .timeline b{margin:0}
+ .journey{gap:4px 10px}
+ .storyList h3{font-size:1.1rem}
+ .edition h2>a{font-size:.88rem}
+ .scriptLinks a{padding:10px}
+ .edition h2,.section h2:not(.articleTitle){margin-bottom:14px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}

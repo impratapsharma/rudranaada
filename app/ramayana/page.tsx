@@ -1,3 +1,4 @@
+import {forest} from '@/components/Edition';
 import type {Metadata} from 'next';
 import Link from 'next/link';
 import {Breadcrumbs} from '@/components/Breadcrumbs';
@@ -37,15 +38,18 @@ export default function Page(){
       citation:Object.values(ramayanaSources).map(source=>source.href)}}/>
     <header className="guideHero shell">
       <Breadcrumbs items={[{label:'Ramayana',href:'/ramayana'}]}/>
-      <div className="eyebrow">The epics · A reading guide</div>
-      <h1>{guide.title}</h1><p className="guideDek">{guide.dek}</p>
+      <div className="illustrated"><img src={forest} alt="Rama and Lakshmana meet Hanuman in Kishkindha"/>
+        <div><h1>Valmiki Ramayana</h1><p className="guideDek">Two strangers carrying bows arrive near Rishyamuka. Sugriva fears his brother Vali has sent them. He asks Hanuman to find out who they are.</p>
+        <Link className="ink" href="/ramayana/kishkindha-kanda">Read about their meeting in Kishkindha Kanda →</Link></div>
+      </div>
+      <nav className="journey" aria-label="Places in story order">{[['Ayodhya','ayodhya'],['Chitrakuta','ayodhya'],['Panchavati','aranya'],['Kishkindha','kishkindha'],['Lanka','sundara'],['Return to Ayodhya','yuddha']].map(([name,path])=><Link href={'/ramayana/'+path+'-kanda'} key={name}>{name}</Link>)}</nav>
       <div className="guideMeta"><span>By RudraNāda</span><span>Updated <time dateTime={ramayanaUpdatedAt}>24 September 2026</time></span><span>{readingMinutes(guide)} min read</span></div>
-      <div className="guideQuickAnswer"><strong>In brief</strong><p>{guide.summary}</p></div>
+
     </header>
     <div className="shell guideLayout">
       <aside className="guideSidebar"><GuideContents items={contents}/></aside>
       <div className="guideBody">
-        <section id="seven-kandas"><div className="eyebrow">Choose a book</div><h2>The seven Kandas of the Ramayana</h2><p>Follow the story in order, or enter through a book you want to understand more closely. Every guide includes its own narrative, chapter ranges and source notes.</p><KandaDirectory/></section>
+        <section id="seven-kandas"><div className="eyebrow">Choose a book</div><h2>The seven Kandas of the Ramayana</h2><p>Each Kanda has a story summary, a chapter guide and references to the Sanskrit text.</p><KandaDirectory/></section>
         <GuideSections sections={guide.sections.slice(0,9)}/>
         <section id="characters"><h2>The main characters and their relationships</h2>
           <div className="guideTableScroll" role="region" aria-label="Ramayana characters" tabIndex={0}><table><caption>People whose choices shape the epic</caption><thead><tr><th scope="col">Character</th><th scope="col">Relationship and role</th></tr></thead><tbody>{guide.characters.map(([name,relationship,role])=><tr key={name}><th scope="row">{name}</th><td><strong>{relationship}</strong><p>{role}</p></td></tr>)}</tbody></table></div>
@@ -53,7 +57,7 @@ export default function Page(){
         </section>
         <section id="places"><h2>Where the story unfolds</h2><p>This is a guide to the places’ narrative roles. Modern geographical identifications and claims about exact routes or historical dates require separate evidence.</p><dl className="guidePlaces">{guide.places.map(([name,role])=><div key={name}><dt>{name}</dt><dd>{role}</dd></div>)}</dl></section>
         <GuideSections sections={guide.sections.slice(9)}/>
-        <section id="listen"><div className="eyebrow">From story to sound</div><h2>Listen to RudraNāda</h2><p>Our music offers an artistic response to the epic and to living devotion. It is distinct from the source text and the narrative explanations above.</p><div className="guideMusic">{releases.map(song=><MusicCard key={song.videoId} entry={song}/>)}</div></section>
+        <section id="listen"><div className="eyebrow">From story to sound</div><h2>Listen to RudraNāda</h2><p>Listen to our orchestral retelling and the Ram Naam chant.</p><div className="guideMusic">{releases.map(song=><MusicCard key={song.videoId} entry={song}/>)}</div></section>
         <div id="questions"><FaqSection items={guide.questions}/></div>
         <GuideSources sourceKeys={Object.keys(ramayanaSources)}/>
       </div>

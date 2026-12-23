@@ -1,3 +1,5 @@
+import {Heading,Portrait,chariot} from '@/components/Edition';
+import {Player} from '@/components/Player';
 import type {Metadata} from 'next';
 import Link from 'next/link';
 import {fullSongs} from '@/lib/content';
@@ -13,44 +15,58 @@ import {hubSources,citationUrls} from '@/lib/source-links';
 
 export const metadata:Metadata={title:'Mahabharata: Stories, Characters & RudraNāda Music',description:'Explore the Mahabharata through Krishna, Arjuna, Karna, Abhimanyu, Draupadi, Bhishma, Kurukshetra, the Bhagavad Gita and RudraNāda music.',alternates:{canonical:'/mahabharata',types:{'text/markdown':'/markdown/mahabharata'}},robots:{index:true,follow:true}};
 
-const pathways=[
-  {title:'Krishna & Arjuna',text:'A warrior lowers his bow. His charioteer begins to speak. The Bhagavad Gita starts inside that silence.',href:'/music/uth-parth'},
-  {title:'Karna',text:'Born with greatness, denied belonging, bound by loyalty. Karna makes every easy judgment uncomfortable.',href:'/music/surya-putra-karna'},
-  {title:'Abhimanyu',text:'Young, brilliant and trapped inside the Chakravyuha. His last battle carries courage and tragedy in equal measure.',href:'/music/abhimanyus-last-battle'},
-  {title:'Draupadi',text:'Born from fire, humiliated in a royal court, never reduced to the suffering done to her.',href:'/music/draupadi-agni-ki-putri'},
-  {title:'Bhishma',text:'A vow that becomes a destiny. A life spent holding together a house that is already breaking apart.',href:'/music/bhishmas-final-moments'}
+const parvas=[
+  ['Adi','The Kuru family, the princes’ education and Draupadi’s swayamvara.'],
+  ['Sabha','Yudhishthira holds the Rajasuya. A game of dice costs him his kingdom.'],
+  ['Vana','The Pandavas spend twelve years in the forest. A Yaksha questions Yudhishthira.'],
+  ['Virata','The brothers and Draupadi live in disguise in the court of Virata.'],
+  ['Udyoga','Krishna travels to Hastinapura to seek peace. Both sides gather allies.'],
+  ['Bhishma','The Bhagavad Gita and the first ten days of battle, ending with Bhishma’s fall.'],
+  ['Drona','Drona takes command. Abhimanyu enters the Chakravyuha.'],
+  ['Karna','Karna leads the Kaurava army and faces Arjuna.'],
+  ['Shalya','Shalya takes command. Bhima and Duryodhana fight with gadās.'],
+  ['Sauptika','Ashwatthama attacks the sleeping camp after the battle.'],
+  ['Stri','Gandhari and the women of the two families mourn the dead.'],
+  ['Shanti','Yudhishthira asks Bhishma how a king should govern.'],
+  ['Anushasana','Bhishma answers questions on conduct and recites Vishnu Sahasranama.'],
+  ['Ashvamedhika','Arjuna follows the horse of Yudhishthira’s Ashvamedha yajna.'],
+  ['Ashramavasika','Dhritarashtra, Gandhari and Kunti retire to the forest.'],
+  ['Mausala','The Yadavas fight among themselves at Prabhasa. Krishna leaves the world.'],
+  ['Mahaprasthanika','The Pandavas and Draupadi set out on their final journey.'],
+  ['Svargarohana','Yudhishthira searches for his brothers and Draupadi in the afterlife.']
 ];
-
+const battles=[['1–10','Bhishma leads the Kauravas. On the tenth day Arjuna advances with Shikhandi.'],['11–15','Drona takes command. Abhimanyu dies on day 13 and Arjuna pursues Jayadratha the next day.'],['16–17','Karna leads the army until his duel with Arjuna.'],['18','Yudhishthira kills Shalya. Bhima faces Duryodhana by the lake.']];
 export default function Page(){
   const enhancement=getHubEnhancement('mahabharata');
   const releases=fullSongs.filter(v=>v.themes.includes('Mahabharata'));
   const uthParth=releases.find(v=>v.slug==='uth-parth');
-  const sources=hubSources.mahabharata??[];
+  const sources=[...(hubSources.mahabharata??[]),{label:'Mahabharata · K. M. Ganguli translation, Books 1–18',href:'https://sacred-texts.com/categories/mahabharata',note:'Books 6–9 cover the battle. The genealogy below follows the royal line of succession.'}];
   const citations=citationUrls(sources);
   return <>
     <JsonLd data={{'@context':'https://schema.org','@type':'CollectionPage',name:'Mahabharata | RudraNāda',description:'RudraNāda music and story pathways through the Mahabharata.',url:site.url+'/mahabharata',mainEntity:{'@type':'ItemList',itemListElement:releases.map((v,index)=>({'@type':'ListItem',position:index+1,name:v.title,url:site.url+'/music/'+v.slug}))},citation:citations}}/>
 
-    <section className="pageHero mahabharataHero"><div className="shell"><Breadcrumbs items={[{label:'Mahabharata',href:'/mahabharata'}]}/><div className="eyebrow">Mahabharata</div><h1>The Mahabharata does not give easy people easy choices.</h1><p>Vows become burdens. Loyalty becomes dangerous. Dharma changes shape depending on who is standing where. We enter the epic through the people who had to choose.</p>{uthParth&&<div className="heroActions"><Link className="button" href="/music/uth-parth">Begin on Kurukshetra</Link><Link className="button buttonGhost" href="/music">Hear all music</Link></div>}</div></section>
-
-    <section className="section compactSection"><div className="shell"><div className="hubLongform"><QuickAnswer answer={enhancement.quickAnswer} takeaways={enhancement.keyTakeaways}/></div></div></section>
-
-    <section className="section"><div className="shell"><div className="sectionHead"><div><div className="eyebrow">Before the teaching</div><h2>First, Arjuna’s hand begins to tremble.</h2></div><p>The Bhagavad Gita does not begin with a calm philosopher asking a tidy question. It begins with a warrior looking at teachers, relatives and friends across the battlefield and losing the will to act.</p><p><Link href="/bhagavad-gita">Read the Bhagavad Gita guide: all 18 chapters, key teachings and source notes →</Link></p></div>{uthParth&&<div className="featuredRelease"><MusicCard entry={uthParth}/><div className="featuredCopy"><h3>Uth Parth</h3><p>The song follows that movement from collapse to action. Its page now includes the lyrics, their meaning, the Kurukshetra setting and the Gita verses behind lines about the self, karma, Vishwaroopa and Time.</p><Link href="/music/uth-parth">Enter the song and the Gita behind it →</Link></div></div>}</div></section>
-
-    <section className="section"><div className="shell"><div className="sectionHead"><div><div className="eyebrow">Five lives</div><h2>Five ways into the same war.</h2></div><p>You do not need to understand the entire Mahabharata before it can speak to you. Begin with one life. The rest of the epic will slowly gather around it.</p></div><div className="pathwayGrid">{pathways.map(item=><Link className="pathwayCard" href={item.href} key={item.title}><span>{item.title}</span><p>{item.text}</p><strong>Enter →</strong></Link>)}</div></div></section>
-
-    <section className="section"><div className="shell">
-      <div className="featuredEssay">
-        <div className="eyebrow">A harder look at Karna</div>
-        <h2>Karna becomes smaller when we make him only a victim or only a villain.</h2>
-        <p>Our new essay follows his birth, Duryodhana, Draupadi, his kavach and kundal, Kunti and his death, including the manuscript question around Draupadi’s famous svayamvara rejection.</p>
-        <Link href="/articles/karna-mahabharata-story-text-popular-retellings">Read the Karna essay →</Link>
+    <Heading name="Mahabharata" path="/mahabharata" title="Mahabharata"/>
+    <div className="shell edition">
+      <div className="illustrated">
+        {uthParth&&<Player song={uthParth} art={chariot} alt="Krishna and Arjuna on the battlefield"/>}
+        <div><h2>Before the first arrow</h2><p>Arjuna recognises his teacher Drona and his grandfather Bhishma in the army facing him. How can he fight the men who raised and trained him? His conversation with Krishna forms the Bhagavad Gita, part of the Bhishma Parva.</p>
+        <Link className="ink" href="/bhagavad-gita">Read the 18 chapters of the Gita →</Link></div>
       </div>
-    </div></section>
-
-    <section className="section"><div className="shell"><div className="sectionHead"><div><div className="eyebrow">Mahabharata in music</div><h2>Hear the epic through its people.</h2></div><p>These songs do not replace the text. They give a character, a vow or a moment enough emotional weight to make you want to return to the story.</p></div><div className="grid3">{releases.map(v=><MusicCard entry={v} key={v.videoId}/>)}</div></div></section>
-
-    <section className="section sacredStatement"><div className="shell"><div className="eyebrow">How we tell it</div><h2>We would rather say “this is a later telling” than make the story sound simpler than it is.</h2><p>When a song follows a specific passage, we point to it. When a beloved detail comes from a later or regional tradition, we name that layer. When RudraNāda invents a line for dramatic effect, we call it our interpretation.</p></div></section>
-
+      <nav className="scriptLinks" aria-label="Mahabharata guide"><a href="#family">Kuru family</a><a href="#parvas">18 Parvas</a><a href="#war">War chronology</a><a href="#songs">Songs</a></nav>
+      <section id="family"><h2>The Kuru family</h2>
+        <div className="lineage"><div>Shantanu and Ganga’s son <b>Bhishma</b> gives up his claim to the throne.</div>
+        <div>Shantanu and Satyavati’s son <b>Vichitravirya</b> becomes king after his brother Chitrangada.</div></div>
+        <p>Vichitravirya dies without children. At Satyavati’s request, her son Vyasa fathers the next generation through niyoga. Dhritarashtra, Pandu and Vidura grow up together.</p>
+        <div className="branches">
+          <div><Portrait slug="krishna"/><h3>Krishna’s cousins</h3><p>Krishna’s father Vasudeva is Kunti’s brother. Before her marriage to Pandu, Kunti gives birth to <Link className="ink" href="/articles/karna-mahabharata-story-text-popular-retellings">Karna</Link>.</p></div>
+          <div><h3>Dhritarashtra and Gandhari</h3><p>Their hundred sons include Duryodhana and Dushasana. Duhshala is their daughter.</p></div>
+          <div><h3>Pandu, Kunti and Madri</h3><p>Yudhishthira, Bhima and Arjuna are Kunti’s sons. Madri’s sons are Nakula and Sahadeva. The five Pandavas marry Draupadi.</p></div>
+        </div><p>Arjuna and Subhadra’s son Abhimanyu marries Uttara. Their son Parikshit succeeds Yudhishthira.</p>
+      </section>
+      <section id="parvas"><h2>The 18 Parvas</h2><p>Choose a book for a short account of the events it covers.</p><div className="books">{parvas.map(([name,summary],i)=><details key={name}><summary><b>{String(i+1).padStart(2,'0')}</b> {name} Parva</summary><p>{summary}</p>{i===5&&<Link className="ink" href="/bhagavad-gita">Bhagavad Gita →</Link>}{i===12&&<Link className="ink" href="/stotrams/vishnu-sahasranama">Vishnu Sahasranama →</Link>}</details>)}</div></section>
+      <section id="war"><h2>The war at Kurukshetra</h2>{battles.map(([days,event])=><div className="timeline" key={days}><b>{days==='18'?'Day':'Days'} {days}</b><span>{event}</span></div>)}</section>
+      <section id="songs"><h2>Characters in song <Link href="/music">All music →</Link></h2><div className="grid3">{releases.map(v=><MusicCard key={v.videoId} entry={v}/>)}</div></section>
+    </div>
     <section className="section"><div className="shell"><div className="hubLongform"><FaqSection items={enhancement.faq}/></div></div></section>
     <SourcePanel sources={sources}/>
   </>

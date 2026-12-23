@@ -1,9 +1,9 @@
 import type {Article} from './content';
 export const nachiketa:Article={
   "slug": "nachiketa-three-boons-yama-katha-upanishad",
-  "title": "The Three Boons of Nachiketa and the Question Yama Tried to Turn Away",
+  "title": "Nachiketa’s Three Boons in the Katha Upanishad",
   "seoTitle": "Nachiketa and Yama | Three Boons in the Katha Upanishad",
-  "dek": "Death offers a boy three wishes. The first is for his father, the second concerns a fire, and the third makes Death ask him to choose again.",
+  "dek": "After three nights outside Yama’s home, Nachiketa asks for peace with his father. His third request is the one Yama hesitates to grant.",
   "description": "Follow Nachiketa’s three boons in the Katha Upanishad, his three nights at Yama’s house and the difference between shreyas and preyas.",
   "publishedAt": "2026-12-25T08:00:00+05:30",
   "category": "Guru Bodha",
@@ -32,7 +32,7 @@ export const nachiketa:Article={
       "id": "section-1",
       "heading": "A boy watches the gifts leave home",
       "paragraphs": [
-        "Of all the things a child might ask from the lord of death, the first wish of Nachiketa is especially moving. He wants to go home and have his father speak to him kindly. A young person can stand at the threshold of a great mystery and still wonder how he will be received when he walks back through his own door.",
+        "When Yama offers Nachiketa three boons, the boy asks for something simple first. He wants his father to greet him without anger when he comes home. In verse 1.1.10 he even asks that his father recognise him when Yama sends him back. What happened between them before he left?",
         "The Kaṭha Upaniṣad gives that wish a history. Its opening scene takes place at a sacrifice. Vājaśravasa is giving away his possessions. His son Nachiketa watches as the gifts intended for the officiants are being led away. The language suddenly slows down over the condition of the cows. Their drinking and grazing are behind them. They have yielded their milk. Their strength has gone.",
         "Imagine following one of those animals home. What will the recipient be able to do with the gift? What will it take to care for her? The boy sees consequences extending beyond the moment in which his father is seen to give. The text records his fear that gifts of this kind lead the giver to worlds without joy.",
         "What has entered the boy at this moment? The word in 1.1.2 is śraddhā. We often translate it as faith. Here one of the first things faith does is make a child ask a difficult question. In his commentary Śaṅkara draws attention to the boy’s desire for his father’s welfare. That detail changes the sound of the conversation that follows."

@@ -1,9 +1,9 @@
 import type {Article} from './content';
 export const sudama:Article={
   "slug": "krishna-sudama-story-poha-rukmini",
-  "title": "Krishna and Sudama, the Handful of Poha and Rukmini’s Hand",
+  "title": "Why Rukmini Stopped Krishna After One Handful of Poha",
   "seoTitle": "Krishna and Sudama Story | Why Rukmini Stopped Krishna",
-  "dek": "Sudama brings four handfuls of flattened rice to Dvaraka. Krishna eats one. Why does Rukmini reach for His hand as He takes another?",
+  "dek": "Sudama brings Krishna four handfuls of poha wrapped in an old cloth. Why does Rukmini take Krishna’s hand as he reaches for a second helping?",
   "description": "Read the friendship of Krishna and Sudama in Bhagavata Purana 10.80–81, from their night in the forest to the rice, Rukmini and the journey home.",
   "publishedAt": "2026-12-27T08:00:00+05:30",
   "category": "Krishna",
@@ -32,8 +32,8 @@ export const sudama:Article={
       "id": "section-1",
       "heading": "How many handfuls did Krishna eat?",
       "paragraphs": [
-        "There are two numbers to keep beside you when you tell the story of Krishna and Sudama to a child. Four handfuls leave a poor household in a piece of worn cloth. One handful reaches Krishna’s mouth before Rukmini intervenes. Between those two moments an entire friendship comes back to life.",
-        "The numbers belong to different chapters of the tenth book of the Śrīmad Bhāgavatam. The first appears in 10.80.14, as Sudama’s wife prepares something for her husband to carry. The second comes in 10.81.10, after Krishna has welcomed His guest and the two men have remembered an extraordinary night from their days as students.",
+        "Sudama tries to hide the bundle he has brought to Dvaraka. What can he offer Krishna in a palace full of riches? Krishna takes the little parcel from him and finds four handfuls of flattened rice.",
+        "The four handfuls Sudama brings and the one Krishna eats appear in different chapters of the tenth book of the Śrīmad Bhāgavatam. The first appears in 10.80.14, as Sudama’s wife prepares something for her husband to carry. The second comes in 10.81.10, after Krishna has welcomed His guest and the two men have remembered an extraordinary night from their days as students.",
         "There is a third detail worth looking for as we read. Several times in these chapters someone takes another person’s hand. In one scene it is difficult to see even the ground underfoot. In another a queen interrupts the Lord of Dvaraka in the middle of a meal. Follow the hands and you will find much of the meaning of the story."
       ]
     },

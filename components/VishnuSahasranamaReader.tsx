@@ -1,3 +1,4 @@
+import {SizeControls} from "./Explore";
 import Link from 'next/link';
 import {scriptMeta,toIndicScript,type IndicScript} from '@/lib/indic-script';
 import {toIast} from '@/lib/sanskrit-iast';
@@ -72,6 +73,7 @@ export function VishnuSahasranamaReader({script}:{script:ReaderScript}){
     </div></div>
 
     <div className="stotraUtility shell">
+      <SizeControls/>
       <nav className="stotraJumpNav" aria-label="Jump to section">
         <a href="#purva-pithika">Opening</a>
         <a href="#dhyana">Dhyānam</a>

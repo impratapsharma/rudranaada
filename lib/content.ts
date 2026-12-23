@@ -56,7 +56,7 @@ import {leaf} from './leaf-article';
 import {gita1866Article} from './gita-1866-article';
 
 const originalArticles:Article[]=[
-  {slug:'why-rudranaada-exists',title:'Why We Sing the Old Stories',dek:'Because a story remembered only as information grows distant. A story sung can enter the breath.',description:'Why RudraNāda brings music, story and reflection together around India’s epic and devotional traditions.',publishedAt:'2026-09-21',readingMinutes:5,category:'RudraNāda',author:'Pratap Sharma',tags:['RudraNāda','Indian epics','devotional music'],body:[
+  {slug:'why-rudranaada-exists',title:'Why We Sing the Old Stories',dek:'How we turn an episode from an epic into a song, and where to find the original passage.',description:'Why RudraNāda brings music, story and reflection together around India’s epic and devotional traditions.',publishedAt:'2026-09-21',readingMinutes:5,category:'RudraNāda',author:'Pratap Sharma',tags:['RudraNāda','Indian epics','devotional music'],body:[
     {paragraphs:['The stories of Krishna, Rama, Shiva, Devi and Hanuman have never lived only in books. They have travelled through recitation, song, temple courtyards, family memory, festivals, theatre, argument and prayer. Every generation has received them through a living voice.','RudraNāda began with a simple feeling: music can make an old story suddenly feel present. A line enters the ear, an image stays behind, and a question begins. Who was Karna before the battlefield? Why did Arjuna lower his bow? What does Kali destroy? Why does Hanuman’s strength always bend toward service?']},
     {heading:'A song should open a door',paragraphs:['We do not want the music to be the end of the encounter. If a song moves you, the next step should be waiting: the story behind it, the words, the source, the meaning, the places where tradition agrees and the places where it does not.','That is what this website is for. You may arrive because of a four-minute song and leave having read a verse of the Gita, discovered a character you misunderstood, or found a mantra you want to sit with quietly.']},
     {heading:'Devotion deserves care',paragraphs:['A mantra is not a caption. A deity is not an aesthetic. An epic is not a pile of trivia waiting to be turned into content.','So we try to keep three things separate when they need to be separate: what a text actually says, what later traditions and regional retellings add, and what RudraNāda creates as artistic interpretation. Devotion is not weakened by this care. It becomes more trustworthy.']},
@@ -80,12 +80,12 @@ const originalArticles:Article[]=[
 export const articles:Article[]=[leaf,gita1866Article,gita121314Article,dhruvaTapasArticle,vishnuSahasranamaOriginArticle,mahishasuramardiniArticle,annapurnaDeviArticle,mahamrityunjayaMantraArticle,gita635Article,vibhishanaSharanagatiArticle,damodaraLilaArticle,hanumanOceanEncountersArticle,gita247Article,ganeshaVighneshwaraArticle,gajendraMokshaArticle,kanakadharaArticle,bhajaGovindamArticle,rasaLilaArticle,dakshinamurtiArticle,neelkanthaArticle,adiShankaracharyaArticle,narasimhaPillarArticle,vishvarupaArticle,hanumanForgotPowersArticle,...researchArticles.filter(article=>article.category!=='Festivals'),...originalArticles];
 
 export const deityHubs=[
-  {slug:'krishna',name:'Krishna',description:'Friend, charioteer, teacher and the divine presence at the heart of the Bhagavad Gita.'},
-  {slug:'shiva',name:'Shiva',description:'Stillness and storm, ascetic and householder, dissolution and the silence that remains.'},
-  {slug:'devi',name:'Devi',description:'The Divine Mother approached through tenderness, power, protection and fierce transformation.'},
-  {slug:'hanuman',name:'Hanuman',description:'Strength offered in service, courage without vanity and devotion centered on Rama.'},
-  {slug:'narasimha',name:'Narasimha',description:'The fierce protection of Prahlada and a form that breaks every condition placed around the divine.'},
-  {slug:'parashurama',name:'Parashurama',description:'A warrior-sage whose stories refuse simple answers about anger, justice, power and dharma.'}
+  {slug:'krishna',name:'Krishna',description:"Yashoda ties Krishna to a mortar. Years later, Arjuna asks him to drive his chariot."},
+  {slug:'shiva',name:'Shiva',description:"Why does Shiva have a blue throat? The story begins with the churning of the ocean."},
+  {slug:'devi',name:'Devi',description:"Durga rides into battle against Mahishasura. In Kashi, Annapurna holds a ladle and a bowl."},
+  {slug:'hanuman',name:'Hanuman',description:"How could Sita recognise a messenger she had never met? Hanuman carried Rama’s ring."},
+  {slug:'narasimha',name:'Narasimha',description:"Prahlada says Vishnu is everywhere. His father points to a pillar in the palace."},
+  {slug:'parashurama',name:'Parashurama',description:"After Rama’s wedding in Mithila, another Rama approaches the travelling party with a bow."}
 ];
 
 export const getArticle=(slug:string)=>articles.find(a=>a.slug===slug);
