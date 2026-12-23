@@ -12,6 +12,9 @@ export const metadata:Metadata={
   alternates:{canonical:'/festivals/2027'}
 };
 
+const references=Object.entries(calendarSources);
+const sourceNumbers=new Map(references.map(([key],index)=>[key,index+1]));
+
 export default function Page(){
   return <>
     <JsonLd data={{
@@ -33,9 +36,7 @@ export default function Page(){
 
     <section className="section compactSection"><div className="shell">
       <div className="calendarNotice">
-        <strong>Which calendar should I follow?</strong>
-        <p>Sringeri’s Kannada Panchanga covers the start of 2027 through Ugadi on 7 April. Later South Indian dates are provisional until the next edition is available. For North India we use Drik Panchang for New Delhi. Regional entries link to their own calendars.</p>
-        <p>Use your temple or city panchanga for puja and parana times. <a href="#sources">See the sources</a></p>
+        <p>For exact puja and parana times, check your local temple or city panchanga. <a href="#sources">Calendar sources ↓</a></p>
       </div>
       <nav className="monthJump" aria-label="Jump to month">
         {festivalsByMonth2027.filter(m=>m.festivals.length).map(m=><a href={'#'+m.name.toLowerCase()} key={m.name}>{m.name}</a>)}
@@ -58,7 +59,7 @@ export default function Page(){
               <div className="festivalRegion">{item.region}</div>
               <div className="festivalNote">
                 {isProvisional(item)&&<strong>Provisional · </strong>}
-                <a href={calendarSources[item.source].href}>{calendarSources[item.source].label} ↗</a>
+                <a href={'#source-'+sourceNumbers.get(item.source)} aria-label={'Source for '+item.name}>Source {sourceNumbers.get(item.source)} ↓</a>
               </div>
               {item.note&&<div className="festivalNote">{item.note}</div>}
             </div>
@@ -80,8 +81,14 @@ export default function Page(){
       <div className="calendarSources" id="sources">
         <div className="eyebrow">Calendar sources</div>
         <h2>How we checked the dates</h2>
-        <p><a href={calendarSources.sringeri.href}>Sri Sringeri Sharada Peetham, Kannada Panchanga (PDF)</a> · See pages 49–54 for January through Ugadi. <a href="https://www.sringeri.net/gallery/downloadables/panchangam">Panchanga editions</a></p>
-        <p>Drik Panchang provides the <a href={calendarSources.north.href}>North Indian calendar</a>, <a href={calendarSources.kannada.href}>Kannada calendar</a> and <a href={calendarSources.tamil.href}>Tamil calendar</a>. Check the location shown when opening a link.</p>
+        <ol>
+          {references.map(([key,source],index)=><li key={key} id={'source-'+(index+1)} style={{scrollMarginTop:'6rem'}}>
+            <div className="sourceReference">
+              <strong><a href={source.href} target="_blank" rel="noreferrer">{source.label} ↗</a></strong>
+              <span>{source.note}{key==='sringeri'&&<> <a href="https://www.sringeri.net/gallery/downloadables/panchangam">Browse Panchanga editions ↗</a></>}</span>
+            </div>
+          </li>)}
+        </ol>
         <p><Link href="/festivals">All festival guides →</Link> · <Link href="/festivals/2026">2026 calendar archive</Link></p>
       </div>
     </div></section>

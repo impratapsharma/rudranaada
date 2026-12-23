@@ -2,7 +2,7 @@ export const calendarSources = {
   sringeri: {
     label:'Sri Sringeri Sharada Peetham · Kannada Panchanga',
     href:'https://www.sringeri.net/assets/documents/panchangam/2026-27_Paraabhava_Kannada_Panchanga.pdf#page=49',
-    note:'Parabhava, PDF pages 49–54. The final entry marks Chaitra Shukla Pratipada on 7 April.'
+    note:'The Parabhava edition covers dates through Ugadi on 7 April 2027 (PDF pages 49–54). Later South Indian dates are provisional until the next edition is available.'
   },
   north: {
     label:'Drik Panchang · Hindu calendar · New Delhi',

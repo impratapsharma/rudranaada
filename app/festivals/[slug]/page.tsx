@@ -48,7 +48,7 @@ export default async function Page({params}:{params:Promise<{slug:string}>}){
     <div className="eyebrow">Festival guide</div>
     <h1>{guide.title}</h1>
     <p className="lede">{guide.dek}</p>
-    <p className="festivalNote">{provisional&&'South Indian dates after Ugadi are provisional pending the next Sringeri Panchanga. '}<Link href="/festivals/2027">2027 calendar and regional sources →</Link></p>
+    <p className="festivalNote"><Link href="/festivals/2027">View the 2027 festival calendar →</Link></p>
 
     <div className="articleMeta">
       <span>{new Date(guide.publishedAt).toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})}</span>
@@ -79,7 +79,9 @@ export default async function Page({params}:{params:Promise<{slug:string}>}){
       </div>
     </section>}
 
-    {guide.sources&&guide.sources.length>0&&<section className="articleSources"><div className="eyebrow">Research references</div><h2>Texts and references consulted</h2><p className="sourceIntro">Linked to the source where a stable public reference is available.</p>{guide.sources.map(source=>{const href=resolveSourceHref(source);return <div className="sourceReference" key={source.label}>{href?<strong><a href={href} target="_blank" rel="noreferrer">{source.label} ↗</a></strong>:<strong>{source.label}</strong>}{source.note&&<span>{source.note}</span>}</div>})}</section>}
+    {guide.sources&&guide.sources.length>0&&<section className="articleSources"><div className="eyebrow">Research references</div><h2>Texts and references consulted</h2>
+      {provisional&&<p className="sourceIntro">South Indian dates after Ugadi are provisional until the next Sringeri Panchanga is available. <Link href="/festivals/2027#sources">See calendar sources →</Link></p>}
+      {guide.sources.map(source=>{const href=resolveSourceHref(source);return <div className="sourceReference" key={source.label}>{href?<strong><a href={href} target="_blank" rel="noreferrer">{source.label} ↗</a></strong>:<strong>{source.label}</strong>}{source.note&&<span>{source.note}</span>}</div>})}</section>}
     <div className="tagRow">{guide.tags.map(tag=><span className="tag" key={tag}>{tag}</span>)}</div>
   </article></div>;
 }

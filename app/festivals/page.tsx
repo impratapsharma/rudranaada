@@ -44,7 +44,7 @@ export default function Page(){
         <div>
           <div className="eyebrow">2027 Hindu Festival Calendar</div>
           <h2>Find a festival by month.</h2>
-          <p>Sringeri’s Kannada Panchanga covers dates through Ugadi on 7 April. Later South Indian dates are provisional. North Indian dates follow Drik Panchang for New Delhi.</p>
+          <p>Browse festival dates by month, check the tithi and see how celebrations differ across regions.</p>
         </div>
         <Link className="button" href="/festivals/2027">Open 2027 calendar</Link>
       </div>
