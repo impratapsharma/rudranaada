@@ -1,11 +1,13 @@
+import {calendarSources} from './calendar-sources';
 import type {Article} from './content';
 export const vaikunthaEkadashiArticle:Article={
   "slug": "vaikuntha-ekadashi",
-  "title": "Vaikuntha Ekadashi 2026: Mokshada Ekadashi, Vrat Katha, Timings and Significance",
-  "seoTitle": "Vaikuntha Ekadashi 2026: Date, Parana Time, Vrat Katha & Meaning",
-  "dek": "On 20 December, three sacred memories meet: the opening of Vaikuntha Dwaram, the story of King Vaikhanasa and the teaching of the Bhagavad Gita.",
-  "description": "Vaikuntha Ekadashi and Mokshada Ekadashi 2026 fall on 20 December. Check Bengaluru tithi and parana timings, vrat katha, Gita Jayanti and puja traditions.",
+  "title": "Vaikuntha Ekadashi in 2027 and the Date of Mokshada Ekadashi",
+  "seoTitle": "Vaikuntha Ekadashi 2027 | Mokshada Ekadashi and Gita Jayanti",
+  "dek": "Mokshada Ekadashi and Gita Jayanti fall on 9 December 2027. Why does the calendar show no Vaikuntha Ekadashi in 2027?",
+  "description": "Learn why Drik Panchang lists no Vaikuntha Ekadashi in 2027, when to observe Mokshada Ekadashi, and what Vaikuntha Dwaram means for devotees.",
   "publishedAt": "2026-12-20",
+  "updatedAt": "2026-12-23",
   "readingMinutes": 8,
   "category": "Festivals",
   "author": "Pratap Sharma",
@@ -24,28 +26,25 @@ export const vaikunthaEkadashiArticle:Article={
     "alt": "A stone South Indian temple gateway illuminated by rows of oil lamps before sunrise",
     "caption": "The Vaikuntha gateway expresses a living devotional tradition. Conceptual illustration, not a photograph of a particular temple."
   },
-  "quickAnswer": "Vaikuntha Ekadashi (Mukkoti Ekadashi), Mokshada Ekadashi and Gita Jayanti coincide on Sunday, 20 December 2026. In Bengaluru, Ekadashi tithi begins at 10:09 PM on 19 December and ends at 8:14 PM on 20 December. The general Vaikuntha Ekadashi parana window is 6:37–8:53 AM on 21 December (IST); the ISKCON panchang lists 6:37–10:24 AM. Follow the calendar of your own tradition and location.",
+  "quickAnswer": "Drik Panchang lists no Vaikuntha Ekadashi (Mukkoti Ekadashi) between 1 January and 31 December 2027. Mokshada Ekadashi and Gita Jayanti fall on Thursday, 9 December. The two Ekadashis follow different rules and can fall on separate dates.",
   "keyTakeaways": [
-    "20 December 2026 is both the Margashirsha Shukla Ekadashi and the Vaikuntha Ekadashi of Dhanurmasa.",
+    "Mokshada Ekadashi follows the lunar month of Margashirsha. Vaikuntha Ekadashi follows the solar month of Dhanurmasa.",
     "Parana means the traditional conclusion of the vrat on Dwadashi; timings vary by place and sampradaya.",
     "The Mokshada Ekadashi vrat katha tells of King Vaikhanasa seeking the liberation of his father.",
     "Gita Jayanti remembers Sri Krishna's teaching to Arjuna, including the promise of refuge in Gita 18.66.",
-    "Tirumala's official 2026 Vaikuntha Dwara darshan observance runs from 20–29 December."
+    "Check the temple’s own announcements for Vaikuntha Dwara darshan dates and admission arrangements."
   ],
   "body": [
     {
-      "heading": "Ekadashi today: date and parana timings in Bengaluru",
+      "heading": "Which Ekadashi falls on 9 December 2027?",
       "paragraphs": [
-        "The sacred day arrives this year on Sunday, 20 December 2026. According to the Bengaluru panchang, the eleventh lunar tithi of the bright fortnight of Margashirsha is present at sunrise. It is also the Shukla Ekadashi during the solar month of Dhanurmasa, celebrated across South India as Vaikuntha Ekadashi.",
-        "Panchang timings are local, not universal. The following values are for Bengaluru in Indian Standard Time, from Drik Panchang’s 2026 Vaikuntha Ekadashi and ISKCON Ekadashi calendars. A family following a different matha, temple or regional panchang should use its own prescribed window."
+        "On Thursday, 9 December, devotees observe Mokshada Ekadashi and remember Krishna’s teaching to Arjuna on Gita Jayanti. Dhanurmasa begins later in December. The bright fortnight’s Ekadashi within that solar month falls outside the 2027 calendar year.",
+        "The following times apply to Mokshada Ekadashi in New Delhi. Use your own city and sampradaya when checking parana."
       ],
       "items": [
-        "Ekadashi tithi begins: Saturday, 19 December 2026, 10:09 PM.",
-        "Ekadashi tithi ends: Sunday, 20 December 2026, 8:14 PM.",
-        "Vrat observance: Sunday, 20 December 2026.",
-        "Parana (general Vaikuntha Ekadashi calendar): Monday, 21 December, 6:37–8:53 AM.",
-        "Parana (ISKCON Bengaluru panchang calculation): Monday, 21 December, 6:37–10:24 AM.",
-        "Dwadashi tithi ends: Monday, 21 December, 5:36 PM."
+        "Ekadashi tithi begins at 2:58 am IST on Thursday, 9 December.",
+        "Ekadashi tithi ends at 3:19 am IST on Friday, 10 December.",
+        "Drik Panchang gives a New Delhi parana window of 1:16 to 3:20 pm IST on Friday, 10 December."
       ]
     },
     {
@@ -53,14 +52,14 @@ export const vaikunthaEkadashiArticle:Article={
       "paragraphs": [
         "Ekadashi means the eleventh. A Hindu lunar month has two such tithis, one in Shukla Paksha as the moon waxes and another in Krishna Paksha as it wanes. Vaishnava traditions dedicate both to Bhagavan Vishnu; different Ekadashis have their own names, stories and observances.",
         "A vrata is a religious commitment, not merely a change of menu. In the Ekadashi tradition, worship, remembrance of Vishnu, recitation and restraint belong together. Upavasa is the religious observance of fasting; it is not a measure of a person's worth or closeness to the Divine.",
-        "This particular Ekadashi occurs in Margashirsha. In Bhagavad Gita 10.35, Krishna says: मासानां मार्गशीर्षोऽहम् — among the months, I am Margashirsha. The verse is part of His description of divine manifestations, not a direct prescription of the Ekadashi vrat. It nevertheless gives the month a particular resonance for devotees reading the Gita."
+        "Mokshada Ekadashi occurs in Margashirsha. In Bhagavad Gita 10.35, Krishna says: मासानां मार्गशीर्षोऽहम् — among the months, I am Margashirsha. The verse is part of His description of divine manifestations, not a direct prescription of the Ekadashi vrat. It nevertheless gives the month a particular resonance for devotees reading the Gita."
       ]
     },
     {
       "heading": "Mokshada, Vaikuntha and Mukkoti: are they the same?",
       "paragraphs": [
         "Mokshada means bestowing moksha, or liberation. Mokshada Ekadashi is tied to Margashirsha Shukla Ekadashi in the lunar calendar. Vaikuntha Ekadashi is identified in South Indian temple traditions through the Shukla Ekadashi of Dhanurmasa, the solar period associated with the Sun's passage through Dhanu. Mukkoti Ekadashi is a familiar name for the latter observance in Telugu-speaking regions.",
-        "In 2026 these observances fall on the same day. That does not mean that every year, every calendar system or every regional festival calculation must necessarily produce an identical date. Their theological emphases also differ: the Mokshada katha centers on liberation through the vrata, while the Vaikuntha observance centers on Vishnu's abode and the temple gateway. Gita Jayanti remembers the revelation of His teaching as Krishna."
+        "The dates sometimes coincide. In 2027 only Mokshada Ekadashi appears in the civil year. The Mokshada katha centres on liberation through the vrata. In the Vaikuntha observance, devotees pass through a temple gateway that represents entry into Vishnu’s abode."
       ]
     },
     {
@@ -77,11 +76,11 @@ export const vaikunthaEkadashiArticle:Article={
       "paragraphs": [
         "Vaikuntha is the divine abode of Bhagavan Vishnu in Vaishnava theology. At many South Indian Vishnu temples, devotees mark this festival by passing through an especially sanctified entrance known as Vaikuntha Dwaram or Paramapada Vasal. Its opening is a ritual expression of the hope for refuge in the Lord and release from samsara, the cycle of birth and death.",
         "The physical act of approaching a doorway gives a visible shape to an otherwise difficult spiritual idea. The devotee is not simply travelling to a different place; the ceremony points toward the relationship between the individual soul and the Divine. Temple traditions understand that relationship in their own theological terms.",
-        "In Tirumala, the 2026 Vaikuntha Dwara darshan is officially scheduled from 20 through 29 December, with Dwadashi on 21 December. Tirumala Tirupati Devasthanams announced the ten-day arrangements on 17 December. Admission arrangements vary during the festival, so visitors should check the current official TTD announcements rather than treating the date alone as a darshan ticket. ISKCON Bangalore also lists festivities on 20 December at Hare Krishna Hill and Vaikuntha Hill."
+        "For a visit to Tirumala, check the current announcement from Tirumala Tirupati Devasthanams. The temple sets its own entry arrangements and darshan schedule."
       ]
     },
     {
-      "heading": "Why Gita Jayanti falls on this Ekadashi",
+      "heading": "Why Gita Jayanti falls on Mokshada Ekadashi",
       "paragraphs": [
         "Gita Jayanti commemorates the day on which tradition remembers Krishna giving the Bhagavad Gita to Arjuna on Kurukshetra. Arjuna has reached a crisis: his relationships, responsibilities, grief and sense of right action seem to pull him in opposite directions. Krishna does not simply tell him to feel better. The dialogue examines the self, action, knowledge, dharma, meditation, devotion and liberation.",
         "The closing instruction in Bhagavad Gita 18.66 is especially appropriate for reflection on Vaikuntha Ekadashi:",
@@ -118,7 +117,7 @@ export const vaikunthaEkadashiArticle:Article={
       "heading": "What are the traditional food customs, and what is parana?",
       "paragraphs": [
         "Many Ekadashi customs distinguish grain-free foods from ordinary meals and avoid cereals and pulses during the vrata. Some communities have more specific rules. These are descriptions of religious practice, not nutritional instructions. No one should feel required to go without food or water, interrupt prescribed medication or ignore their own health needs.",
-        "Parana is the formal ending of the observance on Dwadashi. Its window is calculated from local sunrise and the tithi, with additional distinctions in particular sampradayas. The Bengaluru timings above come from two published calendars and are not intended as a single rule for all families. Follow the tradition that guides your own vrata."
+        "Parana is the formal ending of the observance on Dwadashi. Its window is calculated from local sunrise and the tithi, with additional distinctions in particular sampradayas. Follow your own temple’s calendar for the local time."
       ]
     },
     {
@@ -130,20 +129,12 @@ export const vaikunthaEkadashiArticle:Article={
     }
   ],
   "sources": [
-    {
-      "label": "Drik Panchang — Vaikuntha Ekadashi 2026, Bengaluru",
-      "href": "https://www.drikpanchang.com/ekadashis/vaikuntha/vaikuntha-ekadashi-date-time.html?geoname-id=1277333&year=2026",
-      "note": "Local tithi, general parana window and Dwadashi end time."
-    },
-    {
-      "label": "Drik Panchang — ISKCON Ekadashi calendar, Bengaluru",
-      "href": "https://www.drikpanchang.com/iskcon/iskcon-ekadashi-list.html?geoname-id=1277333",
-      "note": "Mokshada Ekadashi and the ISKCON parana calculation."
-    },
+    calendarSources.vaikuntha,
+    calendarSources.mokshada,
     {
       "label": "ISKCON Bangalore — Vaikuntha Ekadashi",
       "href": "https://www.iskconbangalore.org/sri-vaikuntha-ekadashi/",
-      "note": "Dhanurmasa observance, Vaikuntha theology and 2026 Bengaluru celebrations."
+      "note": "The meaning of Vaikuntha Ekadashi in Dhanurmasa."
     },
     {
       "label": "ISKCON Bangalore — Ekadashi: Dates, Rituals and Significance",
@@ -154,11 +145,6 @@ export const vaikunthaEkadashiArticle:Article={
       "label": "ISKCON Seshadripuram — Glories of Moksada (Vaikuntha) Ekadasi",
       "href": "https://iskconseshadripuram.org/festivals/ekadashi/moksada/",
       "note": "Traditional Vaikhanasa and Parvata Muni vrat katha; Purana attribution as transmitted by the temple."
-    },
-    {
-      "label": "Tirumala Tirupati Devasthanams — Resolution 305, 18 November 2026",
-      "href": "https://www.tirumala.org/BoardResolutions/330_19865.pdf",
-      "note": "Official dates and 2026 Vaikuntha Dwara darshan arrangements."
     },
     {
       "label": "Bhagavad Gita 10.35 — IIT Kanpur Heritage",
@@ -194,26 +180,26 @@ export const vaikunthaEkadashiArticle:Article={
       "href": "/stotrams/vishnu-sahasranama"
     },
     {
-      "label": "Hindu festival calendar 2026",
-      "href": "/festivals/2026"
+      "label": "Hindu festival calendar 2027",
+      "href": "/festivals/2027"
     }
   ],
   "faq": [
     {
-      "question": "Which Ekadashi is today, 20 December 2026?",
-      "answer": "Sunday, 20 December 2026 is Mokshada Ekadashi, coinciding with Vaikuntha Ekadashi (Mukkoti Ekadashi) and Gita Jayanti."
+      "question": "Is there a Vaikuntha Ekadashi in 2027?",
+      "answer": "Drik Panchang lists none in the Gregorian year 2027. The 9 December observance is Mokshada Ekadashi and Gita Jayanti."
     },
     {
-      "question": "What is the Ekadashi parana time tomorrow in Bengaluru?",
-      "answer": "On Monday, 21 December 2026, the general Vaikuntha Ekadashi calendar gives 6:37–8:53 AM IST. Drik Panchang’s ISKCON calendar gives 6:37–10:24 AM IST. Follow your tradition and local calendar."
+      "question": "When is Mokshada Ekadashi parana in New Delhi?",
+      "answer": "Drik Panchang lists 1:16 to 3:20 pm IST on Friday, 10 December 2027 for New Delhi. Check your local panchanga for other cities."
     },
     {
       "question": "Is Mokshada Ekadashi the same as Vaikuntha Ekadashi?",
-      "answer": "They coincide in 2026. Mokshada Ekadashi is the Shukla Ekadashi of lunar Margashirsha, while Vaikuntha Ekadashi is the Shukla Ekadashi of solar Dhanurmasa in South Indian traditions."
+      "answer": "They can coincide in some years. Mokshada Ekadashi is the Shukla Ekadashi of lunar Margashirsha, while Vaikuntha Ekadashi is the Shukla Ekadashi of solar Dhanurmasa in South Indian traditions."
     },
     {
       "question": "What is special about the Vaikuntha Dwaram?",
-      "answer": "It symbolizes access to Vishnu’s divine abode in the temple observance of Vaikuntha Ekadashi. At Tirumala, the 2026 Vaikuntha Dwara darshan is scheduled from 20 to 29 December."
+      "answer": "It symbolizes access to Vishnu’s divine abode in the temple observance of Vaikuntha Ekadashi."
     },
     {
       "question": "Why is Gita Jayanti celebrated on Mokshada Ekadashi?",

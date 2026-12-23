@@ -7,6 +7,7 @@ export const rasaLilaArticle:Article={
   "dek": "Krishna’s Rasa Lila is the Bhāgavata Purāṇa’s account of divine love in Vṛndāvana, unfolding through the flute’s call, separation, song, reunion and dance. Sharad Purnima remembers this autumn moonlit līlā in many Krishna traditions. Its deepest movement is from wanting the Lord for oneself toward love offered without a bargain.",
   "description": "Explore Krishna’s Rasa Lila through Bhagavata Purana 10.29–33: the flute, gopis, Radha tradition, Gopi Gita and the connection with Sharad Purnima.",
   "publishedAt": "2026-10-21",
+  "updatedAt": "2026-12-23",
   "readingMinutes": 13,
   "category": "Krishna",
   "tableOfContents": true,
@@ -39,7 +40,7 @@ export const rasaLilaArticle:Article={
       "paragraphs": [
         "The connection begins with the Bhāgavata’s own landscape: autumn nights, flowering jasmine and the rising full moon. In 10.29.1–3, Sri Krishna looks upon the moonlit forest and plays his flute. The gopīs hear it and come to him. The season is part of the story’s atmosphere from its opening words.",
         "Braj and other Vaishnava traditions remember this autumn līlā on Sharad Purnima. The scriptural setting and the festival observance belong together, while remaining distinct kinds of evidence: the passage describes an autumn full moon; the living tradition gives that night a place in the worship calendar.",
-        "For readers planning this year’s observance, Sharad Purnima falls on Sunday, 25 October 2026 in the Indian calendar checked. Use the [Sharad Purnima guide](/festivals/sharad-purnima) for the festival overview and your local panchang for timings. Here, we follow the Krishna story behind the moonlit image."
+        "Sharad Purnima falls on Thursday, 14 October 2027 in New Delhi. Use the [Sharad Purnima guide](/festivals/sharad-purnima) for the festival overview and your local panchang for timings. Here, we follow the Krishna story behind the moonlit image."
       ]
     },
     {
@@ -204,8 +205,8 @@ export const rasaLilaArticle:Article={
       "answer": "Bhāgavata 10.33.3 describes Krishna entering between the gopīs in the circle through his divine power, with each experiencing his nearness. Traditional explanations receive this as divine līlā. Devotionally, the image can help readers contemplate Bhagavan’s intimate presence with many devotees, without treating that reflection as a separate scriptural statement."
     },
     {
-      "question": "When is Sharad Purnima in 2026, and what can I read?",
-      "answer": "Sharad Purnima falls on Sunday, 25 October 2026 in the Indian calendar checked. Local worship timings require a city-specific panchang. For a focused Krishna reading, begin with Bhāgavata 10.29.1–3, then chapter 31, and finish with 10.32.22 and 10.33.39. This reading suggestion is separate from any family or temple ritual requirements."
+      "question": "When is Sharad Purnima in 2027, and what can I read?",
+      "answer": "Sharad Purnima falls on Thursday, 14 October 2027 in New Delhi. Local worship timings require a city-specific panchang. For a focused Krishna reading, begin with Bhāgavata 10.29.1–3, then chapter 31, and finish with 10.32.22 and 10.33.39. This reading suggestion is separate from any family or temple ritual requirements."
     }
   ],
   "sources": [
@@ -245,9 +246,9 @@ export const rasaLilaArticle:Article={
       "note": "Independent translation and introductory notes used to cross-check the chapter sequence, circular dance and the term Rāsa Pañcādhyāyī."
     },
     {
-      "label": "Drik Panchang · Sharad Purnima 2026, New Delhi",
-      "href": "https://www.drikpanchang.com/purnima/sharad/sharad-purnima-date-time.html?geoname-id=1261481&year=2026",
-      "note": "Calendar check for Sunday, 25 October 2026. No universal city-independent puja time is asserted. Sources checked 21 October 2026."
+      "label": "Drik Panchang · Sharad Purnima 2027, New Delhi",
+      "href": "https://www.drikpanchang.com/calendars/hindu/hinducalendar.html?year=2027",
+      "note": "Calendar check for Thursday, 14 October 2027. No universal city-independent puja time is asserted."
     }
   ],
   "relatedLinks": [

@@ -6,7 +6,7 @@ import {site} from '@/lib/site';
 const pillars=[
   ['Mahabharata','Dharma becomes difficult when every choice has a cost. Enter through Krishna, Arjuna, Karna, Draupadi, Bhishma and Abhimanyu.','/mahabharata'],
   ['Ramayana','Exile, loyalty, love, kingship, loss and return across one of India’s most beloved story traditions.','/ramayana'],
-  ['Festivals','Dates are the doorway. Explore the stories, deities, regional traditions and meanings behind Hindu festivals.','/festivals'],
+  ['Festivals','Explore the 2027 Hindu festival calendar, regional traditions and stories behind each celebration.','/festivals'],
   ['Deities','Meet Krishna, Shiva, Devi, Hanuman, Narasimha and Parashurama through story, song and devotion.','/deities'],
   ['Guru Bodha','Reflections on the guru, the student, inquiry, discipline and what it means to truly learn.','/guru'],
   ['Mantras','Listen, understand and learn the difference between mantra, stotra, nāma-japa and sacred sayings.','/mantras'],
@@ -24,6 +24,16 @@ export default function Home(){return <>
   <section className="section"><div className="shell">
     <div className="sectionHead"><div><div className="eyebrow">Where to begin</div><h2>Follow the question that brought you here.</h2></div><p>A battlefield, a name of God, a teacher, a mantra, a story heard in childhood. There is no single doorway into these traditions.</p></div>
     <div className="grid5">{pillars.map(([title,text,href])=><Link className="card pillarCard" href={href} key={href}><div><strong>{title}</strong><p>{text}</p></div></Link>)}</div>
+  </div></section>
+
+  <section className="section compactSection"><div className="shell">
+    <div className="festivalCalendarFeature">
+      <div><div className="eyebrow">Festivals</div>
+        <h2>2027 Hindu Festival Calendar</h2>
+        <p>Makara Sankranti and Pongal fall on 15 January, Maha Shivaratri on 6 March and Ugadi on 7 April. Find dates and regional traditions for the rest of the year.</p>
+      </div>
+      <Link className="button" href="/festivals/2027">Browse by month →</Link>
+    </div>
   </div></section>
 
   <section className="section"><div className="shell">

@@ -1,3 +1,4 @@
+import {calendarSources} from './calendar-sources';
 import type {Article} from './content';
 
 const ramayanaImage={
@@ -15,33 +16,34 @@ const krishnaImage={
 const kaliImage={
   src:'https://i.ytimg.com/vi/c4IidET0umQ/maxresdefault.jpg',
   alt:'RudraNāda Mahakali artwork used with the Kali Puja section',
-  caption:'In Bengal and parts of eastern India, the Diwali new-moon night is also the great night of Kali Puja.'
+  caption:'In Bengal, lamps and late-night prayers to Kali mark the new moon of the Diwali season.'
 };
 
 export const diwaliArticles:Article[]=[
   {
     slug:'diwali-2026-date-meaning-five-days-stories',
-    title:'Diwali 2026: Date, Five Days, Stories, Meaning and Why It Is Celebrated',
-    seoTitle:'Diwali 2026 Date, 5 Days, Meaning & Why It Is Celebrated',
-    dek:'Diwali 2026 falls on 8 November. But the festival is much larger than one night: Rama, Lakshmi, Krishna, Kali, Govardhan, family rituals and regional traditions all meet in the same season.',
-    description:'Diwali 2026 date, five days of Diwali, Deepavali meaning, Lakshmi Puja, Rama and Krishna stories, regional traditions, Kali Puja, Govardhan Puja and Bhai Dooj explained simply.',
+    title:'Diwali 2027: Date, Five Days, Stories, Meaning and Why It Is Celebrated',
+    seoTitle:'Diwali 2027 Date, 5 Days, Meaning & Why It Is Celebrated',
+    dek:'Diwali 2027 falls on 29 October. But the festival is much larger than one night: Rama, Lakshmi, Krishna, Kali, Govardhan, family rituals and regional traditions all meet in the same season.',
+    description:'Diwali 2027 date, five days of Diwali, Deepavali meaning, Lakshmi Puja, Rama and Krishna stories, regional traditions, Kali Puja, Govardhan Puja and Bhai Dooj explained simply.',
     publishedAt:'2026-09-22',
+    updatedAt:'2026-12-23',
     readingMinutes:18,
     category:'Festivals',
     author:'Pratap Sharma',
-    tags:['Diwali 2026','Deepavali','Diwali date','Five days of Diwali','Lakshmi Puja','Dhanteras','Naraka Chaturdashi','Govardhan Puja','Bhai Dooj','Kali Puja'],
+    tags:['Diwali 2027','Deepavali','Diwali date','Five days of Diwali','Lakshmi Puja','Dhanteras','Naraka Chaturdashi','Govardhan Puja','Bhai Dooj','Kali Puja'],
     body:[
       {
         paragraphs:[
-          'Diwali 2026 falls on Sunday, 8 November, with the main Lakshmi Puja observed on Kartika Amavasya. But Diwali is not just one night and it does not have only one story. Across India, the festival season carries memories of Sri Rama, Goddess Lakshmi, Krishna and Narakasura, Govardhan, Kali, Bali, brothers and sisters, new account books, family meals and rows of lamps.',
+          'Diwali 2027 falls on Friday, 29 October, with the main Lakshmi Puja observed on Kartika Amavasya. But Diwali is not just one night and it does not have only one story. Across India, the festival season carries memories of Sri Rama, Goddess Lakshmi, Krishna and Narakasura, Govardhan, Kali, Bali, brothers and sisters, new account books, family meals and rows of lamps.',
           'That is why short explanations of Diwali often feel incomplete. “Good over evil” is true, but too broad. “Rama returned to Ayodhya” is important, but not the whole story. “Lakshmi is worshipped for wealth” is also too small. Diwali is better understood as a festival season in which different communities use light, cleaning, worship, food, family and memory to mark renewal.',
-          'This guide starts with the 2026 date, then moves through the main days, the major stories, regional differences and the simple question underneath all of them: why do people still light lamps on one of the darkest nights of the year?'
+          'This guide starts with the 2027 date, then moves through the main days, the major stories, regional differences and the simple question underneath all of them: why do people still light lamps on one of the darkest nights of the year?'
         ]
       },
       {
-        heading:'When is Diwali in 2026?',
+        heading:'When is Diwali in 2027?',
         paragraphs:[
-          'The main Diwali night in 2026 is Sunday, 8 November. Lakshmi Puja is observed during Kartika Amavasya. In New Delhi, for example, the Amavasya tithi begins late morning on 8 November and continues into 9 November. Exact puja times vary by city, so a local panchang should be used for the final muhurta.',
+          'New Delhi observes Diwali Lakshmi Puja on Friday, 29 October 2027, during Kartika Amavasya. Kolkata observes Kali Puja the previous night. Check your local panchang for the puja window.',
           'The wider Diwali season begins earlier with Dhanteras and continues after the main night with Govardhan Puja, Annakut, regional New Year observances and Bhai Dooj. Because the Hindu calendar follows tithis rather than midnight-to-midnight civil dates, some observances can overlap or shift by a day depending on place and ritual rule.'
         ]
       },
@@ -88,11 +90,11 @@ export const diwaliArticles:Article[]=[
         ]
       },
       {
-        heading:'Why is Kali Puja on the same night as Diwali?',
+        heading:'Why can Kali Puja and Lakshmi Puja fall on different dates?',
         paragraphs:[
-          'In Bengal and parts of eastern India, the same Amavasya night is also observed as Kali Puja or Shyama Puja. Instead of Lakshmi becoming the main divine presence of the night, worship turns toward Kali.',
+          'Kolkata observes Kali Puja, or Shyama Puja, on 28 October 2027. In New Delhi, Lakshmi Puja falls on 29 October. Both follow Amavasya, but the late-night worship of Kali and the evening worship of Lakshmi use different ritual windows.',
           'The mood is different. Lakshmi is welcomed into a clean and illuminated home. Kali is approached in the depth of the dark moon, as a fierce form associated with time, death, protection and transformation.',
-          'Modern public Kali Puja developed strongly in Bengal over the last several centuries. It should not be flattened into “another version of Lakshmi Puja.” The same night can carry a different devotional centre.'
+          'In Bengal, public Kali Puja grew over several centuries. The lamps around the murti illuminate a form of the Mother associated with time, protection and transformation.'
         ],
         image:kaliImage
       },
@@ -113,21 +115,21 @@ export const diwaliArticles:Article[]=[
       {
         heading:'Day 1: Dhanteras',
         paragraphs:[
-          'Dhanteras, or Dhantrayodashi, falls on 6 November in 2026. It is associated with auspicious beginnings, prosperity and Dhanvantari, the divine physician. Many people buy utensils, precious metal or household items on this day.',
+          'Dhanteras, or Dhantrayodashi, falls on 27 October in 2027. It is associated with auspicious beginnings, prosperity and Dhanvantari, the divine physician. Many people buy utensils, precious metal or household items on this day.',
           'The shopping is the visible part. The deeper idea is readiness. The festival season begins by preparing the home and asking what real prosperity should look like: health, enough food, useful work, stability and generosity.'
         ]
       },
       {
         heading:'Day 2: Naraka Chaturdashi or Choti Diwali',
         paragraphs:[
-          'Naraka Chaturdashi is observed on 8 November in many 2026 Indian calendars, while Kali Chaudas falls on 7 November in some western traditions. The tithi crosses the civil-date boundary, which is one reason simple “five consecutive dates” charts can be misleading.',
+          'Kali Chaudas falls on 27 October 2027. On 28 October, many South Indian families begin Deepavali with the oil bath of Naraka Chaturdashi.',
           'In Krishna traditions, the day remembers the fall of Narakasura. In many South Indian homes it is the heart of Deepavali: an early oil bath, new clothes, sweets and lamps.'
         ]
       },
       {
         heading:'Day 3: Diwali and Lakshmi Puja',
         paragraphs:[
-          'The main Diwali night is 8 November 2026. Diyas, Lakshmi Puja, family visits, sweets, gifts and decorations make this the most widely recognised part of the festival.',
+          'The main Diwali night is 29 October 2027. Diyas, Lakshmi Puja, family visits, sweets, gifts and decorations make this the most widely recognised part of the festival.',
           'Amavasya is a moonless night. That physical darkness gives the lamps their force. The festival does not wait for a bright sky. It makes light where light is needed.'
         ]
       },
@@ -135,14 +137,14 @@ export const diwaliArticles:Article[]=[
         heading:'Day 4: Govardhan Puja, Annakut and other regional traditions',
         paragraphs:[
           'Govardhan Puja is tied to the story of Krishna lifting Govardhan Hill to protect the people of Braj from Indra’s storm. Annakut, literally a “mountain of food,” is offered in many Vaishnava temples and homes.',
-          'In 2026, major calendars place Govardhan Puja around 9–10 November depending on location and ritual timing. Bengaluru calendars commonly place it on 10 November. This is exactly why local panchang context matters.',
+          'Govardhan Puja falls on Saturday, 30 October 2027 in the New Delhi calendar. Many temples celebrate Annakut with a mountain of offerings.',
           'Elsewhere the day may be known through Bali Pratipada, Padwa, Dyuta Krida or a regional New Year.'
         ]
       },
       {
         heading:'Day 5: Bhai Dooj',
         paragraphs:[
-          'Bhai Dooj falls on Wednesday, 11 November 2026 in Bengaluru and many Indian calendars. The festival centres on the relationship between brothers and sisters.',
+          'Bhai Dooj falls on Sunday, 31 October 2027 in the New Delhi calendar. The festival centres on the relationship between brothers and sisters.',
           'The best-known tradition tells of Yama visiting his sister Yamuna. The ritual differs by region, but the emotional movement is simple: welcome, tilak, food, blessing and affection.',
           'After the huge stories of kings, demons and gods, the Diwali sequence closes by returning to the family.'
         ]
@@ -200,7 +202,7 @@ export const diwaliArticles:Article[]=[
         heading:'Why do Diwali dates change every year?',
         paragraphs:[
           'Diwali follows the Hindu lunar or lunisolar calendar, not a fixed Gregorian date. The main night is tied to Amavasya during the relevant Kartika period, so the civil date moves between October and November.',
-          'That is why Diwali 2026 is on 8 November even though the festival fell earlier in 2025. The lunar calendar is not “changing the date” randomly. It is measuring the year in a different way.'
+          'In 2027, the Amavasya observance brings Diwali to 29 October in New Delhi.'
         ]
       },
       {
@@ -212,8 +214,8 @@ export const diwaliArticles:Article[]=[
       }
     ],
     sources:[
-      {label:'Drik Panchang, 2026 Diwali and Lakshmi Puja calendars',note:'Used for the 8 November 2026 main Diwali date and the explanation that exact puja timings vary by location.'},
-      {label:'Drik Panchang, 2026 Dhanteras, Govardhan Puja and Bhai Dooj calendars',note:'Used to cross-check the wider 2026 Diwali sequence.'},
+      calendarSources.diwali,
+      calendarSources.kali,calendarSources.tamil,
       {label:'Valmiki Ramayana, Yuddha Kanda',note:'Primary epic context for Rama’s victory and return to Ayodhya.'},
       {label:'Bhagavata Purana, Book 10',note:'Primary Krishna narrative context for Bhaumasura/Narakasura and Govardhan.'},
       {label:'Bhagavata Purana, Book 8',note:'Samudra Manthana context for Lakshmi’s emergence.'},
@@ -224,33 +226,34 @@ export const diwaliArticles:Article[]=[
     relatedLinks:[
       {label:'Rama’s homecoming in Yuddha Kanda',href:'/ramayana/yuddha-kanda#homecoming'},
       {label:'Read the Valmiki Ramayana guide',href:'/ramayana'},
-      {label:'2026 Hindu festival calendar',href:'/festivals/2026'},
-      {label:'Dhanteras 2026',href:'/articles/dhanteras-2026-date-meaning-dhanvantari'},
-      {label:'Naraka Chaturdashi 2026',href:'/articles/naraka-chaturdashi-2026-choti-diwali-story'},
-      {label:'Lakshmi Puja 2026',href:'/articles/lakshmi-puja-diwali-2026-meaning-rituals'},
-      {label:'Govardhan Puja 2026',href:'/articles/govardhan-puja-2026-story-annakut'},
-      {label:'Bhai Dooj 2026',href:'/articles/bhai-dooj-2026-story-meaning'},
-      {label:'Kali Puja 2026',href:'/articles/kali-puja-2026-diwali-bengal-meaning'}
+      {label:'2027 Hindu festival calendar',href:'/festivals/2027'},
+      {label:'Dhanteras 2027',href:'/articles/dhanteras-2026-date-meaning-dhanvantari'},
+      {label:'Naraka Chaturdashi 2027',href:'/articles/naraka-chaturdashi-2026-choti-diwali-story'},
+      {label:'Lakshmi Puja 2027',href:'/articles/lakshmi-puja-diwali-2026-meaning-rituals'},
+      {label:'Govardhan Puja 2027',href:'/articles/govardhan-puja-2026-story-annakut'},
+      {label:'Bhai Dooj 2027',href:'/articles/bhai-dooj-2026-story-meaning'},
+      {label:'Kali Puja 2027',href:'/articles/kali-puja-2026-diwali-bengal-meaning'}
     ]
   },
   {
     slug:'dhanteras-2026-date-meaning-dhanvantari',
-    title:'Dhanteras 2026: Date, Meaning, Dhanvantari Story and What to Buy',
-    seoTitle:'Dhanteras 2026 Date, Meaning, Dhanvantari & Puja',
-    dek:'Dhanteras falls on 6 November 2026. The day is famous for buying gold and utensils, but its older themes are health, auspicious beginnings and the arrival of Dhanvantari.',
-    description:'Dhanteras 2026 date, meaning, Dhanvantari story, why people buy gold and utensils, Yama Deepam, Dhanteras puja and the deeper meaning of Dhantrayodashi.',
+    title:'Dhanteras 2027: Date, Meaning, Dhanvantari Story and What to Buy',
+    seoTitle:'Dhanteras 2027 Date, Meaning, Dhanvantari & Puja',
+    dek:'Dhanteras falls on 27 October 2027. The day is famous for buying gold and utensils, but its older themes are health, auspicious beginnings and the arrival of Dhanvantari.',
+    description:'Dhanteras 2027 date, meaning, Dhanvantari story, why people buy gold and utensils, Yama Deepam, Dhanteras puja and the deeper meaning of Dhantrayodashi.',
     publishedAt:'2026-09-22',
+    updatedAt:'2026-12-23',
     readingMinutes:10,
     category:'Festivals',
     author:'Pratap Sharma',
-    tags:['Dhanteras 2026','Dhantrayodashi','Dhanvantari','Diwali','Yama Deepam','Dhanteras puja'],
+    tags:['Dhanteras 2027','Dhantrayodashi','Dhanvantari','Diwali','Yama Deepam','Dhanteras puja'],
     body:[
       {paragraphs:[
-        'Dhanteras 2026 falls on Friday, 6 November. It is the first major day of the Diwali season in many North and West Indian traditions. Today it is closely associated with buying gold, silver, utensils and household items, but the day carries an older set of ideas: health, auspiciousness, preparation and a good beginning.',
+        'Dhanteras 2027 falls on Wednesday, 27 October. It is the first major day of the Diwali season in many North and West Indian traditions. Today it is closely associated with buying gold, silver, utensils and household items, but the day carries an older set of ideas: health, auspiciousness, preparation and a good beginning.',
         'The Sanskrit name Dhantrayodashi combines dhana, wealth, with trayodashi, the thirteenth lunar day. The day also has a strong connection with Dhanvantari, the divine physician associated with Ayurveda.'
       ]},
-      {heading:'When is Dhanteras in 2026?',paragraphs:[
-        'Dhanteras falls on Friday, 6 November 2026. Drik Panchang places the Trayodashi tithi from the morning of 6 November into the morning of 7 November for major Indian locations. Exact puja timings differ by city.',
+      {heading:'When is Dhanteras in 2027?',paragraphs:[
+        'Dhanteras falls on Wednesday, 27 October 2027 in New Delhi. The evening puja follows Trayodashi. Check the local panchang for your city.',
         'If you are checking a muhurta for buying gold or doing puja, use a location-specific panchang rather than a national time copied from social media.'
       ]},
       {heading:'What does Dhanteras mean?',paragraphs:[
@@ -279,35 +282,36 @@ export const diwaliArticles:Article[]=[
       ]}
     ],
     sources:[
-      {label:'Drik Panchang, 2026 Dhantrayodashi calendar',note:'Used for the 6 November 2026 date and tithi timing.'},
+      calendarSources.diwali,
       {label:'Bhagavata Purana, Book 8, Samudra Manthana',note:'Context for Dhanvantari emerging during the churning of the ocean.'},
       {label:'Living Dhanteras and Yama Deepam traditions',note:'Regional household practices vary; exact ritual sequence is not universal.'}
     ],
     relatedLinks:[
-      {label:'Diwali 2026 complete guide',href:'/articles/diwali-2026-date-meaning-five-days-stories'},
-      {label:'Lakshmi Puja 2026',href:'/articles/lakshmi-puja-diwali-2026-meaning-rituals'},
-      {label:'2026 festival calendar',href:'/festivals/2026'}
+      {label:'Diwali 2027 complete guide',href:'/articles/diwali-2026-date-meaning-five-days-stories'},
+      {label:'Lakshmi Puja 2027',href:'/articles/lakshmi-puja-diwali-2026-meaning-rituals'},
+      {label:'2027 festival calendar',href:'/festivals/2027'}
     ]
   },
   {
     slug:'naraka-chaturdashi-2026-choti-diwali-story',
-    title:'Naraka Chaturdashi 2026: Date, Krishna Story and Why It Is Choti Diwali',
-    seoTitle:'Naraka Chaturdashi 2026 Date, Story & Choti Diwali Meaning',
-    dek:'Naraka Chaturdashi falls on 8 November 2026 in major Indian calendars. For many South Indian families, this is the heart of Deepavali morning.',
-    description:'Naraka Chaturdashi 2026 date, Narakasura story, Krishna and Satyabhama, Choti Diwali meaning, abhyanga snana and South Indian Deepavali traditions explained.',
+    title:'Naraka Chaturdashi 2027: Date, Krishna Story and Why It Is Choti Diwali',
+    seoTitle:'Naraka Chaturdashi 2027 Date, Story & Choti Diwali Meaning',
+    dek:'Naraka Chaturdashi falls on 28 October 2027 in major Indian calendars. For many South Indian families, this is the heart of Deepavali morning.',
+    description:'Naraka Chaturdashi 2027 date, Narakasura story, Krishna and Satyabhama, Choti Diwali meaning, abhyanga snana and South Indian Deepavali traditions explained.',
     publishedAt:'2026-09-22',
+    updatedAt:'2026-12-23',
     readingMinutes:11,
     category:'Festivals',
     author:'Pratap Sharma',
     featuredImage:krishnaImage,
-    tags:['Naraka Chaturdashi 2026','Choti Diwali','Narakasura','Krishna','Deepavali','Abhyanga Snana'],
+    tags:['Naraka Chaturdashi 2027','Choti Diwali','Narakasura','Krishna','Deepavali','Abhyanga Snana'],
     body:[
       {paragraphs:[
-        'Naraka Chaturdashi 2026 is observed on Sunday, 8 November in major Indian panchangs. In many South Indian homes, it is the emotional centre of Deepavali: people wake early, take an oil bath, wear new clothes, eat sweets and begin the celebration in the morning.',
+        'Naraka Chaturdashi 2027 is observed on Thursday, 28 October in major Indian panchangs. In many South Indian homes, it is the emotional centre of Deepavali: people wake early, take an oil bath, wear new clothes, eat sweets and begin the celebration in the morning.',
         'The day is connected with the defeat of Narakasura, also called Bhaumasura, in Krishna traditions. In North India the day is often called Choti Diwali, while western regions may also observe Kali Chaudas around the same tithi period.'
       ]},
-      {heading:'When is Naraka Chaturdashi in 2026?',paragraphs:[
-        'Major Indian festival calendars place Naraka Chaturdashi on 8 November 2026. The Chaturdashi tithi begins on 7 November and continues into late morning on 8 November, so related observances such as Kali Chaudas can appear on 7 November while Naraka Chaturdashi is observed on 8 November.',
+      {heading:'When is Naraka Chaturdashi in 2027?',paragraphs:[
+        'In 2027, Kali Chaudas falls on 27 October. Naraka Chaturdashi and Tamil Deepavali follow on Thursday, 28 October. The time of the oil bath depends on local sunrise.',
         'This is a good example of why Hindu festival dates are not always a neat list of five consecutive civil days.'
       ]},
       {heading:'Who was Narakasura?',paragraphs:[
@@ -336,38 +340,38 @@ export const diwaliArticles:Article[]=[
       ]}
     ],
     sources:[
-      {label:'Drik Panchang, 2026 November festival calendar',note:'Used for the Naraka Chaturdashi date and tithi sequence.'},
+      calendarSources.diwali,calendarSources.tamil,
       {label:'Bhagavata Purana 10.59',note:'Primary Krishna narrative for the defeat of Bhaumasura/Narakasura.'},
       {label:'South Indian Deepavali and abhyanga snana traditions',note:'Regional practice varies by family, temple and language community.'}
     ],
     relatedLinks:[
-      {label:'Diwali 2026 complete guide',href:'/articles/diwali-2026-date-meaning-five-days-stories'},
+      {label:'Diwali 2027 complete guide',href:'/articles/diwali-2026-date-meaning-five-days-stories'},
       {label:'Explore Krishna',href:'/deities/krishna'},
-      {label:'Govardhan Puja 2026',href:'/articles/govardhan-puja-2026-story-annakut'}
+      {label:'Govardhan Puja 2027',href:'/articles/govardhan-puja-2026-story-annakut'}
     ]
   },
   {
     slug:'lakshmi-puja-diwali-2026-meaning-rituals',
-    title:'Lakshmi Puja 2026: Kojagari and Diwali Dates, Meaning and Puja',
-    seoTitle:'Lakshmi Puja 2026 Date: Kojagari, Lokkhi Puja & Diwali',
-    dek:'Bengali Kojagari Lakshmi Puja falls on 25 October 2026 in Kolkata; Diwali Lakshmi Puja is on 8 November. Both honour Maa Lakshmi, on different tithis and with different family traditions.',
-    description:'Lakshmi Puja 2026 dates: Kojagari, Lokkhi or Lakkhi Puja on 25 October in Kolkata and Diwali Lakshmi Puja on 8 November, with meaning and puja guidance.',
+    title:'Lakshmi Puja 2027: Kojagari and Diwali Dates, Meaning and Puja',
+    seoTitle:'Lakshmi Puja 2027 Date: Kojagari, Lokkhi Puja & Diwali',
+    dek:'Bengali Kojagari Lakshmi Puja falls on 14 October 2027 in Kolkata; Diwali Lakshmi Puja is on 29 October. Both honour Maa Lakshmi, on different tithis and with different family traditions.',
+    description:'Lakshmi Puja 2027 dates: Kojagari, Lokkhi or Lakkhi Puja on 14 October in Kolkata and Diwali Lakshmi Puja on 29 October, with meaning and puja guidance.',
     publishedAt:'2026-09-22',
-    updatedAt:'2026-10-04',
+    updatedAt:'2026-12-23',
     readingMinutes:12,
     category:'Festivals',
     author:'Pratap Sharma',
-    tags:['Lakshmi Puja 2026','Diwali Puja','Maa Lakshmi','Diwali 2026','Lakshmi Puja meaning','Kojagari Lakshmi Puja','Lokkhi Puja'],
+    tags:['Lakshmi Puja 2027','Diwali Puja','Maa Lakshmi','Diwali 2027','Lakshmi Puja meaning','Kojagari Lakshmi Puja','Lokkhi Puja'],
     body:[
       {paragraphs:[
-        'Lakshmi Puja has more than one observance. In Kolkata, Bengali Kojagari Lakshmi Puja is on Sunday, 25 October 2026, on Ashwin Purnima. Diwali Lakshmi Puja falls on Sunday, 8 November, on Kartika Amavasya in the Indian calendars consulted. Both honour Maa Lakshmi; the tithi and family tradition determine which puja you observe.',
+        'Lakshmi Puja has more than one observance. In Kolkata, Bengali Kojagari Lakshmi Puja is on Thursday, 14 October 2027, on Ashwin Purnima. Diwali Lakshmi Puja falls on Friday, 29 October, on Kartika Amavasya in the Indian calendars consulted. Both honour Maa Lakshmi; the tithi and family tradition determine which puja you observe.',
         'The common explanation is that Lakshmi brings wealth. That is true but incomplete. In Sanskrit and devotional tradition, Lakshmi is closely connected with Śrī: prosperity, beauty, auspiciousness, flourishing and the conditions that allow a household to live well.'
       ]},
-      {heading:'When is Lakshmi Puja in 2026?',paragraphs:[
-        'For Kolkata, Drik Panchang lists Kojagari Lakshmi Puja on 25 October and Diwali Lakshmi Puja on 8 November. These are separate observances, not competing dates for one puja. Check your local panjika or panchang and family tradition for the puja time.'
+      {heading:'When is Lakshmi Puja in 2027?',paragraphs:[
+        'Kolkata observes Kojagari Lakshmi Puja on 14 October. In New Delhi the Diwali Lakshmi Puja falls on 29 October. Ask which observance your family follows before choosing a puja time.'
       ],items:[
-        'Kojagari Lakshmi Puja: Sunday, 25 October 2026 in Kolkata; Ashwin Purnima, following Durga Puja.',
-        'Diwali Lakshmi Puja: Sunday, 8 November 2026 in the Indian calendars consulted; Kartika Amavasya. The evening muhurat varies by city.'
+        'Kojagari Lakshmi Puja: Thursday, 14 October 2027 in Kolkata; Ashwin Purnima, following Durga Puja.',
+        'Diwali Lakshmi Puja: Friday, 29 October 2027 in the Indian calendars consulted; Kartika Amavasya. The evening muhurat varies by city.'
       ]},
       {heading:'Is Bengali Lokkhi Puja the same as Diwali Lakshmi Puja?',paragraphs:[
         'Lokkhi Puja and Lakkhi Pujo are familiar Bengali forms of the name Lakshmi Puja. In the autumn festival calendar, the Bengali observance commonly refers to Kojagari Lakshmi Puja after Durga Puja. It falls on Purnima, while Diwali Lakshmi Puja falls on Amavasya.',
@@ -410,38 +414,39 @@ export const diwaliArticles:Article[]=[
       ]}
     ],
     sources:[
-      {label:'Drik Panchang, 2026 Kojagara Puja calendar, Kolkata',note:'Kojagari Lakshmi Puja on 25 October, Ashwin Purnima and the regional observance. Checked 25 September 2026.'},
-      {label:'Drik Panchang, 2026 Diwali Lakshmi Puja calendar, Kolkata',note:'Diwali Lakshmi Puja on 8 November, Kartika Amavasya and city-specific muhurat. Checked 25 September 2026.'},
+      calendarSources.koj,
+      calendarSources.diwali,
       {label:'Bhagavata Purana, Book 8',note:'Samudra Manthana context for Lakshmi’s emergence.'},
       {label:'Living Lakshmi Puja and Chopda Puja traditions',note:'Household and business practices vary across regions and communities.'}
     ],
     relatedLinks:[
-      {label:'Diwali 2026 complete guide',href:'/articles/diwali-2026-date-meaning-five-days-stories'},
-      {label:'Dhanteras 2026',href:'/articles/dhanteras-2026-date-meaning-dhanvantari'},
+      {label:'Diwali 2027 complete guide',href:'/articles/diwali-2026-date-meaning-five-days-stories'},
+      {label:'Dhanteras 2027',href:'/articles/dhanteras-2026-date-meaning-dhanvantari'},
       {label:'Kojagari and Sharad Purnima',href:'/festivals/sharad-purnima'},
-      {label:'2026 festival calendar',href:'/festivals/2026'}
+      {label:'2027 festival calendar',href:'/festivals/2027'}
     ]
   },
   {
     slug:'govardhan-puja-2026-story-annakut',
-    title:'Govardhan Puja 2026: Date, Krishna Story, Annakut and Meaning',
-    seoTitle:'Govardhan Puja 2026 Date, Krishna Story & Annakut Meaning',
-    dek:'Govardhan Puja falls around 9–10 November 2026 depending on location. The story begins when Krishna asks a village to look again at what truly sustains it.',
-    description:'Govardhan Puja 2026 date, Krishna lifting Govardhan story, why Indra became angry, Annakut meaning, cow worship and the festival’s deeper meaning explained simply.',
+    title:'Govardhan Puja 2027: Date, Krishna Story, Annakut and Meaning',
+    seoTitle:'Govardhan Puja 2027 Date, Krishna Story & Annakut Meaning',
+    dek:'Govardhan Puja falls on 30 October 2027. The story begins when Krishna asks a village to look again at what truly sustains it.',
+    description:'Govardhan Puja 2027 date, Krishna lifting Govardhan story, why Indra became angry, Annakut meaning, cow worship and the festival’s deeper meaning explained simply.',
     publishedAt:'2026-09-22',
+    updatedAt:'2026-12-23',
     readingMinutes:11,
     category:'Festivals',
     author:'Pratap Sharma',
     featuredImage:krishnaImage,
-    tags:['Govardhan Puja 2026','Annakut','Krishna','Govardhan Hill','Diwali'],
+    tags:['Govardhan Puja 2027','Annakut','Krishna','Govardhan Hill','Diwali'],
     body:[
       {paragraphs:[
-        'Govardhan Puja 2026 is observed around 9–10 November depending on location and ritual timing. Bengaluru calendars place the main observance on 10 November. The festival remembers one of Krishna’s most loved stories: the day he lifted Govardhan Hill to shelter the people of Braj from a devastating storm.',
+        'Govardhan Puja falls on Saturday, 30 October 2027 in New Delhi. It recalls the day Krishna lifted Govardhan Hill to shelter the people of Braj from a storm.',
         'The story is not only about a miracle. It begins with a question about worship, work, nature and pride.'
       ]},
-      {heading:'When is Govardhan Puja in 2026?',paragraphs:[
-        'In Bengaluru, Drik Panchang places Govardhan Puja on Tuesday, 10 November 2026. Some other Indian locations can place the observance on 9 November because the Pratipada tithi and the preferred ritual window cross the civil-date boundary.',
-        'This is why the safest national wording is “9–10 November depending on location,” followed by the city-specific panchang if someone needs an exact puja time.'
+      {heading:'When is Govardhan Puja in 2027?',paragraphs:[
+        'Drik Panchang places Govardhan Puja on Kartika Shukla Pratipada, 30 October 2027 in New Delhi.',
+        'For Annakut darshan, check when your temple will offer the food and open the doors to devotees.'
       ]},
       {heading:'What is the story of Govardhan Puja?',paragraphs:[
         'In the Bhagavata Purana, the people of Braj prepare a ritual for Indra, the deity associated with rain. Krishna questions the custom. He points instead to the land, cattle, mountain and work that actually sustain the community.',
@@ -466,33 +471,34 @@ export const diwaliArticles:Article[]=[
       ]}
     ],
     sources:[
-      {label:'Drik Panchang, 2026 Govardhan Puja calendars',note:'Used for the 9–10 November location variation and Bengaluru date.'},
+      calendarSources.diwali,
       {label:'Bhagavata Purana 10.24–27',note:'Primary narrative context for Krishna, Indra and Govardhan.'}
     ],
     relatedLinks:[
-      {label:'Diwali 2026 complete guide',href:'/articles/diwali-2026-date-meaning-five-days-stories'},
+      {label:'Diwali 2027 complete guide',href:'/articles/diwali-2026-date-meaning-five-days-stories'},
       {label:'Explore Krishna',href:'/deities/krishna'},
       {label:'Krishna music',href:'/music/krishna-flute-meditation'}
     ]
   },
   {
     slug:'bhai-dooj-2026-story-meaning',
-    title:'Bhai Dooj 2026: Date, Story, Meaning and How the Festival Is Celebrated',
-    seoTitle:'Bhai Dooj 2026 Date, Story, Meaning & Tilak Tradition',
-    dek:'Bhai Dooj falls on 11 November 2026. After the lamps and large festival rituals, Diwali ends by returning to one simple relationship: a brother and sister.',
-    description:'Bhai Dooj 2026 date, Yama and Yamuna story, meaning of Bhai Dooj, tilak tradition, Bhau Beej and Yama Dwitiya explained simply.',
+    title:'Bhai Dooj 2027: Date, Story, Meaning and How the Festival Is Celebrated',
+    seoTitle:'Bhai Dooj 2027 Date, Story, Meaning & Tilak Tradition',
+    dek:'Bhai Dooj falls on 31 October 2027. After the lamps and large festival rituals, Diwali ends by returning to one simple relationship: a brother and sister.',
+    description:'Bhai Dooj 2027 date, Yama and Yamuna story, meaning of Bhai Dooj, tilak tradition, Bhau Beej and Yama Dwitiya explained simply.',
     publishedAt:'2026-09-22',
+    updatedAt:'2026-12-23',
     readingMinutes:9,
     category:'Festivals',
     author:'Pratap Sharma',
-    tags:['Bhai Dooj 2026','Bhau Beej','Yama Dwitiya','Diwali','Brother sister festival'],
+    tags:['Bhai Dooj 2027','Bhau Beej','Yama Dwitiya','Diwali','Brother sister festival'],
     body:[
       {paragraphs:[
-        'Bhai Dooj 2026 falls on Wednesday, 11 November. It is one of the closing observances of the Diwali season and celebrates the bond between brothers and sisters.',
+        'Bhai Dooj 2027 falls on Sunday, 31 October. It is one of the closing observances of the Diwali season and celebrates the bond between brothers and sisters.',
         'The details vary by region, but a familiar pattern appears again and again: a sister welcomes her brother, applies a tilak, offers food or sweets, and prays for his well-being. Gifts and blessings are exchanged.'
       ]},
-      {heading:'When is Bhai Dooj in 2026?',paragraphs:[
-        'In Bengaluru, Bhai Dooj falls on 11 November 2026. Drik Panchang places the Dwitiya tithi from the afternoon of 10 November into the afternoon of 11 November.',
+      {heading:'When is Bhai Dooj in 2027?',paragraphs:[
+        'New Delhi observes Bhai Dooj on Sunday, 31 October 2027. Families use the local Dwitiya window for tilak.',
         'As with other Hindu festivals, the correct ritual window depends on location.'
       ]},
       {heading:'What does Bhai Dooj mean?',paragraphs:[
@@ -517,36 +523,37 @@ export const diwaliArticles:Article[]=[
       ]}
     ],
     sources:[
-      {label:'Drik Panchang, 2026 Bhai Dooj calendar for Bengaluru',note:'Used for the 11 November 2026 date and Dwitiya tithi timing.'},
+      calendarSources.diwali,
       {label:'Living Yama Dwitiya / Bhai Dooj traditions',note:'The Yama and Yamuna story and ritual forms vary by region.'}
     ],
     relatedLinks:[
-      {label:'Diwali 2026 complete guide',href:'/articles/diwali-2026-date-meaning-five-days-stories'},
-      {label:'2026 festival calendar',href:'/festivals/2026'}
+      {label:'Diwali 2027 complete guide',href:'/articles/diwali-2026-date-meaning-five-days-stories'},
+      {label:'2027 festival calendar',href:'/festivals/2027'}
     ]
   },
   {
     slug:'kali-puja-2026-diwali-bengal-meaning',
-    title:'Kali Puja 2026: Date, Diwali Connection, Meaning and Bengal Tradition',
-    seoTitle:'Kali Puja 2026 Date, Diwali Connection & Meaning',
-    dek:'Kali Puja falls on 8 November 2026, the same new-moon night as Diwali. In Bengal, the dark night turns toward Kali rather than only toward Lakshmi.',
-    description:'Kali Puja 2026 date, why Kali Puja is celebrated on Diwali, Shyama Puja meaning, Bengal traditions, Amavasya symbolism and Kali vs Lakshmi Puja explained.',
+    title:'Kali Puja 2027: Date, Diwali Connection, Meaning and Bengal Tradition',
+    seoTitle:'Kali Puja 2027 Date, Diwali Connection & Meaning',
+    dek:'Kolkata celebrates Kali Puja on 28 October 2027, the night before Diwali Lakshmi Puja in New Delhi. In Bengal, the dark night belongs to Shyama.',
+    description:'Kali Puja 2027 date, why Kali Puja is celebrated on Diwali, Shyama Puja meaning, Bengal traditions, Amavasya symbolism and Kali vs Lakshmi Puja explained.',
     publishedAt:'2026-09-22',
+    updatedAt:'2026-12-23',
     readingMinutes:11,
     category:'Festivals',
     author:'Pratap Sharma',
     featuredImage:kaliImage,
-    tags:['Kali Puja 2026','Shyama Puja','Diwali','Mahakali','Bengal','Amavasya'],
+    tags:['Kali Puja 2027','Shyama Puja','Diwali','Mahakali','Bengal','Amavasya'],
     body:[
       {paragraphs:[
-        'Kali Puja 2026 falls on Sunday, 8 November, the same Amavasya night as the main Diwali celebration. In Bengal and parts of eastern India, the night is centred on Kali or Shyama rather than only on Lakshmi.',
+        'Kali Puja falls on Thursday, 28 October 2027 in Kolkata. Across Bengal, devotees gather for late-night worship of the Mother as Kali or Shyama.',
         'The shared date does not make Kali Puja a small regional version of Lakshmi Puja. The devotional mood, imagery and history are different.'
       ]},
-      {heading:'When is Kali Puja in 2026?',paragraphs:[
-        'Kali Puja falls on 8 November 2026. Bengali festival calendars place both Dipabali and Kali Puja on the Kartika/Ashwin Amavasya night, depending on the calendar system used.',
+      {heading:'When is Kali Puja in 2027?',paragraphs:[
+        'Kolkata observes Kali Puja on 28 October and New Delhi observes Diwali Lakshmi Puja on 29 October. Amavasya spans parts of both dates, and the two pujas follow different hours.',
         'Formal Kali Puja can be performed late at night around Nishita Kaal. Exact time depends on location.'
       ]},
-      {heading:'Why is Kali worshipped on Diwali night?',paragraphs:[
+      {heading:'Why is Kali worshipped during Diwali?',paragraphs:[
         'Kali is deeply connected with darkness, time, death, protection and transformation. The new-moon night gives the worship a natural setting: there is almost no moonlight, yet the ritual is full of lamps.',
         'In this setting, darkness is not treated as something outside the Goddess. Kali is approached inside it. That creates a very different spiritual mood from simply decorating darkness away.'
       ]},
@@ -556,7 +563,7 @@ export const diwaliArticles:Article[]=[
       ]},
       {heading:'What is the difference between Kali Puja and Lakshmi Puja?',paragraphs:[
         'Lakshmi Puja asks for auspicious prosperity and flourishing. Kali Puja turns toward a fierce Mother associated with time, mortality, protection and the destruction of what cannot continue.',
-        'Both can be devotional responses to the same dark night. One prepares the house for abundance. The other asks the devotee to face what abundance cannot solve.'
+        'The two observances can share a lunar tithi even in years when they fall on different civil dates.'
       ]},
       {heading:'Why is Kali also called Shyama?',paragraphs:[
         'Shyama means dark or dark-hued and is a beloved name for Kali in Bengal. Shyama Puja is therefore another common name for Kali Puja.',
@@ -572,12 +579,12 @@ export const diwaliArticles:Article[]=[
       ]}
     ],
     sources:[
-      {label:'Drik Panchang, 2026 Bengali Kali Puja calendars',note:'Used for the 8 November 2026 date and Amavasya timing.'},
+      calendarSources.kali,
       {label:'Rachel Fell McDermott, scholarship on Bengali Goddess festivals',note:'Historical context for the development of public Kali Puja in Bengal.'},
       {label:'Living Shakta traditions of Bengal',note:'Ritual form varies by temple, lineage and household.'}
     ],
     relatedLinks:[
-      {label:'Diwali 2026 complete guide',href:'/articles/diwali-2026-date-meaning-five-days-stories'},
+      {label:'Diwali 2027 complete guide',href:'/articles/diwali-2026-date-meaning-five-days-stories'},
       {label:'Listen to Mahakali',href:'/music/mahakali'},
       {label:'Explore Devi',href:'/deities/devi'}
     ]

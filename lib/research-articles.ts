@@ -1,47 +1,48 @@
+import {calendarSources} from './calendar-sources';
 import type {Article} from './content';
 
 export const researchArticles:Article[]=[
   {
     slug:'navratri-2026-nine-forms-of-durga',
-    title:'Navratri 2026: Nine Nights, Nine Forms, and What We Are Really Worshipping',
-    seoTitle:'Navratri 2026 Dates, Navdurga & Meaning of the Nine Nights',
-    dek:'Sharad Navratri begins on 11 October 2026. The calendar matters, but the deeper question is what the nine nights are asking us to remember.',
-    description:'Navratri 2026 dates, the nine forms of Durga, the textual roots of Navdurga, regional traditions, and what is scripture versus later custom.',
+    title:'Navratri 2027: Nine Nights, Nine Forms, and What We Are Really Worshipping',
+    seoTitle:'Navratri 2027 Dates, Navdurga & Meaning of the Nine Nights',
+    dek:'Sharad Navratri begins on 30 September 2027. The calendar matters, but the deeper question is what the nine nights are asking us to remember.',
+    description:'Navratri 2027 dates, the nine forms of Durga, the textual roots of Navdurga, regional traditions, and what is scripture versus later custom.',
     publishedAt:'2026-09-21',
-    updatedAt:'2026-09-22',
+    updatedAt:'2026-12-23',
     readingMinutes:15,
     category:'Festivals',
     author:'Pratap Sharma',
     featuredImage:{
       src:'https://i.ytimg.com/vi/c4IidET0umQ/maxresdefault.jpg',
-      alt:'RudraNāda artwork for Mahakali, used as the featured image for the Navratri 2026 guide',
+      alt:'RudraNāda artwork for Mahakali, used as the featured image for the Navratri 2027 guide',
       caption:'Mahakali in the RudraNāda visual world. Navratri holds the Goddess in many moods, from nurturing to fierce.'
     },
-    tags:['Navratri 2026','Navdurga','Durga','Devi','Dussehra','Shakti'],
+    tags:['Navratri 2027','Navdurga','Durga','Devi','Dussehra','Shakti'],
     body:[
       {
         paragraphs:[
           'Navratri is easy to turn into a checklist. Which colour today? Which form of Durga? What can I eat while fasting? When is Ashtami? All of these are reasonable questions. But if we answer only those, we can pass through nine nights without ever asking why the tradition gives nine nights to the Goddess in the first place.',
-          'For Sharad Navratri 2026, the observance begins on Sunday, 11 October, with Pratipada and Ghatasthapana. Vijayadashami falls on Tuesday, 20 October. In several Karnataka panchang calendars, Saptami extends across two sunrise days, so the nine tithis occupy ten Gregorian dates. That is not a contradiction. A Hindu festival calendar follows lunar tithis and local sunrise calculations, not a simple midnight-to-midnight grid.',
+          'For Sharad Navratri 2027, the observance begins on Thursday, 30 September, with Pratipada and Ghatasthapana. Vijayadashami falls on Saturday, 9 October. The New Delhi calendar places Durga Ashtami on 7 October and Maha Navami on 8 October.',
           'If you need an exact muhurta for your city, use a local panchang. What follows here is the larger map: the nine forms, the textual layer behind their names, the customs that grew around Navratri, and the inner movement that makes the festival more than a sequence of dates.'
         ]
       },
       {
-        heading:'Navratri 2026 at a glance',
+        heading:'Navratri 2027 at a glance',
         paragraphs:[
-          'For Karnataka, the broad Sharad Navratri sequence in 2026 runs from 11 October through Vijayadashami on 20 October. Local puja timings can differ by city, and regional Durga Puja calendars may emphasize a different set of ritual days within the same lunar period.'
+          'The dates below follow the New Delhi puja calendar. In Karnataka, the Bengaluru calendar lists Ayudha Puja on 9 October and Mysuru Dasara on 10 October. Local puja timings can differ by city, and regional Durga Puja calendars may emphasize a different set of ritual days within the same lunar period.'
         ],
         items:[
-          '11 October, Pratipada: Ghatasthapana and Shailaputri',
-          '12 October, Dwitiya: Brahmacharini',
-          '13 October, Tritiya: Chandraghanta',
-          '14 October, Chaturthi: Kushmanda',
-          '15 October, Panchami: Skandamata',
-          '16 October, Shashthi: Katyayani',
-          '17 October, Saptami: Kalaratri',
-          '18 October: Saptami continues across another sunrise in several Karnataka panchang calculations',
-          '19 October, Ashtami: Durga Ashtami and Mahagauri; Sandhi Puja and Maha Navami observances also fall here in common calendars',
-          '20 October, Navami into Dashami observance: Ayudha Puja, Navratri Parana and Vijayadashami'
+          '30 September · Ghatasthapana and Shailaputri',
+          '1 October · Brahmacharini',
+          '2 October · Chandraghanta',
+          '3 October · Kushmanda',
+          '4 October · Skandamata',
+          '5 October · Katyayani',
+          '6 October · Kalaratri and Saraswati Avahan',
+          '7 October · Durga Ashtami, Mahagauri and Saraswati Puja',
+          '8 October · Sandhi Puja and Maha Navami, traditionally associated with Siddhidatri',
+          '9 October · Navami Homa, Navratri Parana and Vijayadashami'
         ]
       },
       {
@@ -164,7 +165,7 @@ export const researchArticles:Article[]=[
       }
     ],
     sources:[
-      {label:'Drik Panchang, 2026 Shardiya Navratri calendar for Karnataka',note:'Used for the 2026 tithi sequence and Vijayadashami date. Exact muhurta varies by location.'},
+      calendarSources.nav,calendarSources.ayudha,
       {label:'Devi Kavaca, verses 3–5',note:'Textual list of the nine names commonly called Navadurga.'},
       {label:'Devi Mahatmya / Durga Saptashati tradition',note:'Context for the wider Shakta recitation tradition during Navratri.'},
       {label:'Valmiki Ramayana, Yuddha Kanda, final battle with Ravana',note:'Primary epic context for Sri Rama’s defeat of Ravana.'},

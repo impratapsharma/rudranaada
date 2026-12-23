@@ -25,7 +25,8 @@ export default function Page(){
     <section className="pageHero festivalCalendarHero"><div className="shell">
       <Breadcrumbs items={[{label:'Festivals',href:'/festivals'},{label:'2026 Calendar',href:'/festivals/2026'}]}/>
       <div className="eyebrow">2026 Festival Calendar</div>
-      <h1>The year, told through sacred days.</h1>
+      <h1>2026 Hindu Festival Calendar</h1>
+      <p>Archive · <Link href="/festivals/2027">Open the 2027 calendar →</Link></p>
       <p>A curated calendar of major Hindu festivals and devotional observances in 2026, with the date, tithi where useful, regional context and the story or practice behind each day.</p>
     </div></section>
 

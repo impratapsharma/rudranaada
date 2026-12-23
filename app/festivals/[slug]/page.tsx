@@ -3,6 +3,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import {notFound} from 'next/navigation';
 import {festivalGuides,getFestivalGuide,getRelatedFestivalGuides} from '@/lib/festival-guides';
+import {festivalCalendar2027,isProvisional} from '@/lib/festival-calendar-2027';
 import {site} from '@/lib/site';
 import {Breadcrumbs} from '@/components/Breadcrumbs';
 import {JsonLd} from '@/components/JsonLd';
@@ -38,6 +39,7 @@ export default async function Page({params}:{params:Promise<{slug:string}>}){
   const relatedGuides=getRelatedFestivalGuides(guide.slug);
   const enhancement=getArticleEnhancement(guide.slug)??(guide.quickAnswer&&guide.keyTakeaways&&guide.faq?{quickAnswer:guide.quickAnswer,keyTakeaways:guide.keyTakeaways,faq:guide.faq}:undefined);
   const citations=citationUrls(guide.sources);
+  const provisional=festivalCalendar2027.some(item=>item.href==='/festivals/'+slug&&isProvisional(item));
 
   return <div className="articlePage festivalGuidePage"><article className="articleWrap researchArticle">
     <JsonLd data={{'@context':'https://schema.org','@type':'Article',headline:guide.title,description:guide.description,datePublished:guide.publishedAt,dateModified:guide.updatedAt??guide.publishedAt,mainEntityOfPage:site.url+'/festivals/'+guide.slug,author:{'@type':'Person','@id':site.url+'/authors/pratap#person',name:author,url:site.url+'/authors/pratap'},image:guide.featuredImage?.src,publisher:{'@id':site.url+'/#organization'},articleSection:'Festivals',about:guide.tags.map(name=>({'@type':'Thing',name})),inLanguage:'en-IN',keywords:guide.tags.join(', '),citation:citations.length?citations:undefined}}/>
@@ -46,6 +48,7 @@ export default async function Page({params}:{params:Promise<{slug:string}>}){
     <div className="eyebrow">Festival guide</div>
     <h1>{guide.title}</h1>
     <p className="lede">{guide.dek}</p>
+    <p className="festivalNote">{provisional&&'South Indian dates after Ugadi are provisional pending the next Sringeri Panchanga. '}<Link href="/festivals/2027">2027 calendar and regional sources →</Link></p>
 
     <div className="articleMeta">
       <span>{new Date(guide.publishedAt).toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})}</span>
@@ -72,7 +75,7 @@ export default async function Page({params}:{params:Promise<{slug:string}>}){
     {relatedGuides.length>0&&<section className="internalJourney">
       <div className="eyebrow">Related festival guides</div>
       <div className="internalJourneyLinks">
-        {relatedGuides.map(item=><Link href={'/festivals/'+item.slug} key={item.slug}>{item.title.replace(/ 2026:.*/, '')}<span>→</span></Link>)}
+        {relatedGuides.map(item=><Link href={'/festivals/'+item.slug} key={item.slug}>{item.title.replace(/ 20\d{2}:.*/, '')}<span>→</span></Link>)}
       </div>
     </section>}
 

@@ -1,11 +1,11 @@
 import Link from 'next/link';
 
 const days=[
-  {date:'6 Nov',name:'Dhanteras',href:'/festivals/dhanteras',note:'Health, prosperity and preparation'},
-  {date:'7–8 Nov',name:'Choti Diwali / Naraka Chaturdashi',href:'/festivals/naraka-chaturdashi',note:'Krishna, Narakasura and regional cleansing traditions'},
-  {date:'8 Nov',name:'Diwali / Lakshmi Puja',href:'/festivals/lakshmi-puja',note:'Main Amavasya night of lamps'},
-  {date:'9–10 Nov',name:'Govardhan Puja / Annakut',href:'/festivals/govardhan-puja',note:'Krishna, Govardhan and gratitude'},
-  {date:'11 Nov',name:'Bhai Dooj',href:'/festivals/bhai-dooj',note:'Brothers, sisters and family bonds'}
+  {date:'27 Oct',name:'Dhanteras',href:'/festivals/dhanteras',note:'Health, prosperity and preparation'},
+  {date:'28 Oct',name:'Choti Diwali / Naraka Chaturdashi',href:'/festivals/naraka-chaturdashi',note:'Krishna, Narakasura and regional cleansing traditions'},
+  {date:'29 Oct',name:'Diwali / Lakshmi Puja',href:'/festivals/lakshmi-puja',note:'Main Amavasya night of lamps'},
+  {date:'30 Oct',name:'Govardhan Puja / Annakut',href:'/festivals/govardhan-puja',note:'Krishna, Govardhan and gratitude'},
+  {date:'31 Oct',name:'Bhai Dooj',href:'/festivals/bhai-dooj',note:'Brothers, sisters and family bonds'}
 ];
 
 const stories=[
@@ -18,10 +18,10 @@ const stories=[
 ];
 
 export function DiwaliOverview(){
-  return <section className="diwaliOverview" aria-label="Diwali 2026 at a glance">
+  return <section className="diwaliOverview" aria-label="Diwali 2027 at a glance">
     <div className="diwaliOverviewHead">
-      <div><div className="eyebrow">Diwali 2026 at a glance</div><h2>One festival season. Many stories.</h2></div>
-      <div className="diwaliMainDate"><span>Main Diwali night</span><strong>8 November 2026</strong><small>Sunday · Kartika Amavasya</small></div>
+      <div><div className="eyebrow">Diwali 2027 at a glance</div><h2>One festival season. Many stories.</h2></div>
+      <div className="diwaliMainDate"><span>Lakshmi Puja · New Delhi</span><strong>29 October 2027</strong><small>Friday · Kartika Amavasya</small></div>
     </div>
     <div className="diwaliTimeline">
       {days.map(day=><Link href={day.href} className="diwaliTimelineItem" key={day.name}>

@@ -9,16 +9,16 @@ export type ArticleEnhancement={
 
 const articleEnhancements:Record<string,ArticleEnhancement>={
   'navratri':{
-    quickAnswer:'Sharad Navratri 2026 begins on 11 October and culminates in Vijayadashami on 20 October. The nine nights honour the Goddess through many regional traditions, including Navadurga worship, Durga Puja, Garba, Golu, Ayudha Puja and Ramlila.',
+    quickAnswer:'Sharad Navratri 2027 begins on 30 September and culminates in Vijayadashami on 9 October. The nine nights honour the Goddess through many regional traditions, including Navadurga worship, Durga Puja, Garba, Golu, Ayudha Puja and Ramlila.',
     keyTakeaways:[
-      'Sharad Navratri 2026 begins on 11 October; Vijayadashami falls on 20 October.',
+      'Sharad Navratri begins on 30 September 2027. Durga Ashtami falls on 7 October, Maha Navami on 8 October and Vijayadashami on 9 October.',
       'The Navadurga names come from an older devotional-textual tradition; annual colour charts are later popular customs.',
       'Durga Puja, Garba, Golu, Mysuru Dasara, Ayudha Puja and Ramlila are regional expressions of the same sacred season.',
       'Vijayadashami can remember both Devi’s victory over Mahishasura and Sri Rama’s victory over Ravana.',
       'Exact puja timings depend on local tithi and sunrise calculations.'
     ],
     faq:[
-      {question:'When does Navratri 2026 start and end?',answer:'Sharad Navratri 2026 begins on Sunday, 11 October. Vijayadashami, also called Dussehra in many regions, falls on Tuesday, 20 October. Because Hindu calendars follow lunar tithis and local sunrise, individual observances can span parts of two Gregorian dates.'},
+      {question:'When does Navratri 2027 start and end?',answer:'Sharad Navratri 2027 begins on Thursday, 30 September. Vijayadashami, also called Dussehra in many regions, falls on Saturday, 9 October. Because Hindu calendars follow lunar tithis and local sunrise, individual observances can span parts of two Gregorian dates.'},
       {question:'Who are the nine forms of Durga worshipped during Navratri?',answer:'The nine forms commonly called Navadurga are Shailaputri, Brahmacharini, Chandraghanta, Kushmanda, Skandamata, Katyayani, Kalaratri, Mahagauri and Siddhidatri.'},
       {question:'Is Durga Puja the same as Navratri?',answer:'They overlap in the same sacred season but are not identical in practice. Durga Puja is especially prominent in Bengal and concentrates ritual attention on the Goddess during the later days. Navratri also includes many other regional traditions such as Garba, Golu, Ayudha Puja and temple observances.'},
       {question:'Why is Vijayadashami connected with Sri Rama?',answer:'In many Dussehra and Ramlila traditions, Vijayadashami remembers Sri Rama’s victory over Ravana. Valmiki’s Ramayana narrates Ravana’s defeat in the Yuddha Kanda, while the public festival tradition developed strongly through later retellings and Ramlila performance.'},

@@ -25,7 +25,8 @@ export default function sitemap():MetadataRoute.Sitemap{
     {path:'/stotrams/vishnu-sahasranama/kannada',priority:0.9,frequency:'monthly' as const},
     {path:'/music',priority:0.9,frequency:'weekly' as const},
     {path:'/guru',priority:0.85,frequency:'weekly' as const},
-    {path:'/festivals/2026',priority:0.85,frequency:'weekly' as const},
+    {path:'/festivals/2027',priority:0.85,frequency:'weekly' as const},
+    {path:'/festivals/2026',priority:0.35,frequency:'yearly' as const},
     {path:'/articles',priority:0.8,frequency:'weekly' as const},
     {path:'/about',priority:0.6,frequency:'monthly' as const},
     {path:'/authors/pratap',priority:0.55,frequency:'monthly' as const}
