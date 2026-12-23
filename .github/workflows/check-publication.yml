@@ -5,6 +5,7 @@ on:
     paths:
       - '.github/workflows/check-publication.yml'
       - 'scripts/check-release.mjs'
+      - 'scripts/notify-articles.mjs'
   schedule:
     - cron: '42 2 * * *'
   workflow_dispatch:
@@ -19,3 +20,25 @@ jobs:
         with:
           persist-credentials: false
       - run: node scripts/check-release.mjs
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    concurrency:
+      group: rudranaada-search-notifications
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/cache/restore@v4
+        with:
+          path: .search-receipts
+          key: rudranaada-index-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: rudranaada-index-v1-
+      - id: send
+        run: node scripts/notify-articles.mjs
+      - uses: actions/cache/save@v4
+        if: always() && steps.send.outputs.changed == 'true'
+        with:
+          path: .search-receipts
+          key: rudranaada-index-v1-${{ github.run_id }}-${{ github.run_attempt }}
