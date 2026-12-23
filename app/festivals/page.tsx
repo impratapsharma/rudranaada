@@ -3,7 +3,6 @@ import Link from 'next/link';
 import {fullSongs} from '@/lib/content';
 import {Breadcrumbs} from '@/components/Breadcrumbs';
 import {MusicCard} from '@/components/MusicCard';
-import {QuickAnswer} from '@/components/QuickAnswer';
 import {FaqSection} from '@/components/FaqSection';
 import {getHubEnhancement} from '@/lib/hub-enhancements';
 import {UpcomingFestivals} from '@/components/UpcomingFestivals';
@@ -26,7 +25,7 @@ export default function Page(){
   const sources=hubSources.festivals??[];
   const citations=citationUrls(sources);
   return <>
-    <JsonLd data={{'@context':'https://schema.org','@type':'CollectionPage',name:'Hindu Festivals 2027 | RudraNāda',description:'Festival dates, stories, regional traditions and source-aware guides from RudraNāda.',url:site.url+'/festivals',citation:citations,hasPart:festivalGuides.map(guide=>({'@type':'Article',name:guide.title,url:site.url+'/festivals/'+guide.slug}))}}/>
+    <JsonLd data={{'@context':'https://schema.org','@type':'CollectionPage',name:'Hindu Festivals 2027 | RudraNāda',description:'Festival dates, stories, regional traditions and festival guides from RudraNāda.',url:site.url+'/festivals',citation:citations,hasPart:festivalGuides.map(guide=>({'@type':'Article',name:guide.title,url:site.url+'/festivals/'+guide.slug}))}}/>
     <section className="pageHero"><div className="shell"><Breadcrumbs items={[{label:'Festivals',href:'/festivals'}]}/><div className="eyebrow">Festivals</div><h1>Hindu Festivals in 2027</h1><p>Explore the dates, stories and traditions behind each festival, from Pongal in Tamil Nadu to Chhath in Bihar.</p></div></section>
 
     <section className="shell edition"><h2>Upcoming festivals <Link href="/festivals/2027">Filter by month or region →</Link></h2><UpcomingFestivals limit={3}/></section>

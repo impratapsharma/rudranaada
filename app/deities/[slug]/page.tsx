@@ -1,14 +1,13 @@
+import type {Metadata} from 'next';
 import {Portrait} from '@/components/Edition';
 import Link from 'next/link';
 import {GuideRelated} from '@/components/RamayanaGuide';
 import {ramayanaConnections} from '@/lib/ramayana';
-import type {Metadata} from 'next';
 import {notFound} from 'next/navigation';
 import {deityHubs,fullSongs} from '@/lib/content';
 import {deityProfiles,deityStories} from '@/lib/deity-content';
 import {Breadcrumbs} from '@/components/Breadcrumbs';
 import {MusicCard} from '@/components/MusicCard';
-import {QuickAnswer} from '@/components/QuickAnswer';
 import {FaqSection} from '@/components/FaqSection';
 import {getHubEnhancement} from '@/lib/hub-enhancements';
 import {JsonLd} from '@/components/JsonLd';

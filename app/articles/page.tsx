@@ -1,11 +1,9 @@
+import type {Metadata} from 'next';
 import {Heading,Picks} from '@/components/Edition';
 import {Archive} from '@/components/Explore';
 import {publishedArticles} from '@/lib/publications';
 export const dynamic = 'force-dynamic';
-import type {Metadata} from 'next';
-import Link from 'next/link';
 
-import {Breadcrumbs} from '@/components/Breadcrumbs';
 
 export const metadata:Metadata={title:'Stories & Reflections',description:'Read RudraNāda essays on Indian epics, deities, gurus, devotional traditions, sacred sound and philosophy.',alternates:{canonical:'/articles'}};
 

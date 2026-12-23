@@ -20,15 +20,16 @@ Machine-readable source:
 ### Colours
 
 ```css
---bg: #fbfaf7;
+--ink: #863931;
+--bg: #fffcf5;
 --surface: #ffffff;
 --article-bg: #ffffff;
---text: #211d18;
---muted: #74695e;
---gold: #a66b16;
---gold-soft: #81500f;
+--text: #29241f;
+--muted: #5c5349;
+--gold: #90571c;
+--gold-soft: #815120;
 --footer-bg: #f3efe8;
---line: rgba(33,29,24,.12);
+--line: #E2D9C9;
 ```
 
 ### Reading surfaces
@@ -54,10 +55,10 @@ Hub pages may use extremely restrained accent surfaces, but text readability alw
 ## Typography
 
 ### Homepage hero
-`clamp(3.25rem, 6.5vw, 6rem)`
+`clamp(2.5rem, 4.55vw, 4.1rem)`
 
 ### Page/hub hero
-`clamp(2.75rem, 5vw, 4.65rem)`
+`clamp(2.5rem, 4.55vw, 4.1rem)`
 
 ### Research article H1
 `clamp(2.5rem, 4vw, 3.65rem)`

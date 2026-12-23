@@ -1,7 +1,6 @@
-import {Heading} from '@/components/Edition';
 import type {Metadata} from 'next';
-import {music,fullSongs,shorts} from '@/lib/content';
-import {Breadcrumbs} from '@/components/Breadcrumbs';
+import {Heading} from '@/components/Edition';
+import {music} from '@/lib/content';
 import {MusicCatalogue} from '@/components/MusicCatalogue';
 import {site} from '@/lib/site';
 

@@ -1,11 +1,9 @@
+import type {Metadata} from 'next';
 import {Heading} from '@/components/Edition';
 import {ChantLibrary} from '@/components/Explore';
-import type {Metadata} from 'next';
 import Link from 'next/link';
 import {fullSongs} from '@/lib/content';
-import {Breadcrumbs} from '@/components/Breadcrumbs';
 import {MusicCard} from '@/components/MusicCard';
-import {QuickAnswer} from '@/components/QuickAnswer';
 import {FaqSection} from '@/components/FaqSection';
 import {getHubEnhancement} from '@/lib/hub-enhancements';
 import {JsonLd} from '@/components/JsonLd';

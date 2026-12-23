@@ -54,7 +54,7 @@ export function VishnuSahasranamaReader({script}:{script:ReaderScript}){
       <h1 className="stotraMainTitle" lang={meta.htmlLang}>{title}</h1>
       <p className="stotraHeroDek">{script==='english'
         ? 'The complete Sanskrit Vishnu Sahasranāma in accurate IAST Roman transliteration, made for easy reading and recitation.'
-        : <>The complete Sanskrit Vishnu Sahasranāma in {meta.label} script, generated from the same verified master text.</>
+        : <>The complete Sanskrit Vishnu Sahasranāma in {meta.label} script.</>
       }</p>
       <div className="stotraHeroActions">
         <a className="button buttonSmall" href="#purva-pithika">Start recitation ↓</a>
@@ -85,8 +85,8 @@ export function VishnuSahasranamaReader({script}:{script:ReaderScript}){
         <summary>About this text & accuracy</summary>
         <div>
           <p>{script==='english'
-            ? 'This is Sanskrit transliterated into the Roman alphabet using IAST, not an English meaning-translation.'
-            : <>This is Sanskrit rendered in {meta.label} script, not a paraphrased translation.</>
+            ? 'This edition uses IAST to show Sanskrit in Roman letters.'
+            : <>This is Sanskrit rendered in {meta.label} script.</>
           } All script editions are generated from one Devanagari Sanskrit master so the wording stays identical across versions.</p>
           <p>The master follows the Śaṅkara/Śṛṅgeri textual policy described in the source notes below.</p>
         </div>

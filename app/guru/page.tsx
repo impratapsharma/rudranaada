@@ -1,10 +1,8 @@
-import {Heading,Stories,teacher} from '@/components/Edition';
 import type {Metadata} from 'next';
+import {Heading,Stories,teacher} from '@/components/Edition';
 import Link from 'next/link';
 import {publishedArticles} from '@/lib/publications';
 export const dynamic='force-dynamic';
-import {Breadcrumbs} from '@/components/Breadcrumbs';
-import {QuickAnswer} from '@/components/QuickAnswer';
 import {FaqSection} from '@/components/FaqSection';
 import {getHubEnhancement} from '@/lib/hub-enhancements';
 import {JsonLd} from '@/components/JsonLd';
@@ -28,7 +26,7 @@ export default function Page(){
           <Link className="ink" href="/articles/adi-shankaracharya-life-sannyasa-peethams">Read his life story →</Link></div></div>
       <section><h2>Guru parampara</h2>
         <p>In the Advaita tradition, Gaudapada taught Govinda Bhagavatpada, who became Shankara’s guru. Sringeri remembers Sureshwaracharya, a disciple of Shankara, as its first acharya after him.</p>
-        <a className="ink" href="https://sringeri.net/guru-parampara">The lineage at Sringeri ↗</a></section>
+        <Link className="ink" href="/articles/adi-shankaracharya-life-sannyasa-peethams">Read about Shankara’s disciples and the peethams →</Link></section>
       <section><h2>Teachers and teachings</h2><Stories items={guruArticles}/></section>
     </div>
     <section className="section"><div className="shell"><div className="hubLongform"><FaqSection items={enhancement.faq}/></div></div></section>

@@ -1,8 +1,8 @@
-import {Calendar} from '@/components/Calendar';
 import type {Metadata} from 'next';
+import {Calendar} from '@/components/Calendar';
 import Link from 'next/link';
 import {Breadcrumbs} from '@/components/Breadcrumbs';
-import {festivalCalendar2027,festivalsByMonth2027,isProvisional} from '@/lib/festival-calendar-2027';
+import {festivalCalendar2027} from '@/lib/festival-calendar-2027';
 import {calendarSources} from '@/lib/calendar-sources';
 import {JsonLd} from '@/components/JsonLd';
 import {site} from '@/lib/site';
@@ -14,7 +14,7 @@ export const metadata:Metadata={
 };
 
 const references=Object.entries(calendarSources);
-const sourceNumbers=new Map(references.map(([key],index)=>[key,index+1]));
+
 
 export default function Page(){
   return <>

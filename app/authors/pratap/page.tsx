@@ -21,11 +21,11 @@ export default function Page(){
       <Breadcrumbs items={[{label:'Authors',href:'/articles'},{label:'Pratap Sharma',href:'/authors/pratap'}]}/>
       <div className="eyebrow">Founder & Editor</div>
       <h1>Pratap Sharma</h1>
-      <p>Pratap Sharma founded RudraNāda to bring devotional music, India’s epics and careful reading into the same space. He writes about the Mahabharata, sacred sound, teachers and the places where popular retellings diverge from older texts. The approach is simple: devotion deserves warmth, and tradition deserves careful reading.</p>
-      <p>Contact: <a href="mailto:pratap@rudranaada.com">pratap@rudranaada.com</a></p>
+      <p>Pratap Sharma founded RudraNāda to share devotional music and the stories behind it. He writes about the Mahabharata, Hindu traditions and the ways a story changes as it travels across languages and regions.</p>
+      <p><a href="mailto:pratap@rudranaada.com">pratap@rudranaada.com</a></p>
     </div></section>
     <section className="section"><div className="shell">
-      <div className="sectionHead"><div><div className="eyebrow">By Pratap Sharma</div><h2>Research, stories and reflections.</h2></div></div>
+      <div className="sectionHead"><div><div className="eyebrow">By Pratap Sharma</div><h2>Articles by Pratap</h2></div></div>
       {authored.map(a=><Link className="listLink" href={'/articles/'+a.slug} key={a.slug}><div><div className="cardMeta">{a.category} · {a.readingMinutes} min</div><h3>{a.title}</h3><p>{a.dek}</p></div><span>→</span></Link>)}
     </div></section>
   </>;

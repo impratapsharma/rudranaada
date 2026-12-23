@@ -1,8 +1,6 @@
-import {Heading,chariot} from '@/components/Edition';
 import type {Metadata} from 'next';
+import {Heading,chariot} from '@/components/Edition';
 import Link from 'next/link';
-import {Breadcrumbs} from '@/components/Breadcrumbs';
-import {QuickAnswer} from '@/components/QuickAnswer';
 import {FaqSection} from '@/components/FaqSection';
 import {getHubEnhancement} from '@/lib/hub-enhancements';
 

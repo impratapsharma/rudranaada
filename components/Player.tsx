@@ -17,7 +17,7 @@ export function Player({song,art,alt,queue}:{song:Song;queue?:string[];art?:stri
       <div><button onClick={()=>setPlaying(false)}>Close player</button><a href={song.youtubeUrl}>Watch on YouTube ↗</a></div>
     </div>:<button type="button" onClick={()=>{window.dispatchEvent(new Event('rudra:play'));setPlaying(true)}}>
       {art&&<img src={art} alt={alt||''} fetchPriority="high" width="1200" height="675"/>}
-      <span className="playLabel"><span aria-hidden="true">▶</span> Play {queue?'all '+(queue.length+1):art?title:''} {!queue&&<small>{formatDuration(song.durationSeconds)}</small>}</span>
+      <span className="playLabel"><span aria-hidden="true"><svg width="14" height="16" viewBox="0 0 14 16"><path d="M1 1 L13 8 L1 15Z" fill="currentColor"/></svg></span> Play {queue?'all '+(queue.length+1):art?title:''} {!queue&&<small>{formatDuration(song.durationSeconds)}</small>}</span>
     </button>}
   </div>
 }

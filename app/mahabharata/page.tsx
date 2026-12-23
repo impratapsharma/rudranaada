@@ -1,13 +1,11 @@
-import {Heading,Portrait,chariot} from '@/components/Edition';
-import {Player} from '@/components/Player';
 import type {Metadata} from 'next';
+import {Heading,chariot} from '@/components/Edition';
+import {Player} from '@/components/Player';
 import Link from 'next/link';
 import {fullSongs} from '@/lib/content';
-import {Breadcrumbs} from '@/components/Breadcrumbs';
 import {MusicCard} from '@/components/MusicCard';
 import {JsonLd} from '@/components/JsonLd';
 import {site} from '@/lib/site';
-import {QuickAnswer} from '@/components/QuickAnswer';
 import {FaqSection} from '@/components/FaqSection';
 import {getHubEnhancement} from '@/lib/hub-enhancements';
 import {SourcePanel} from '@/components/SourcePanel';
@@ -57,11 +55,16 @@ export default function Page(){
         <div className="lineage"><div>Shantanu and Ganga’s son <b>Bhishma</b> gives up his claim to the throne.</div>
         <div>Shantanu and Satyavati’s son <b>Vichitravirya</b> becomes king after his brother Chitrangada.</div></div>
         <p>Vichitravirya dies without children. At Satyavati’s request, her son Vyasa fathers the next generation through niyoga. Dhritarashtra, Pandu and Vidura grow up together.</p>
-        <div className="branches">
-          <div><Portrait slug="krishna"/><h3>Krishna’s cousins</h3><p>Krishna’s father Vasudeva is Kunti’s brother. Before her marriage to Pandu, Kunti gives birth to <Link className="ink" href="/articles/karna-mahabharata-story-text-popular-retellings">Karna</Link>.</p></div>
-          <div><h3>Dhritarashtra and Gandhari</h3><p>Their hundred sons include Duryodhana and Dushasana. Duhshala is their daughter.</p></div>
-          <div><h3>Pandu, Kunti and Madri</h3><p>Yudhishthira, Bhima and Arjuna are Kunti’s sons. Madri’s sons are Nakula and Sahadeva. The five Pandavas marry Draupadi.</p></div>
-        </div><p>Arjuna and Subhadra’s son Abhimanyu marries Uttara. Their son Parikshit succeeds Yudhishthira.</p>
+        <div className="kuruTree">
+          <strong>Vyasa’s sons</strong>
+          <div className="branches">
+            <div><h3>Dhritarashtra</h3><p>Son of Ambika</p><strong>With Gandhari</strong><p>Duryodhana, Dushasana and their 98 brothers, and a daughter, Duhshala.</p></div>
+            <div><h3>Pandu</h3><p>Son of Ambalika</p><strong>With Kunti</strong><p>Yudhishthira, Bhima and Arjuna.</p><strong>With Madri</strong><p>Nakula and Sahadeva.</p></div>
+            <div><h3>Vidura</h3><p>Son of a palace attendant</p><strong>Uncle to both families</strong><p>Vidura advises Dhritarashtra and warns the Pandavas of the danger at the house of lac.</p></div>
+          </div>
+        </div>
+        <p>The five Pandavas marry Draupadi. Arjuna also marries Subhadra, Krishna’s sister. Their son Abhimanyu marries Uttara. Abhimanyu and Uttara’s son Parikshit succeeds Yudhishthira.</p>
+        <div className="illustrated kin"><img loading="lazy" src="/images/edition/kunti-karna.webp" alt="Kunti speaks to Karna on the riverbank"/><div><h3>Where does Karna fit in?</h3><p>Before she married Pandu, Kunti gave birth to Karna. On the eve of the war she asks him to join his younger brothers. He makes her a promise about four of them.</p><Link className="ink" href="/articles/karna-mahabharata-story-text-popular-retellings">Read Karna’s answer to Kunti →</Link></div></div>
       </section>
       <section id="parvas"><h2>The 18 Parvas</h2><p>Choose a book for a short account of the events it covers.</p><div className="books">{parvas.map(([name,summary],i)=><details key={name}><summary><b>{String(i+1).padStart(2,'0')}</b> {name} Parva</summary><p>{summary}</p>{i===5&&<Link className="ink" href="/bhagavad-gita">Bhagavad Gita →</Link>}{i===12&&<Link className="ink" href="/stotrams/vishnu-sahasranama">Vishnu Sahasranama →</Link>}</details>)}</div></section>
       <section id="war"><h2>The war at Kurukshetra</h2>{battles.map(([days,event])=><div className="timeline" key={days}><b>{days==='18'?'Day':'Days'} {days}</b><span>{event}</span></div>)}</section>

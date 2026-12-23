@@ -1,9 +1,9 @@
 # RudraNāda Brand & Editorial Bible
 
-**Version:** 1.0  
+**Version:** 1.1
 **Owner:** Pratap Sharma  
 **Status:** Source of truth  
-**Last updated:** 25 September 2026
+**Last updated:** 23 December 2026
 
 > **Ancient in spirit. Contemporary in execution.**
 
@@ -11,9 +11,9 @@ This document defines how RudraNāda should look, sound and behave across the we
 
 ## 1. Brand in one sentence
 
-**RudraNāda brings India’s epics, devotional traditions and sacred sound into the present through original music, thoughtful storytelling and spiritually grounded interpretation.**
+**RudraNāda publishes devotional music, illustrated stories from the Itihasas and Puranas, festival guides and Sanskrit texts for recitation.**
 
-RudraNāda is not only a music channel, mythology site or religion blog. Music is often the doorway. The larger purpose is to help people listen, remember, understand and go deeper.
+Lead each page with something the visitor can use. A reader may arrive for a date, a verse, a story or a song. Put it within reach on the first screen.
 
 ## 2. Core experience
 
@@ -122,12 +122,13 @@ RudraNāda is primarily a **light editorial brand**.
 
 | Token | Value | Use |
 |---|---|---|
-| Warm Ivory | `#FBFAF7` | General website background |
+| Muted maroon | `#863931` | Small links and play controls only |
+| Warm Ivory | `#FFFCF5` | General website background |
 | Pure White | `#FFFFFF` | Blogs, stories, long-form reading surfaces, cards |
-| Ink | `#211D18` | Primary text |
-| Muted Earth | `#74695E` | Supporting text |
-| Sacred Gold | `#A66B16` | Accent |
-| Deep Gold | `#81500F` | Links and restrained emphasis |
+| Ink | `#29241F` | Primary text |
+| Muted Earth | `#5C5349` | Supporting text |
+| Sacred Gold | `#90571C` | Accent |
+| Deep Gold | `#815120` | Links and restrained emphasis |
 | Sand | `#F3EFE8` | Footer / secondary surface |
 
 ### Non-negotiable reading rule
@@ -290,28 +291,20 @@ It should not sound:
 - over-polished;
 - like an AI summarizing a Wikipedia page.
 
-### Good
-“Arjuna does not begin the Gita as a calm philosopher. His hand trembles.”
+### Opening example
 
-### Weak
-“The Bhagavad Gita offers timeless wisdom for modern life and continues to inspire millions worldwide.”
-
-Prefer concrete moments over generic reverence.
+“Arjuna asks Krishna to stop the chariot between the two armies. Among the men facing him are Bhishma and Drona.”
 
 ## 14. Headline rule
 
-A heading should make a person want to read the next paragraph.
+Use the name of the text or subject for reference pages. Use a real event or a specific question for a story. Let the reader decide what to make of it.
 
-Avoid UX labels such as:
-- Overview;
-- Five entry points;
-- How we read it;
-- What this page contains.
+- Mahabharata
+- Why did Kunti visit Karna before the war?
+- How Adi Shankara found his guru
+- Vishnu Sahasranama in Telugu
 
-Prefer:
-- “First, Arjuna’s hand begins to tremble.”
-- “Five ways into the same war.”
-- “A teaching is not complete because it was heard.”
+Avoid slogans, manufactured contrasts, general lessons and strings of dramatic fragments. Read the paragraph aloud and remove any line that simply repeats the heading. Keep notes on the editorial process in the sources.
 
 ## 15. Editorial integrity
 

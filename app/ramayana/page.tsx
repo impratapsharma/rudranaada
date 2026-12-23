@@ -6,14 +6,14 @@ import {JsonLd} from '@/components/JsonLd';
 import {FaqSection} from '@/components/FaqSection';
 import {MusicCard} from '@/components/MusicCard';
 import {GuideContents,GuideSections,GuideSources,KandaDirectory} from '@/components/RamayanaGuide';
-import {ramayanaOverview as guide,ramayanaSources,ramayanaUpdatedAt,readingMinutes} from '@/lib/ramayana';
+import {ramayanaOverview as guide,ramayanaSources,readingMinutes} from '@/lib/ramayana';
 import {fullSongs} from '@/lib/music';
 import {site} from '@/lib/site';
 
 export const metadata:Metadata={
   title:'Valmiki Ramayana: Story, Seven Kandas & Characters',description:guide.description,
   alternates:{canonical:'/ramayana',types:{'text/markdown':'/markdown/ramayana'}},robots:{index:true,follow:true},
-  openGraph:{title:guide.title,description:guide.description,type:'article',url:site.url+'/ramayana',modifiedTime:ramayanaUpdatedAt},
+  openGraph:{title:guide.title,description:guide.description,type:'article',url:site.url+'/ramayana',modifiedTime:'2026-12-23'},
   twitter:{card:'summary_large_image',title:guide.title,description:guide.description}
 };
 
@@ -33,7 +33,7 @@ export default function Page(){
   const releases=fullSongs.filter(song=>['ramayana-orchestral','ram-naam'].includes(song.slug));
   return <article className="ramayanaGuide">
     <JsonLd data={{'@context':'https://schema.org','@type':'Article',headline:guide.title,description:guide.description,
-      mainEntityOfPage:site.url+'/ramayana',dateModified:ramayanaUpdatedAt,inLanguage:'en-IN',
+      mainEntityOfPage:site.url+'/ramayana',dateModified:'2026-12-23',inLanguage:'en-IN',
       author:{'@type':'Organization',name:site.name,url:site.url},publisher:{'@id':site.url+'/#organization'},
       citation:Object.values(ramayanaSources).map(source=>source.href)}}/>
     <header className="guideHero shell">
@@ -43,7 +43,7 @@ export default function Page(){
         <Link className="ink" href="/ramayana/kishkindha-kanda">Read about their meeting in Kishkindha Kanda →</Link></div>
       </div>
       <nav className="journey" aria-label="Places in story order">{[['Ayodhya','ayodhya'],['Chitrakuta','ayodhya'],['Panchavati','aranya'],['Kishkindha','kishkindha'],['Lanka','sundara'],['Return to Ayodhya','yuddha']].map(([name,path])=><Link href={'/ramayana/'+path+'-kanda'} key={name}>{name}</Link>)}</nav>
-      <div className="guideMeta"><span>By RudraNāda</span><span>Updated <time dateTime={ramayanaUpdatedAt}>24 September 2026</time></span><span>{readingMinutes(guide)} min read</span></div>
+      <div className="guideMeta"><span>By RudraNāda</span><span>Updated <time dateTime="2026-12-23">23 December 2026</time></span><span>{readingMinutes(guide)} min read</span></div>
 
     </header>
     <div className="shell guideLayout">

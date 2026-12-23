@@ -25,8 +25,8 @@ export default function Home(){
     <div className="shell edition">
       <section><h2>Featured stories <Link href="/articles">All stories →</Link></h2><Picks items={articles}/></section>
       <section className="epics">
-        <Link href="/mahabharata"><img loading="lazy" src={chariot} alt=""/><h2>Mahabharata</h2><p>The Kuru family, the eighteen Parvas and the war at Kurukshetra →</p></Link>
-        <Link href="/ramayana"><img loading="lazy" src={forest} alt=""/><h2>Ramayana</h2><p>Follow Rama, Sita and Lakshmana through the seven Kandas →</p></Link>
+        <Link href="/mahabharata"><img loading="lazy" src="/images/edition/kunti-karna.webp" alt="Kunti and Karna by the river"/><h2>Mahabharata</h2><p>The Kuru family, the eighteen Parvas and the war at Kurukshetra →</p></Link>
+        <Link href="/ramayana"><img loading="lazy" src={forest} alt="Hanuman meeting Rama and Lakshmana"/><h2>Ramayana</h2><p>Follow Rama, Sita and Lakshmana through the seven Kandas →</p></Link>
       </section>
       <section><h2>Devotional music <Link href="/music">Music library →</Link></h2><div className="grid3">{['mahakali','ram-naam','krishna-flute-meditation'].map(slug=><MusicCard entry={getMusic(slug)!} key={slug}/>)}</div></section>
       <section><h2>Upcoming festivals <Link href="/festivals/2027">2027 calendar →</Link></h2><UpcomingFestivals limit={3}/></section>

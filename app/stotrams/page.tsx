@@ -1,7 +1,6 @@
-import {Heading,ScriptLinks,temple} from '@/components/Edition';
 import type {Metadata} from 'next';
+import {Heading,ScriptLinks,temple} from '@/components/Edition';
 import Link from 'next/link';
-import {Breadcrumbs} from '@/components/Breadcrumbs';
 
 export const metadata:Metadata={
   title:'Stotrams in English, Telugu, Hindi & Kannada',
