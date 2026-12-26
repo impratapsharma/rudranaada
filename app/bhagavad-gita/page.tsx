@@ -116,7 +116,7 @@ export default function Page(){
         <section id="where-it-begins">
           <h2>Why does Arjuna lay down his bow?</h2>
           <p>Krishna brings the chariot to a halt in front of Bhishma and Drona. Arjuna sees the men who brought him up and taught him how to fight. He asks what good a kingdom would do him if he had to kill the people he would share it with.</p>
-          <p>This conversation takes place in the Bhishma Parva of the <Link href="/mahabharata">Mahabharata</Link>. In verse 2.7, Arjuna asks Krishna to tell him what will truly benefit him. The commonly received text of the Gita contains 700 verses.</p>
+          <p>This conversation between <Link href="/mahabharata/characters#krishna">Krishna</Link> and <Link href="/mahabharata/characters#arjuna">Arjuna</Link> takes place in the Bhishma Parva of the <Link href="/mahabharata">Mahabharata</Link>. In verse 2.7, Arjuna asks Krishna to tell him what will truly benefit him. The commonly received text of the Gita contains 700 verses.</p>
         </section>
 
         <section id="eighteen-chapters">
