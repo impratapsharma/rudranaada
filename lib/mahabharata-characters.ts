@@ -1,4 +1,6 @@
-/** Phase 1: principal figures, not an exhaustive index of the epic. */
+/** Narrative profiles and a source-indexed roster; not an exhaustive concordance. */
+import {phase2Profiles} from './mahabharata-characters-phase2';
+import {kauravaRoster} from './mahabharata-kaurava-roster';
 export const characterPath = '/mahabharata/characters';
 export const charactersUpdatedAt = '2026-12-27';
 export const characterGroups = {
@@ -10,18 +12,26 @@ export const characterGroups = {
   teachers: 'Teachers and disciples',
   warriors: 'Warriors and allied kingdoms',
   succession: 'Witnesses and succession',
+  ancestors: 'Early ancestors and dynasties',
+  sages: 'Sages and storytellers',
+  nagas: 'Nāgas and divine beings',
+  tales: 'Stories within the Mahabharata',
+  roster: 'Kaurava names in the texts',
 } as const;
 export type Group = keyof typeof characterGroups;
 const parvas = ['','Adi','Sabha','Vana','Virata','Udyoga','Bhishma','Drona','Karna','Shalya','Sauptika','Stri','Shanti','Anushasana','Ashvamedhika','Ashramavasika','Mausala','Mahaprasthanika','Svargarohana'];
 export const parvaName = (book:number) => `${parvas[book]} Parva`;
 export const parvaUrl = (book:number) => `https://www.mahabharataonline.com/translation/index${book}.php`;
 export const characterSources = [
+  {label:'GRETIL · Sanskrit Critical Edition, Adi Parva 1.108',href:'https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b01/b01c108.htm',note:'Primary Sanskrit roster of Dhritarashtra’s sons. Repeated names are indexed once.'},
+  {label:'Kumbhakonam Southern recension · Adi Parva 1.131',href:'https://www.itihasa.io/mahabharata/1/131',note:'A second textual witness; additional readings are marked, rather than assumed to represent distinct individuals.'},
+  {label:'K. M. Ganguli · Adi Parva, Section CXVII',href:'https://www.wisdomlib.org/hinduism/book/the-mahabharata-mohan/d/doc4110.html',note:'English rendering of the Kaurava name list; spellings vary between editions.'},
   {label:'Mahabharata · K. M. Ganguli English translation (1883–1896)',href:'https://www.mahabharataonline.com/translation/',note:'Reading references below identify the Parva and episode in this older complete translation. Chapter numbering can differ across editions.'},
   {label:'Sanskrit Documents · Critical Edition and Southern Recension',href:'https://sanskritdocuments.org/mirrors/mahabharata/',note:'Sanskrit parallel texts for comparing readings across editions.'},
   {label:'Bhandarkar Oriental Research Institute · The Mahabharata',href:'https://bori.ac.in/department/mahabharata/',note:'Background on the Critical Edition and the manuscript tradition. This directory is not a verse-by-verse Critical Edition concordance.'},
 ];
-export type Character = {slug:string;name:string;sanskrit:string;aliases:string;group:Group;role:string;family:string;story:string;legacy:string;refs:[number,string][];related:string[];reading?:{label:string;href:string}};
-export const characters:Character[] = [
+export type Character = {slug:string;name:string;sanskrit:string;aliases:string;group:Group;role:string;family:string;story:string;legacy:string;refs:[number,string,string?][];kind?:'catalogue';related:string[];reading?:{label:string;href:string}};
+const phaseOneCharacters:Character[] = [
  {slug:'yudhishthira',name:'Yudhishthira',sanskrit:'युधिष्ठिर',aliases:'Yudhiṣṭhira, Dharmaraja, Ajatashatru',group:'pandavas',role:'Eldest Pandava; ruler of Indraprastha and later Hastinapura',family:'Son of Kunti through Dharma; acknowledged son of Pandu; husband of Draupadi.',story:'Yudhishthira performs the Rajasuya yajna, but loses his kingdom, brothers and freedom in the dice game. During exile, he answers the Yaksha’s questions and chooses Nakula to be restored to life so that both of Pandu’s wives will have a surviving son. After the war, he struggles to accept kingship and seeks instruction from Bhishma.',legacy:'He eventually entrusts the kingdom to Parikshit and undertakes the final journey. His refusal to abandon a dog becomes the last test of his conduct.',refs:[[1,'Birth of the Pandavas'],[2,'Rajasuya and dice game'],[3,'Yaksha’s questions'],[12,'Bhishma’s teachings'],[17,'Final journey']],related:['kunti','bhima','draupadi','bhishma','parikshit']},
  {slug:'bhima',name:'Bhima',sanskrit:'भीम',aliases:'Bhīma, Bhimasena, Vrikodara, Bheema',group:'pandavas',role:'Second Pandava; renowned for strength and the gadā',family:'Son of Kunti through Vayu; husband of Hidimbi and Draupadi; father of Ghatotkacha by Hidimbi.',story:'Bhima survives Duryodhana’s attempts to kill him, rescues his family after the house of lac burns, and defeats Hidimba and Baka. He helps Krishna and Arjuna overcome Jarasandha, serves as a cook during the year in disguise, and protects Draupadi from Kichaka. His vows after the dice game govern much of his conduct in the war.',legacy:'He defeats Duryodhana in their final duel. Like three of his brothers and Draupadi, he falls during the final Himalayan journey.',refs:[[1,'House of lac and Hidimba episodes'],[2,'Jarasandha and dice game'],[4,'Kichaka episode'],[9,'Final duel'],[17,'Final journey']],related:['yudhishthira','duryodhana','hidimbi','ghatotkacha']},
  {slug:'arjuna',name:'Arjuna',sanskrit:'अर्जुन',aliases:'Arjun, Pārtha, Dhananjaya, Phalguna, Savyasachi, Kiriti',group:'pandavas',role:'Pandava archer; recipient of the Bhagavad Gita',family:'Son of Kunti through Indra; husband of Draupadi, Subhadra, Ulupi and Chitrangada; father of Abhimanyu among other sons.',story:'A pupil of Drona, Arjuna wins Draupadi’s swayamvara and later acquires divine weapons during exile. He lives as Brihannala in Virata’s court. At Kurukshetra, his hesitation before fighting relatives and teachers prompts Krishna’s discourse on action, knowledge and devotion. Abhimanyu’s death shapes his resolve against Jayadratha.',legacy:'After Krishna’s departure and the destruction of the Yadavas, Arjuna discovers that his former powers are failing. He joins the final journey.',refs:[[1,'Training and Draupadi’s swayamvara'],[3,'Quest for divine weapons'],[4,'Brihannala'],[6,'Bhagavad Gita'],[7,'Jayadratha episode'],[16,'After Krishna’s departure']],related:['krishna','drona','abhimanyu','subhadra','karna'],reading:{label:'Read the Bhagavad Gita',href:'/bhagavad-gita'}},
@@ -73,4 +83,5 @@ export const characters:Character[] = [
  {slug:'sanjaya',name:'Sanjaya',sanskrit:'सञ्जय',aliases:'Sañjaya, Sanjay',group:'succession',role:'Counsellor and narrator of the battlefield events',family:'Associated with the Suta lineage; trusted attendant of Dhritarashtra.',story:'Sanjaya carries messages during negotiations before the conflict. When the war approaches, Vyasa grants him extraordinary sight so that he may relate what happens to the blind king. The Bhagavad Gita begins with Dhritarashtra’s question and Sanjaya’s reply; much of the battlefield narrative is conveyed through their conversation.',legacy:'After the war he accompanies the old king into retirement and survives the forest fire in which Dhritarashtra, Gandhari and Kunti die.',refs:[[5,'Peace embassy'],[6,'Gift of vision and Bhagavad Gita'],[15,'Forest retirement']],related:['vyasa','dhritarashtra','krishna','arjuna']},
  {slug:'parikshit',name:'Parikshit',sanskrit:'परीक्षित्',aliases:'Parīkṣit, Parikshita, Parikshit Maharaja',group:'succession',role:'Heir who continues the Kuru dynasty after the Pandavas',family:'Son of Abhimanyu and Uttara; grandson of Arjuna and Subhadra; father of Janamejaya.',story:'Parikshit is still unborn when Ashwatthama’s weapon threatens the descendants of the Pandavas. Krishna restores the child to life when he is born. When the Pandavas leave the kingdom, Parikshit succeeds them in Hastinapura. In the epic’s framing story, his later death from a snakebite leads Janamejaya to undertake the serpent sacrifice.',legacy:'It is at Janamejaya’s sacrifice that Vaishampayana recites the Mahabharata. Parikshit thus links the war’s conclusion with the telling of the epic itself.',refs:[[1,'Parikshit and Janamejaya’s sacrifice'],[10,'Threat to the unborn heir'],[14,'Birth and revival'],[17,'Succession']],related:['abhimanyu','uttara','arjuna','krishna','yudhishthira']},
 ];
+export const characters:Character[] = [...phaseOneCharacters,...phase2Profiles,...kauravaRoster];
 export const characterBySlug = Object.fromEntries(characters.map(c=>[c.slug,c])) as Record<string,Character>;
