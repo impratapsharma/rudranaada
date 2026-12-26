@@ -5,6 +5,7 @@ import {fullSongs,deityHubs} from '@/lib/content';
 import {site} from '@/lib/site';
 import {festivalGuides} from '@/lib/festival-guides';
 import {kandaGuides,ramayanaUpdatedAt} from '@/lib/ramayana';
+import {characterPath,charactersUpdatedAt} from '@/lib/mahabharata-characters';
 
 const majorFestivalSlugs=new Set([
   'diwali','navratri','maha-shivaratri','janmashtami','ganesh-chaturthi',
@@ -16,6 +17,7 @@ export default function sitemap():MetadataRoute.Sitemap{
     {path:'',priority:1,frequency:'weekly' as const},
     {path:'/festivals',priority:0.95,frequency:'weekly' as const},
     {path:'/mahabharata',priority:0.9,frequency:'weekly' as const},
+    {path:characterPath,priority:0.9,frequency:'monthly' as const},
     {path:'/bhagavad-gita',priority:0.95,frequency:'monthly' as const},
     {path:'/ramayana',priority:0.9,frequency:'weekly' as const},
     {path:'/deities',priority:0.9,frequency:'weekly' as const},
@@ -38,7 +40,7 @@ export default function sitemap():MetadataRoute.Sitemap{
     ...staticRoutes.map(route=>({
       url:site.url+route.path,
       changeFrequency:route.frequency,
-      ...(route.path==='/ramayana'?{lastModified:new Date(ramayanaUpdatedAt)}:{}),
+      ...(route.path==='/ramayana'?{lastModified:new Date(ramayanaUpdatedAt)}:route.path===characterPath?{lastModified:new Date(charactersUpdatedAt)}:{}),
       priority:route.priority
     })),
     ...kandaGuides.map(guide=>({

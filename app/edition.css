@@ -153,3 +153,50 @@ button:hover .playLabel>span{background:#a05419}
  .journey a{display:flex;align-items:center;padding:6px 0;min-height:44px}
  .journey a:before,.journey a+a:before{margin:0 14px 0 -7px}
 }
+
+/* Mahabharata character encyclopedia */
+.characterPage{background:#fff;padding-bottom:24px}
+.characterHero{padding-block:26px 22px}
+.characterHeroLayout{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(24px,4vw,54px);padding-top:24px}
+.characterHero h1{font:500 clamp(2.6rem,5vw,4.4rem)/1.04 var(--serif);letter-spacing:-.045em;margin:0 0 18px;text-wrap:balance}
+.characterDek{font:1.22rem/1.6 var(--serif);color:var(--muted);max-width:52ch;margin:0 0 24px}
+.characterHero figure{margin:0;min-width:0}
+.characterHero img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;border-radius:2px}
+.characterHero figcaption{font-size:.82rem;color:var(--muted);margin-top:9px;line-height:1.5}
+.characterHeroButton{display:inline-flex;align-items:center;min-height:44px;background:var(--ink);color:white;border-radius:4px;padding:10px 17px;font-weight:650;margin:0 14px 12px 0}
+.characterHeroButton:hover{background:#6b2d27;color:white}
+.characterHubLink,.characterContinue a{color:var(--ink);font-weight:600}
+.characterMain{padding-bottom:24px}
+.characterNote{border-block:1px solid var(--line);padding:17px 0;color:var(--muted);font-size:.94rem;line-height:1.65;margin:0 0 26px}
+.characterControls{padding:22px;background:#fffcf5;border:1px solid var(--line);border-radius:5px;margin-bottom:42px}
+.characterSearchRow{display:grid;grid-template-columns:minmax(220px,1.3fr) minmax(180px,1fr) minmax(125px,.55fr);gap:14px}
+.characterSearchRow label{display:grid;gap:7px;font-size:.87rem;font-weight:650;min-width:0}
+.characterSearchRow input,.characterSearchRow select{min-height:46px;width:100%;min-width:0;box-sizing:border-box;border:1px solid #cbbda8;border-radius:4px;background:white;color:var(--text);padding:10px 12px;font:inherit;font-size:1rem;font-weight:400}
+.characterCount{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:15px 0 0;color:var(--muted);font-size:.88rem}
+.characterCount p{margin:0}.characterCount button,.characterEmpty button{border:1px solid var(--line);background:#fff;color:var(--ink);font:inherit;border-radius:4px;padding:8px 12px;min-height:40px}
+.characterJump{display:flex;flex-wrap:wrap;gap:8px 16px;border-top:1px solid var(--line);margin-top:15px;padding-top:14px}
+.characterJump a{font-size:.84rem;line-height:1.45;color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:3px;padding-block:5px}
+.characterSection{margin:0 0 44px;scroll-margin-top:105px}
+.characterSectionHead{display:flex;align-items:baseline;justify-content:space-between;gap:14px;border-bottom:2px solid #bd944e;padding-bottom:14px;margin-bottom:18px}
+.characterSectionHead h2,.characterContinue h2,.characterEmpty h2{font:500 clamp(1.65rem,3vw,2.4rem)/1.2 var(--serif);letter-spacing:-.025em;margin:0}
+.characterSectionHead span{font-size:.84rem;color:var(--muted);white-space:nowrap}
+.characterGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px;align-items:start}
+.characterEntry{border:1px solid var(--line);border-radius:4px;padding:clamp(18px,2.5vw,26px);min-width:0;scroll-margin-top:108px;overflow-wrap:anywhere}
+.characterEntry:target{border-color:#b28240;box-shadow:0 0 0 2px #b2824026}
+.characterEntryHead{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.characterEntry h3{font:500 clamp(1.65rem,2.5vw,2.05rem)/1.2 var(--serif);letter-spacing:-.025em;margin:0}
+.characterEntry h3 span{display:inline-block;font:1rem/1.5 "Noto Serif Devanagari",serif;color:var(--muted);letter-spacing:0;margin-left:7px}
+.characterPermalink{color:var(--muted);padding:5px 8px;font-size:1rem;text-decoration:none}
+.characterEntry p{font-size:.99rem;line-height:1.68;margin:13px 0;color:var(--text)}
+.characterEntry .characterRole{color:var(--ink);font-weight:650;font-size:.91rem;margin:8px 0 5px;line-height:1.45}
+.characterEntry .characterAliases{color:var(--muted);font-size:.83rem;margin:5px 0 15px}
+.characterEntry .characterFamily{background:#fffcf5;border-left:2px solid #c79c62;padding:10px 12px;font-size:.9rem;line-height:1.55}
+.characterRefs{margin-top:17px;padding-top:13px;border-top:1px solid var(--line);font-size:.82rem;line-height:1.65;color:var(--muted)}
+.characterRefs ul{padding-left:18px;margin:6px 0 10px}
+.characterRefs a,.characterRelated a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.characterRelated{display:flex;flex-wrap:wrap;align-items:baseline;gap:5px 10px;font-size:.82rem;line-height:1.6;margin-top:12px}
+.characterFurther{display:block;margin-top:16px;font-size:.86rem}
+.characterContinue{border-top:1px solid var(--line);padding-top:24px}.characterContinue ul{line-height:1.9;padding-left:20px}
+.characterEmpty{padding-block:32px 60px}.characterEmpty p{color:var(--muted)}
+@media(max-width:800px){.characterHeroLayout{grid-template-columns:1fr;gap:16px}.characterHero h1{font-size:clamp(2.6rem,7vw,3.8rem)}.characterSearchRow{grid-template-columns:1fr 1fr}.characterSearch{grid-column:1/-1}.characterGrid{grid-template-columns:1fr}.characterHero img{max-height:420px;object-fit:cover}}
+@media(max-width:480px){.characterControls{padding:15px}.characterSearchRow{grid-template-columns:1fr}.characterSearch{grid-column:auto}.characterEntry{padding:17px}.characterEntry h3 span{display:block;margin-left:0}.characterSectionHead{gap:8px}.characterHeroButton{margin-right:0}.characterHubLink{display:block;margin-bottom:6px}}
