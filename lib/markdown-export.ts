@@ -132,11 +132,11 @@ function mahabharataMarkdown(){
 }
 
 function characterMarkdown(){
-  const lines=['# Mahabharata Characters','','Canonical: '+site.url+characterPath,'',`An introductory directory of ${characters.length} principal figures, not an exhaustive list. Parva and episode references use Ganguli’s translation; numbering can vary across editions.`,''];
+  const lines=['# Mahabharata Characters','','Canonical: '+site.url+characterPath,'',`A growing directory of ${characters.length} entries: ${characters.filter(c=>!c.kind).length} narrative profiles and ${characters.filter(c=>c.kind==='catalogue').length} Kaurava name records. Variant readings are not necessarily distinct people. Parva references identify narrative episodes; specific Sanskrit roster sources are linked.`,''];
   for(const [key,label] of Object.entries(characterGroups)){
     lines.push('## '+label,'');
     for(const c of characters.filter(c=>c.group===key)){
-      lines.push('### '+c.name+' ('+c.sanskrit+')','',c.role,'','Also known as: '+c.aliases,'','Family: '+c.family,'',c.story,'',c.legacy,'','Reading references:','',...c.refs.map(([book,episode])=>'- ['+parvaName(book)+']('+parvaUrl(book)+') — '+episode),'');
+      lines.push('### '+c.name+' ('+c.sanskrit+')','',c.role,'','Also known as: '+c.aliases,'','Family: '+c.family,'',c.story,'',...(c.legacy?[c.legacy,'']:[]),'Reading references:','',...c.refs.map(([book,episode,source])=>'- ['+parvaName(book)+']('+(source??parvaUrl(book))+') — '+episode),'');
     }
   }
   lines.push('## Sources','',...characterSources.map(sourceLine));return lines.join('\n');

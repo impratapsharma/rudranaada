@@ -13,7 +13,7 @@ export function MahabharataCharacterDirectory(){
   const [sort,setSort]=useState<'group'|'az'>('group');
   const [target,setTarget]=useState('');
   const filtered=useMemo(()=>characters.filter(c=>(group==='all'||c.group===group)&&matches(c,normalize(query))),[query,group]);
-  const sections=sort==='az'?[{key:'alphabetical',label:'A–Z',items:[...filtered].sort((a,b)=>a.name.localeCompare(b.name,'en'))}]:groups.map(([key,label])=>({key,label,items:filtered.filter(c=>c.group===key)})).filter(s=>s.items.length);
+  const sections=!filtered.length?[]:sort==='az'?[{key:'alphabetical',label:'A–Z',items:[...filtered].sort((a,b)=>a.name.localeCompare(b.name,'en'))}]:groups.map(([key,label])=>({key,label,items:filtered.filter(c=>c.group===key)})).filter(s=>s.items.length);
   function reset(){setQuery('');setGroup('all');}
   function jump(slug:string){reset();setTarget(slug);}
   useEffect(()=>{if(target){const node=document.getElementById(target);if(node){node.scrollIntoView({block:'start'});node.focus({preventScroll:true});}setTarget('');}},[target,filtered]);
@@ -25,19 +25,20 @@ export function MahabharataCharacterDirectory(){
         <label><span>Family or affiliation</span><select value={group} onChange={e=>setGroup(e.target.value as Group|'all')}><option value="all">All groups</option>{groups.map(([key,label])=><option key={key} value={key}>{label}</option>)}</select></label>
         <label><span>Sort by</span><select value={sort} onChange={e=>setSort(e.target.value as 'group'|'az')}><option value="group">Group</option><option value="az">Name (A–Z)</option></select></label>
       </div>
-      <div className="characterCount"><p aria-live="polite">{filtered.length} of {characters.length} characters</p>{(query||group!=='all')&&<button type="button" onClick={reset}>Clear filters</button>}</div>
+      <div className="characterCount"><p aria-live="polite">{filtered.length} of {characters.length} entries</p>{(query||group!=='all')&&<button type="button" onClick={reset}>Clear filters</button>}</div>
       {!query&&group==='all'&&sort==='group'&&<nav className="characterJump" aria-label="Jump to character groups">{groups.map(([key,label])=><a key={key} href={'#group-'+key}>{label}</a>)}</nav>}
     </div>
     {filtered.length===0&&<div className="characterEmpty"><h2>No characters found</h2><p>Try another name or alternate spelling, or clear the filters.</p><button onClick={reset}>Show all characters</button></div>}
     {sections.map(section=><section className="characterSection" id={'group-'+section.key} key={section.key} aria-labelledby={'heading-'+section.key}>
       <div className="characterSectionHead"><h2 id={'heading-'+section.key}>{section.label}</h2><span>{section.items.length} {section.items.length===1?'entry':'entries'}</span></div>
-      <div className="characterGrid">{section.items.map(character=><article id={character.slug} tabIndex={-1} className="characterEntry" key={character.slug}>
+      {section.key==='roster'&&<p className="characterRosterNote">Names in the Sanskrit family catalogues, with references to the Critical Edition or Southern recension. Some are variants or repeated names; the number of entries is not a count of distinct sons.</p>}
+      <div className={'characterGrid'+(section.key==='roster'?' characterRosterGrid':'')}>{section.items.map(character=><article id={character.slug} tabIndex={-1} className={'characterEntry'+(character.kind==='catalogue'?' characterCatalogue':'')} key={character.slug}>
         <header className="characterEntryHead"><h3>{character.name} <span lang="sa">{character.sanskrit}</span></h3><a className="characterPermalink" href={'#'+character.slug} aria-label={'Link to '+character.name}>#</a></header>
         <p className="characterRole">{character.role}</p>
         {character.aliases!==character.name&&<p className="characterAliases">Also known as: {character.aliases}</p>}
         <p className="characterFamily"><strong>Family:</strong> {character.family}</p>
-        <p>{character.story}</p><p>{character.legacy}</p>
-        <div className="characterRefs"><strong>Read in the Mahabharata</strong><ul>{character.refs.map(([book,episode])=><li key={book+'-'+episode}><a href={parvaUrl(book)} target="_blank" rel="noreferrer">{parvaName(book)}</a> · {episode}</li>)}</ul></div>
+        <p>{character.story}</p>{character.legacy&&<p>{character.legacy}</p>}
+        <div className="characterRefs"><strong>Read in the Mahabharata</strong><ul>{character.refs.map(([book,episode,source])=><li key={book+'-'+episode}><a href={source??parvaUrl(book)} target="_blank" rel="noreferrer">{parvaName(book)}</a> · {episode}</li>)}</ul></div>
         <div className="characterRelated"><strong>Related:</strong> {character.related.map(slug=><a key={slug} href={'#'+slug} onClick={()=>jump(slug)}>{characterBySlug[slug]?.name}</a>)}</div>
         {character.reading&&<Link className="ink characterFurther" href={character.reading.href}>{character.reading.label} →</Link>}
       </article>)}</div>
