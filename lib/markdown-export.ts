@@ -1,15 +1,14 @@
 import {getArticle} from '@/lib/content';
 import {getFestivalGuide} from '@/lib/festival-guides';
 import {getKanda,kandaGuides,ramayanaOverview,ramayanaSources} from '@/lib/ramayana';
-import {getHubEnhancement} from '@/lib/hub-enhancements';
 import {getMusic,fullSongs} from '@/lib/music';
 import {getRichMusic} from '@/lib/rich-music';
-import {resolveSourceHref} from '@/lib/source-links';
+import {resolveSourceHref,mahabharataHubSources} from '@/lib/source-links';
 import {toIast} from '@/lib/sanskrit-iast';
 import {vishnuSahasranamaSections} from '@/lib/vishnu-sahasranama';
 import {site} from '@/lib/site';
-import {parvaDirectoryPath,parvaBooks,parvaGuides,getParva,parvaSources,characterParvaHref} from '@/lib/mahabharata-parvas';
-import {characters,characterGroups,characterPath,characterSources,parvaName} from '@/lib/mahabharata-characters';
+import {parvaDirectoryPath,parvaBooks,parvaGuides,getParva,parvaSources,parvaFurtherReading,characterParvaHref} from '@/lib/mahabharata-parvas';
+import {characters,characterGroups,characterPath,characterSources,characterEditionNotes,parvaName} from '@/lib/mahabharata-characters';
 
 const articleSlugs=new Set([
   'krishna-rasa-lila-meaning-sharad-purnima',
@@ -109,49 +108,46 @@ function ramayanaMarkdown(kanda?:string){
 }
 
 function mahabharataMarkdown(){
-  const enhancement=getHubEnhancement('mahabharata');
   const releases=fullSongs.filter(song=>song.themes.includes('Mahabharata'));
   const lines=[
-    '# Mahabharata: Stories, Characters & RudraNāda Music','',
-    '> Explore the Mahabharata through Krishna, Arjuna, Karna, Abhimanyu, Draupadi, Bhishma, Kurukshetra and the Bhagavad Gita.','',
-    'Canonical: '+site.url+'/mahabharata','',
-    '## In brief','',enhancement.quickAnswer,'',
-    '## Key takeaways','',...enhancement.keyTakeaways.map(item=>'- '+item),'',
-    '## Core reading and listening',''
+    '# Mahabharata','','Canonical: '+site.url+'/mahabharata','',
+    'Arjuna recognises his teacher Drona and his grandfather Bhishma in the army facing him. His conversation with Krishna forms the Bhagavad Gita, part of the Bhishma Parva.','',
+    '[Read the 18 chapters of the Gita]('+site.url+'/bhagavad-gita)','',
+    '## The Kuru family','',
+    'Shantanu and Ganga’s son Bhishma gives up his claim to the throne. Shantanu and Satyavati’s son Vichitravirya becomes king after his brother Chitrangada. At Satyavati’s request, Vyasa fathers Dhritarashtra, Pandu and Vidura through niyoga. The five Pandavas marry Draupadi; Arjuna and Subhadra’s son Abhimanyu marries Uttara, and their son Parikshit succeeds Yudhishthira.','',
+    '[Explore the Mahabharata characters]('+site.url+characterPath+')','',
+    '## The 18 Parvas','',
+    ...parvaBooks.map(b=>'- '+(getParva(b.slug)?'['+b.name+']('+site.url+parvaDirectoryPath+'/'+b.slug+')':b.name)+' — '+b.summary),'',
+    '[Explore the Mahabharata library]('+site.url+parvaDirectoryPath+')','',
+    '## Characters in song','',
+    ...releases.map(song=>'- ['+song.title+']('+site.url+'/music/'+song.slug+')'),'',
+    '## Edition notes and sources','',
+    'The Mahabharata is traditionally attributed to Bhagavan Veda Vyasa. Regional and manuscript traditions preserve different readings; the Bhandarkar Critical Edition compares that manuscript evidence.','',
+    ...mahabharataHubSources.map(sourceLine),'',
+    '[RudraNāda’s editorial approach]('+site.url+'/about#editorial-method)'
   ];
-  const links=[
-    ['Mahabharata character encyclopedia',characterPath],
-    ['Read the 18 Parvas',parvaDirectoryPath],
-    ['Krishna and Arjuna · Uth Parth','/music/uth-parth'],
-    ['Karna','/articles/karna-mahabharata-story-text-popular-retellings'],
-    ['Vishvarupa','/articles/why-krishna-showed-arjuna-vishvarupa-bhagavad-gita']
-  ];
-  for(const [label,href] of links)lines.push('- ['+label+']('+site.url+href+')');
-  for(const song of releases)lines.push('- ['+song.title+']('+site.url+'/music/'+song.slug+')');
-  lines.push('','## Questions readers ask','');
-  for(const item of enhancement.faq)lines.push('### '+item.question,'',item.answer,'');
   return lines.join('\n');
 }
 
 function characterMarkdown(){
-  const lines=['# Mahabharata Characters','','Canonical: '+site.url+characterPath,'',`A growing directory of ${characters.length} entries: ${characters.filter(c=>!c.kind).length} narrative profiles and ${characters.filter(c=>c.kind==='catalogue').length} Kaurava name records. Variant readings are not necessarily distinct people. Parva references identify narrative episodes; specific Sanskrit roster sources are linked.`,''];
+  const lines=['# Mahabharata Characters','','Canonical: '+site.url+characterPath,'','Meet the kings, queens, rishis, warriors and families of the Mahabharata, from the ancestors of the Kuru dynasty to the generations that survive Kurukshetra.',''];
   for(const [key,label] of Object.entries(characterGroups)){
     lines.push('## '+label,'');
     for(const c of characters.filter(c=>c.group===key)){
       lines.push('### '+c.name+' ('+c.sanskrit+')','',c.role,'','Also known as: '+c.aliases,'','Family: '+c.family,'',c.story,'',...(c.legacy?[c.legacy,'']:[]),'Reading references:','',...c.refs.map(([book,episode])=>'- ['+parvaName(book)+']('+site.url+(c.kind==='catalogue'?parvaDirectoryPath+'/adi-parva#births':characterParvaHref(book,c.slug,episode)??parvaDirectoryPath+'#'+parvaBooks[book-1].slug)+') — '+episode),'');
     }
   }
-  lines.push('## Sources','',...characterSources.map(sourceLine));return lines.join('\n');
+  lines.push('## Edition notes and sources','',...characterEditionNotes.flatMap(n=>[n,'']),...characterSources.map(sourceLine),'','[RudraNāda’s editorial approach]('+site.url+'/about#editorial-method)');return lines.join('\n');
 }
 
 function parvaMarkdown(slug?:string){
-  if(!slug)return ['# The 18 Parvas of the Mahabharata','','Canonical: '+site.url+parvaDirectoryPath,'',...parvaBooks.map(b=>'- '+(getParva(b.slug)?'['+b.name+']('+site.url+parvaDirectoryPath+'/'+b.slug+')':b.name+' (detailed guide forthcoming)')+' — '+b.summary)].join('\n');
+  if(!slug)return ['# The 18 Parvas of the Mahabharata','','Canonical: '+site.url+parvaDirectoryPath,'',...parvaBooks.map(b=>'- '+(getParva(b.slug)?'['+b.name+']('+site.url+parvaDirectoryPath+'/'+b.slug+')':b.name)+' — '+b.summary)].join('\n');
   const g=getParva(slug);if(!g)return null;
-  const lines=['# '+g.title,'','Canonical: '+site.url+parvaDirectoryPath+'/'+g.slug,'',g.dek,'',g.summary,''];
+  const lines=['# '+g.title,'','Canonical: '+site.url+parvaDirectoryPath+'/'+g.slug,'',g.dek,''];
   if(g.verse)lines.push(g.verse.text,'',g.verse.meaning,'',g.verse.ref,'');
-  for(const s of g.sections){lines.push('## '+s.heading,'','Traditional division: '+s.division,'',...s.paragraphs.flatMap(p=>[p,'']),s.reference,'');if(s.characters?.length)lines.push('Related characters: '+s.characters.map(slug=>'['+(characters.find(c=>c.slug===slug)?.name??slug)+']('+site.url+characterPath+'#'+slug+')').join(', '),'');}
-  lines.push('## Places and kingdoms','',...g.places.map(p=>'- '+p.name+': '+p.description),'','## Questions readers ask','');for(const q of g.questions)lines.push('### '+q.question,'',q.answer,'');
-  lines.push('## Edition notes and sources','',...g.notes.map(n=>'- '+n),'',...parvaSources(g).map(sourceLine),'','[All 18 Parvas]('+site.url+parvaDirectoryPath+')');return lines.join('\n');
+  for(const s of g.sections){lines.push('## '+s.heading,'','Traditional division: '+s.division,'',...s.paragraphs.flatMap(p=>[p,'']),'');if(s.characters?.length)lines.push('Related characters: '+s.characters.map(slug=>'['+(characters.find(c=>c.slug===slug)?.name??slug)+']('+site.url+characterPath+'#'+slug+')').join(', '),'');}
+  lines.push('## Places and kingdoms','',...g.places.map(p=>'- '+p.name+': '+p.description),'');
+  lines.push('[All 18 Parvas]('+site.url+parvaDirectoryPath+')','','## Edition notes and sources','',...g.notes.map(n=>'- '+n),'',...parvaSources(g).map(sourceLine),'','### Further reading','',...parvaFurtherReading.map(sourceLine),'','### Passage references','',...g.sections.map(s=>'- '+s.heading+': '+s.reference),'','[RudraNāda’s editorial approach]('+site.url+'/about#editorial-method)');return lines.join('\n');
 }
 
 function musicMarkdown(slug:string){

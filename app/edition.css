@@ -167,7 +167,6 @@ button:hover .playLabel>span{background:#a05419}
 .characterHeroButton:hover{background:#6b2d27;color:white}
 .characterHubLink,.characterContinue a{color:var(--ink);font-weight:600}
 .characterMain{padding-bottom:24px}
-.characterNote{border-block:1px solid var(--line);padding:17px 0;color:var(--muted);font-size:.94rem;line-height:1.65;margin:0 0 26px}
 .characterControls{padding:22px;background:#fffcf5;border:1px solid var(--line);border-radius:5px;margin-bottom:42px}
 .characterSearchRow{display:grid;grid-template-columns:minmax(220px,1.3fr) minmax(180px,1fr) minmax(125px,.55fr);gap:14px}
 .characterSearchRow label{display:grid;gap:7px;font-size:.87rem;font-weight:650;min-width:0}
@@ -220,12 +219,11 @@ button:hover .playLabel>span{background:#a05419}
 .parvaDirectory li:target{border-color:#b28240}
 .parvaDirectory li>a,.parvaUnpublished{display:flex;gap:14px;align-items:baseline;padding:22px;text-decoration:none;color:inherit;height:100%;box-sizing:border-box}
 .parvaDirectory li>a:hover{background:#fffcf5;border-color:#b28240}
-.parvaDirectory h3{font:500 1.5rem/1.18 var(--serif);margin:0 0 8px}
-.parvaDirectory h3 span{display:block;color:var(--muted);font:400 .95rem/1.5 "Noto Serif Devanagari",serif;margin-top:3px}
+.parvaDirectory h2{font:500 1.5rem/1.18 var(--serif);margin:0 0 8px}
+.parvaDirectory h2 span{display:block;color:var(--muted);font:400 .95rem/1.5 "Noto Serif Devanagari",serif;margin-top:3px}
 .parvaDirectory p{font-size:.95rem;line-height:1.55;margin:0 0 12px}
 .parvaNumber{font:500 1.15rem/1 var(--serif);color:#946633;min-width:23px}
 .parvaReadLabel{font-size:.84rem;color:var(--ink);font-weight:650}
-.parvaPending{font-size:.84rem;color:var(--muted)}
 .parvaArrow{margin-left:auto;color:#946633}
 .parvaGuide .guideContents ol{max-height:calc(100vh - 230px);overflow:auto;overscroll-behavior:contain}
 .parvaHeroArt{margin:22px auto 18px;max-width:920px}
@@ -246,5 +244,21 @@ button:hover .playLabel>span{background:#a05419}
 .parvaPlaces div{border:1px solid var(--line);padding:14px}
 .parvaPlaces dt{font-weight:650;color:var(--ink)}
 .parvaPlaces dd{margin:5px 0 0;font-size:.9rem;line-height:1.55;color:var(--muted)}
-.parvaNotes li{margin-bottom:8px;line-height:1.55}
 @media(max-width:760px){.parvaDirectory,.parvaPlaces{grid-template-columns:1fr}.parvaDirectory li>a,.parvaUnpublished{padding:17px}.parvaGuide .guideContents ol{max-height:320px}.parvaGuide .guideHero h1{font-size:clamp(2.25rem,7.5vw,3.1rem)}.parvaHeroArt{margin-inline:0}}
+
+/* Editorial references stay available without interrupting the reading flow. */
+.editionNotes{margin:38px 0 28px;border-block:1px solid var(--line);color:var(--muted);scroll-margin-top:100px}
+.editionNotes>summary{display:flex;align-items:center;justify-content:space-between;gap:16px;cursor:pointer;list-style:none;min-height:48px;padding:13px 0;color:var(--text);font:600 .95rem/1.4 system-ui,sans-serif}
+.editionNotes>summary::-webkit-details-marker{display:none}
+.editionNotes>summary:after{content:'';display:block;width:8px;height:8px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);margin-right:5px}
+.editionNotes[open]>summary:after{transform:rotate(225deg)}
+.editionNotes>summary:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+.editionNotesBody{padding:0 0 23px;max-width:900px;font:400 .9rem/1.65 system-ui,sans-serif;overflow-wrap:anywhere}
+.editionNotesBody h3{font:600 .95rem/1.4 system-ui,sans-serif;color:var(--text);margin:24px 0 10px}
+.editionNotesBody p{font:inherit;margin:0 0 12px}
+.editionNotesBody a,.editionNotesBody p a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.editionReferences,.editionPassages{list-style:none;padding:0;margin:15px 0}
+.editionReferences li,.editionPassages li{padding:9px 0;border-top:1px solid var(--line)}
+.editionReferences li p{margin:4px 0 0}
+.editionPassages li span{display:block;margin-top:3px}
+.editionNotesBody>p:last-child{margin-bottom:0}

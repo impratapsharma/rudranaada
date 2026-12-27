@@ -31,7 +31,7 @@ export function MahabharataCharacterDirectory({referenceLinks}:{referenceLinks:R
     {filtered.length===0&&<div className="characterEmpty"><h2>No characters found</h2><p>Try another name or alternate spelling, or clear the filters.</p><button onClick={reset}>Show all characters</button></div>}
     {sections.map(section=><section className="characterSection" id={'group-'+section.key} key={section.key} aria-labelledby={'heading-'+section.key}>
       <div className="characterSectionHead"><h2 id={'heading-'+section.key}>{section.label}</h2><span>{section.items.length} {section.items.length===1?'entry':'entries'}</span></div>
-      {section.key==='roster'&&<p className="characterRosterNote">Names in the Sanskrit family catalogues, with references to the Critical Edition or Southern recension. Some are variants or repeated names; the number of entries is not a count of distinct sons.</p>}
+      {section.key==='roster'&&<p className="characterRosterNote">The Sanskrit family lists include variant spellings and repeated names; not every entry denotes a separate son of Dhritarashtra.</p>}
       <div className={'characterGrid'+(section.key==='roster'?' characterRosterGrid':'')}>{section.items.map(character=><article id={character.slug} tabIndex={-1} className={'characterEntry'+(character.kind==='catalogue'?' characterCatalogue':'')} key={character.slug}>
         <header className="characterEntryHead"><h3>{character.name} <span lang="sa">{character.sanskrit}</span></h3><a className="characterPermalink" href={'#'+character.slug} aria-label={'Link to '+character.name}>#</a></header>
         <p className="characterRole">{character.role}</p>

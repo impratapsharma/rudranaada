@@ -65,3 +65,5 @@ export const hubSources:Record<string,EditorialSource[]>={
     {label:'Valmiki Ramayana · Bala Kanda',href:'https://www.valmikiramayan.net/utf8/baala/baala_contents.htm',note:'Primary Ramayana source for Parashurama’s encounter with Rama.'}
   ]
 };
+
+export const mahabharataHubSources:EditorialSource[]=[...(hubSources.mahabharata??[]),{label:'Mahabharata · K. M. Ganguli translation, Books 1–18',href:'https://sacred-texts.com/categories/mahabharata',note:'The royal genealogy and sequence of the eighteen books; Books 6–9 cover the war.'}];
