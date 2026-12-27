@@ -1,6 +1,7 @@
 import {adiParva} from './mahabharata-parvas-adi';
 import {sabhaParva} from './mahabharata-parvas-sabha';
 import {vanaParva} from './mahabharata-parvas-vana';
+import {virataParva} from './mahabharata-parvas-virata';
 
 export const parvaDirectoryPath='/mahabharata/parvas';
 export const parvasUpdatedAt='2026-12-27';
@@ -26,7 +27,7 @@ export const parvaBooks=[
  ['Mahaprasthanika','महाप्रस्थानिकपर्व','The Pandavas and Draupadi undertake their final journey.'],
  ['Svargarohana','स्वर्गारोहणपर्व','Yudhishthira’s final trials and the conclusion.'],
 ].map(([name,sanskrit,summary],i)=>({book:i+1,name:name+' Parva',slug:name.toLowerCase()+'-parva',sanskrit,summary}));
-export const parvaGuides:ParvaGuide[]=[adiParva,sabhaParva,vanaParva];
+export const parvaGuides:ParvaGuide[]=[adiParva,sabhaParva,vanaParva,virataParva];
 export const getParva=(slug:string)=>parvaGuides.find(g=>g.slug===slug);
 export const getParvaByBook=(book:number)=>parvaGuides.find(g=>g.book===book);
 export const parvaHref=(book:number,section?:string)=>{const guide=getParvaByBook(book);return guide?parvaDirectoryPath+'/'+guide.slug+(section?'#'+section:''):undefined;};
@@ -40,12 +41,21 @@ export function characterParvaHref(book:number,slug:string,episode:string,anchor
  return parvaHref(book,section?.id);
 }
 export const readingTime=(g:ParvaGuide)=>Math.max(1,Math.ceil(g.sections.flatMap(s=>s.paragraphs).join(' ').trim().split(/\s+/).length/220));
-export const parvaFurtherReading=(g:ParvaGuide)=>g.book===3?[
- {label:"Gita Press, Gorakhpur · Mahabharat, Volume 2",href:"https://gitapress.org/product/mahabharat-volume-2-van-parva-and-virat-parva-illustrated-hindi-translation-or-language-hindi-or-code-33",note:"Sanskrit text and Hindi translation of Vana and Virata Parva (book code 33). The chapter contents of a digitized reprint were consulted."},
+export const parvaFurtherReading=(g:ParvaGuide)=>(g.book===3||g.book===4)?[
+ {label:"Gita Press, Gorakhpur · Mahabharat, Volume 2",href:"https://gitapress.org/product/mahabharat-volume-2-van-parva-and-virat-parva-illustrated-hindi-translation-or-language-hindi-or-code-33",note:g.book===4?"Sanskrit text and Hindi translation of Vana and Virata Parva (book code 33). Selected chapters of a digitized copy were consulted.":"Sanskrit text and Hindi translation of Vana and Virata Parva (book code 33). The chapter contents of a digitized reprint were consulted."},
 ]:[
  {label:'Gita Press, Gorakhpur · Mahabharat, Volume 1',href:'https://gitapress.org/product/mahabharat-volume-1-adi-parva-and-sabha-parva-illustrated-hindi-translation-or-language-hindi-or-code-32',note:'Traditional Hindi edition containing Adi and Sabha Parva. Listed as further reading; the full volume has not been cross-checked.'},
 ];
-export const parvaSources=(g:ParvaGuide)=>g.book===3?[
+export const parvaSources=(g:ParvaGuide)=>g.book===4?[
+ {label:"Kisari Mohan Ganguli (1883–1896) · Virata Parva",href:"https://www.wisdomlib.org/hinduism/book/the-mahabharata-mohan/d/doc374929.html",note:"Traditional English translation and numbered passage index."},
+ {label:"Gita Press · Virata Parva, adhyaya 6",href:"https://sarvakosh.com/granth/mahabharat-by-gita-press-vol-2?from=2136",note:"Digitized Sanskrit–Hindi text of Yudhishthira’s Durga stuti."},
+ {label:"Gita Press · Virata Parva, adhyayas 31–32",href:"https://sarvakosh.com/granth/mahabharat-by-gita-press-vol-2?from=2333",note:"Selected passage from the defence of Matsya against the Trigartas."},
+ {label:"Gita Press · Virata Parva, adhyayas 40–41",href:"https://sarvakosh.com/granth/mahabharat-by-gita-press-vol-2?from=2382",note:"Arjuna and Uttara at the Shami tree."},
+ {label:"Gita Press · Vaivahika Parva, adhyaya 70 onwards",href:"https://sarvakosh.com/granth/mahabharat-by-gita-press-vol-2?from=2549",note:"Opening of the wedding division and the revelation of Yudhishthira’s identity."},
+ {label:"Gita Press · Virata Parva, adhyaya 72",href:"https://sarvakosh.com/granth/mahabharat-by-gita-press-vol-2?from=2555",note:"Arjuna's acceptance of Uttaraa as his daughter-in-law and Abhimanyu’s wedding."},
+ {label:"Sringeri Sharada Peetham · Sharada Sharan Navaratri Celebrations",href:"https://www.sringeri.net/events/sharada-sharan-navaratri-celebrations-2016",note:"The Shami puja at Kalikamba temple during Vijayotsava and the distribution of Shami leaves."},
+ {label:"ISKCON Bangalore · Vijayadashami traditions",href:"https://www.iskconbangalore.org/blog/six-reasons-to-celebrate-vijaya-dashami/",note:"The festival tradition connecting the Shami tree with Arjuna’s retrieval of the weapons."},
+]:g.book===3?[
  {label:"Kisari Mohan Ganguli (1883–1896) · Vana Parva",href:"https://www.wisdomlib.org/hinduism/book/the-mahabharata-mohan/d/doc374928.html",note:"English translation and numbered passage index. The Arabic numbers in the reference list correspond to the numbered English sections, including the nonstandard Roman numerals after Section 289."},
  {label:"Gita Press · Mahabharata Volume 2, digitized copy and chapter contents",href:"https://sarvakosh.com/granth/mahabharat-by-gita-press-vol-2",note:"The Sanskrit–Hindi edition’s table of contents was consulted for sequence and selected chapter ranges."},
  {label:"Sringeri Sharada Peetham · Anugraha Bhashanam at Theni",href:"https://vijayayatra.sringeri.net/archiveyatra/theni-april-15-17-2017/",note:"Sri Mahasannidhanam’s teaching on Yudhishthira’s answer to the Yaksha about mortality."},

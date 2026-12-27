@@ -19,6 +19,7 @@ RudraNāda publishes original devotional and cinematic music alongside readable 
 - [Adi Parva](https://rudranaada.com/mahabharata/parvas/adi-parva): Origins, dynasties, the Pandavas, and Indraprastha.
 - [Sabha Parva](https://rudranaada.com/mahabharata/parvas/sabha-parva): Maya Sabha, Rajasuya and the dice games.
 - [Vana Parva](https://rudranaada.com/mahabharata/parvas/vana-parva): The twelve years of exile, pilgrimage, celestial weapons, Nala and Damayanti, Hanuman, Savitri, Karna and the Yaksha Prashna.
+- [Virata Parva](https://rudranaada.com/mahabharata/parvas/virata-parva): The year in disguise, Durga stuti, Kichaka, the cattle raids, Arjuna’s ten names and Abhimanyu’s wedding.
 - [Mahabharata Characters](https://rudranaada.com/mahabharata/characters): Searchable character encyclopedia with family relationships and Parva references.
 - [Bhagavad Gita](https://rudranaada.com/bhagavad-gita): Source-aware guide to the Gita in the Mahabharata, all 18 chapters, major teachings, key verses and Adi Shankaracharya’s commentary.
 - [Uth Parth](https://rudranaada.com/music/uth-parth): Krishna's call to Arjuna on Kurukshetra, inspired by the Bhagavad Gita.
