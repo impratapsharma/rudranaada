@@ -210,3 +210,41 @@ button:hover .playLabel>span{background:#a05419}
 .characterCatalogue .characterFamily{background:none;border:0;padding:0;color:var(--muted)}
 @media(max-width:1000px){.characterRosterGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.characterRosterGrid{grid-template-columns:1fr}}
+
+/* Mahabharata reading library */
+.parvaGuide .guideHero{padding-bottom:24px}
+.parvaStart{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin:24px 0}
+.parvaDirectoryWrap{max-width:1000px;padding-bottom:64px}
+.parvaDirectory{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.parvaDirectory li{min-width:0;scroll-margin-top:110px;border:1px solid var(--line);border-radius:5px}
+.parvaDirectory li:target{border-color:#b28240}
+.parvaDirectory li>a,.parvaUnpublished{display:flex;gap:14px;align-items:baseline;padding:22px;text-decoration:none;color:inherit;height:100%;box-sizing:border-box}
+.parvaDirectory li>a:hover{background:#fffcf5;border-color:#b28240}
+.parvaDirectory h3{font:500 1.5rem/1.18 var(--serif);margin:0 0 8px}
+.parvaDirectory h3 span{display:block;color:var(--muted);font:400 .95rem/1.5 "Noto Serif Devanagari",serif;margin-top:3px}
+.parvaDirectory p{font-size:.95rem;line-height:1.55;margin:0 0 12px}
+.parvaNumber{font:500 1.15rem/1 var(--serif);color:#946633;min-width:23px}
+.parvaReadLabel{font-size:.84rem;color:var(--ink);font-weight:650}
+.parvaPending{font-size:.84rem;color:var(--muted)}
+.parvaArrow{margin-left:auto;color:#946633}
+.parvaGuide .guideContents ol{max-height:calc(100vh - 230px);overflow:auto;overscroll-behavior:contain}
+.parvaHeroArt{margin:22px auto 18px;max-width:920px}
+.parvaHeroArt img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:4px}
+.parvaHeroArt figcaption{font-size:.85rem;color:var(--muted);margin-top:8px}
+.parvaDivision{text-transform:uppercase;letter-spacing:.07em;color:#936b3b;font-size:.77rem;font-weight:650;margin:0 0 7px}
+.parvaGuide .guideProse .parvaSection{scroll-margin-top:90px;margin-bottom:36px}
+.parvaGuide .parvaSection h2{margin-top:0}
+.parvaPeople{margin:18px 0 22px;border-left:2px solid #c79c62;padding:10px 14px;background:#fffcf5}
+.parvaPeople strong{display:block;color:var(--muted);font-size:.82rem;margin-bottom:8px}
+.parvaPeople div{display:flex;gap:6px 14px;flex-wrap:wrap}
+.parvaPeople a{font-size:.88rem;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.parvaVerse{border-block:1px solid var(--line);margin:26px 0;padding:22px 0}
+.parvaVerse blockquote{white-space:pre-line;margin:0 0 14px;font:500 clamp(1.15rem,2.3vw,1.5rem)/1.8 "Noto Serif Devanagari",serif;color:var(--ink)}
+.parvaVerse figcaption{line-height:1.6;color:var(--text)}
+.parvaVerse small{display:block;color:var(--muted);margin-top:8px}
+.parvaPlaces{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.parvaPlaces div{border:1px solid var(--line);padding:14px}
+.parvaPlaces dt{font-weight:650;color:var(--ink)}
+.parvaPlaces dd{margin:5px 0 0;font-size:.9rem;line-height:1.55;color:var(--muted)}
+.parvaNotes li{margin-bottom:8px;line-height:1.55}
+@media(max-width:760px){.parvaDirectory,.parvaPlaces{grid-template-columns:1fr}.parvaDirectory li>a,.parvaUnpublished{padding:17px}.parvaGuide .guideContents ol{max-height:320px}.parvaGuide .guideHero h1{font-size:clamp(2.25rem,7.5vw,3.1rem)}.parvaHeroArt{margin-inline:0}}

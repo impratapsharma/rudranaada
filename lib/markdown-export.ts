@@ -8,7 +8,8 @@ import {resolveSourceHref} from '@/lib/source-links';
 import {toIast} from '@/lib/sanskrit-iast';
 import {vishnuSahasranamaSections} from '@/lib/vishnu-sahasranama';
 import {site} from '@/lib/site';
-import {characters,characterGroups,characterPath,characterSources,parvaName,parvaUrl} from '@/lib/mahabharata-characters';
+import {parvaDirectoryPath,parvaBooks,parvaGuides,getParva,parvaSources,characterParvaHref} from '@/lib/mahabharata-parvas';
+import {characters,characterGroups,characterPath,characterSources,parvaName} from '@/lib/mahabharata-characters';
 
 const articleSlugs=new Set([
   'krishna-rasa-lila-meaning-sharad-purnima',
@@ -120,6 +121,7 @@ function mahabharataMarkdown(){
   ];
   const links=[
     ['Mahabharata character encyclopedia',characterPath],
+    ['Read the 18 Parvas',parvaDirectoryPath],
     ['Krishna and Arjuna · Uth Parth','/music/uth-parth'],
     ['Karna','/articles/karna-mahabharata-story-text-popular-retellings'],
     ['Vishvarupa','/articles/why-krishna-showed-arjuna-vishvarupa-bhagavad-gita']
@@ -136,10 +138,20 @@ function characterMarkdown(){
   for(const [key,label] of Object.entries(characterGroups)){
     lines.push('## '+label,'');
     for(const c of characters.filter(c=>c.group===key)){
-      lines.push('### '+c.name+' ('+c.sanskrit+')','',c.role,'','Also known as: '+c.aliases,'','Family: '+c.family,'',c.story,'',...(c.legacy?[c.legacy,'']:[]),'Reading references:','',...c.refs.map(([book,episode,source])=>'- ['+parvaName(book)+']('+(source??parvaUrl(book))+') — '+episode),'');
+      lines.push('### '+c.name+' ('+c.sanskrit+')','',c.role,'','Also known as: '+c.aliases,'','Family: '+c.family,'',c.story,'',...(c.legacy?[c.legacy,'']:[]),'Reading references:','',...c.refs.map(([book,episode])=>'- ['+parvaName(book)+']('+site.url+(c.kind==='catalogue'?parvaDirectoryPath+'/adi-parva#births':characterParvaHref(book,c.slug,episode)??parvaDirectoryPath+'#'+parvaBooks[book-1].slug)+') — '+episode),'');
     }
   }
   lines.push('## Sources','',...characterSources.map(sourceLine));return lines.join('\n');
+}
+
+function parvaMarkdown(slug?:string){
+  if(!slug)return ['# The 18 Parvas of the Mahabharata','','Canonical: '+site.url+parvaDirectoryPath,'',...parvaBooks.map(b=>'- '+(getParva(b.slug)?'['+b.name+']('+site.url+parvaDirectoryPath+'/'+b.slug+')':b.name+' (detailed guide forthcoming)')+' — '+b.summary)].join('\n');
+  const g=getParva(slug);if(!g)return null;
+  const lines=['# '+g.title,'','Canonical: '+site.url+parvaDirectoryPath+'/'+g.slug,'',g.dek,'',g.summary,''];
+  if(g.verse)lines.push(g.verse.text,'',g.verse.meaning,'',g.verse.ref,'');
+  for(const s of g.sections){lines.push('## '+s.heading,'','Traditional division: '+s.division,'',...s.paragraphs.flatMap(p=>[p,'']),s.reference,'');if(s.characters?.length)lines.push('Related characters: '+s.characters.map(slug=>'['+(characters.find(c=>c.slug===slug)?.name??slug)+']('+site.url+characterPath+'#'+slug+')').join(', '),'');}
+  lines.push('## Places and kingdoms','',...g.places.map(p=>'- '+p.name+': '+p.description),'','## Questions readers ask','');for(const q of g.questions)lines.push('### '+q.question,'',q.answer,'');
+  lines.push('## Edition notes and sources','',...g.notes.map(n=>'- '+n),'',...parvaSources(g).map(sourceLine),'','[All 18 Parvas]('+site.url+parvaDirectoryPath+')');return lines.join('\n');
 }
 
 function musicMarkdown(slug:string){
@@ -199,6 +211,7 @@ export function getMarkdownExport(segments:string[]){
   if(segments[0]==='festivals'&&segments[1]&&festivalSlugs.has(segments[1]))return articleMarkdown(segments[1],'festival');
   if(segments[0]==='music'&&segments[1]&&musicSlugs.has(segments[1]))return musicMarkdown(segments[1]);
   if(segments[0]==='ramayana')return ramayanaMarkdown(segments[1]);
+  if(segments[0]==='mahabharata'&&segments[1]==='parvas')return parvaMarkdown(segments[2]);
   if(segments.join('/')==='mahabharata/characters')return characterMarkdown();
   if(segments.length===1&&segments[0]==='mahabharata')return mahabharataMarkdown();
   if(segments.join('/')==='stotrams/vishnu-sahasranama')return vishnuMarkdown();
@@ -213,6 +226,8 @@ export const cornerstoneMarkdownPaths=[
   ...kandaGuides.map(guide=>['ramayana',guide.slug]),
   ['mahabharata'],
   ['mahabharata','characters'],
+  ['mahabharata','parvas'],
+  ...parvaGuides.map(g=>['mahabharata','parvas',g.slug]),
   ['articles','why-krishna-showed-arjuna-vishvarupa-bhagavad-gita'],
   ['articles','why-hanuman-forgot-his-powers-jambavan-ramayana'],
   ['articles','karna-mahabharata-story-text-popular-retellings'],
