@@ -288,6 +288,7 @@ export const researchArticles:Article[]=[
       {label:'V. S. Sukthankar, Critical Studies in the Mahabharata',note:'Manuscript-critical discussion of the Draupadi svayamvara rejection passage.'}
     ],
     relatedLinks:[
+      {label:'Karna gives away his kavach and kundal in Vana Parva',href:'/mahabharata/parvas/vana-parva#karna'},
       {label:'Listen to Surya Putra Karna',href:'/music/surya-putra-karna'},
       {label:'Explore the Mahabharata',href:'/mahabharata'},
       {label:'Listen to Uth Parth',href:'/music/uth-parth'}

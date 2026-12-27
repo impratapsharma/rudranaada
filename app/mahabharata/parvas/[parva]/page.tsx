@@ -4,6 +4,7 @@ import {notFound} from 'next/navigation';
 import {Breadcrumbs} from '@/components/Breadcrumbs';
 import {JsonLd} from '@/components/JsonLd';
 import {EditionNotes} from '@/components/EditionNotes';
+import {GuideText} from '@/components/GuideText';
 import {GuideContents} from '@/components/RamayanaGuide';
 import {ParvaPagination} from '@/components/MahabharataParvas';
 import {characterBySlug,characterPath} from '@/lib/mahabharata-characters';
@@ -29,7 +30,7 @@ export default async function Page({params}:{params:Promise<{parva:string}>}){
  <div className="shell guideLayout"><aside className="guideSidebar"><GuideContents items={contents}/></aside><div className="guideBody">
 
  {guide.verse&&<figure className="parvaVerse"><blockquote lang="sa">{guide.verse.text}</blockquote><figcaption>{guide.verse.meaning}<small>{guide.verse.ref}</small></figcaption></figure>}
- <div className="guideProse">{guide.sections.map(s=><section key={s.id} id={s.id} className="parvaSection"><div className="parvaDivision">{s.division}</div><h2>{s.heading}</h2>{s.paragraphs.map((p,i)=><p key={i}>{p}</p>)}
+ <div className="guideProse">{guide.sections.map(s=><section key={s.id} id={s.id} className="parvaSection"><div className="parvaDivision">{s.division}</div><h2>{s.heading}</h2>{s.paragraphs.map((p,i)=><p key={i}><GuideText text={p}/></p>)}
  {!!s.characters?.length&&<nav className="parvaPeople" aria-label={'Characters in '+s.heading}><strong>Characters in this episode</strong><div>{s.characters.map(slug=><Link key={slug} href={characterPath+'#'+slug}>{characterBySlug[slug]?.name}</Link>)}</div></nav>}
  {s.id==='maya'&&<Link className="ink" href={parvaDirectoryPath+'/sabha-parva#maya-sabha'}>Continue to the construction of Maya Sabha →</Link>}
  {s.id==='maya-sabha'&&<Link className="ink" href={parvaDirectoryPath+'/adi-parva#maya'}>Read how Arjuna rescued Maya →</Link>}
@@ -40,7 +41,7 @@ export default async function Page({params}:{params:Promise<{parva:string}>}){
 
 
  <ParvaPagination book={book.book}/><p><Link className="ink" href={parvaDirectoryPath}>Browse all 18 Parvas →</Link> · <Link className="ink" href={characterPath}>Mahabharata characters →</Link></p>
- <EditionNotes sources={sources} notes={guide.notes} furtherReading={parvaFurtherReading}><h3>Passage references</h3><ul className="editionPassages">{guide.sections.map(s=><li key={s.id}><a href={'#'+s.id}>{s.heading}</a><span>{s.reference}</span></li>)}</ul></EditionNotes>
+ <EditionNotes sources={sources} notes={guide.notes} furtherReading={parvaFurtherReading(guide)}><h3>Passage references</h3><ul className="editionPassages">{guide.sections.map(s=><li key={s.id}><a href={'#'+s.id}>{s.heading}</a><span>{s.reference}</span></li>)}</ul></EditionNotes>
  </div></div>
  </article>
 }

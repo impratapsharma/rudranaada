@@ -45,7 +45,8 @@ export const ramayanaConnections: Record<string,GuideLink[]> = {
   'hanuman':[
     {label:'How Hanuman first meets Rama',href:'/ramayana/kishkindha-kanda#meeting-hanuman'},
     {label:'Sundara Kanda: Hanuman’s mission in Lanka',href:'/ramayana/sundara-kanda'},
-    {label:'Hanuman’s childhood in Uttara Kanda',href:'/ramayana/uttara-kanda#hanuman-childhood'}
+    {label:'Hanuman’s childhood in Uttara Kanda',href:'/ramayana/uttara-kanda#hanuman-childhood'},
+    {label:'Bhima meets Hanuman in Vana Parva',href:'/mahabharata/parvas/vana-parva#hanuman'}
   ],
   'parashurama':[{label:'Parashurama’s encounter with Rama in Bala Kanda',href:'/ramayana/bala-kanda#parashurama'}],
   'ramayana-orchestral':[{label:'Read the story behind the music',href:'/ramayana'},{label:'Yuddha Kanda: the war and its aftermath',href:'/ramayana/yuddha-kanda'}],

@@ -1,5 +1,6 @@
 import {adiParva} from './mahabharata-parvas-adi';
 import {sabhaParva} from './mahabharata-parvas-sabha';
+import {vanaParva} from './mahabharata-parvas-vana';
 
 export const parvaDirectoryPath='/mahabharata/parvas';
 export const parvasUpdatedAt='2026-12-27';
@@ -25,12 +26,13 @@ export const parvaBooks=[
  ['Mahaprasthanika','महाप्रस्थानिकपर्व','The Pandavas and Draupadi undertake their final journey.'],
  ['Svargarohana','स्वर्गारोहणपर्व','Yudhishthira’s final trials and the conclusion.'],
 ].map(([name,sanskrit,summary],i)=>({book:i+1,name:name+' Parva',slug:name.toLowerCase()+'-parva',sanskrit,summary}));
-export const parvaGuides:ParvaGuide[]=[adiParva,sabhaParva];
+export const parvaGuides:ParvaGuide[]=[adiParva,sabhaParva,vanaParva];
 export const getParva=(slug:string)=>parvaGuides.find(g=>g.slug===slug);
 export const getParvaByBook=(book:number)=>parvaGuides.find(g=>g.book===book);
 export const parvaHref=(book:number,section?:string)=>{const guide=getParvaByBook(book);return guide?parvaDirectoryPath+'/'+guide.slug+(section?'#'+section:''):undefined;};
-export function characterParvaHref(book:number,slug:string,episode:string){
+export function characterParvaHref(book:number,slug:string,episode:string,anchor?:string){
  const guide=getParvaByBook(book);if(!guide)return undefined;
+ if(anchor&&guide.sections.some(s=>s.id===anchor&&s.characters?.includes(slug)))return parvaHref(book,anchor);
  const candidates=guide.sections.filter(s=>s.characters?.includes(slug));
  const words=episode.toLowerCase().split(/[^a-z]+/).filter(w=>w.length>3);
  const score=(s:ParvaSection)=>words.filter(w=>(s.heading+' '+s.division+' '+s.paragraphs.join(' ')).toLowerCase().includes(w)).length;
@@ -38,10 +40,16 @@ export function characterParvaHref(book:number,slug:string,episode:string){
  return parvaHref(book,section?.id);
 }
 export const readingTime=(g:ParvaGuide)=>Math.max(1,Math.ceil(g.sections.flatMap(s=>s.paragraphs).join(' ').trim().split(/\s+/).length/220));
-export const parvaFurtherReading=[
+export const parvaFurtherReading=(g:ParvaGuide)=>g.book===3?[
+ {label:"Gita Press, Gorakhpur · Mahabharat, Volume 2",href:"https://gitapress.org/product/mahabharat-volume-2-van-parva-and-virat-parva-illustrated-hindi-translation-or-language-hindi-or-code-33",note:"Sanskrit text and Hindi translation of Vana and Virata Parva (book code 33). The chapter contents of a digitized reprint were consulted."},
+]:[
  {label:'Gita Press, Gorakhpur · Mahabharat, Volume 1',href:'https://gitapress.org/product/mahabharat-volume-1-adi-parva-and-sabha-parva-illustrated-hindi-translation-or-language-hindi-or-code-32',note:'Traditional Hindi edition containing Adi and Sabha Parva. Listed as further reading; the full volume has not been cross-checked.'},
 ];
-export const parvaSources=(g:ParvaGuide)=>[
+export const parvaSources=(g:ParvaGuide)=>g.book===3?[
+ {label:"Kisari Mohan Ganguli (1883–1896) · Vana Parva",href:"https://www.wisdomlib.org/hinduism/book/the-mahabharata-mohan/d/doc374928.html",note:"English translation and numbered passage index. The Arabic numbers in the reference list correspond to the numbered English sections, including the nonstandard Roman numerals after Section 289."},
+ {label:"Gita Press · Mahabharata Volume 2, digitized copy and chapter contents",href:"https://sarvakosh.com/granth/mahabharat-by-gita-press-vol-2",note:"The Sanskrit–Hindi edition’s table of contents was consulted for sequence and selected chapter ranges."},
+ {label:"Sringeri Sharada Peetham · Anugraha Bhashanam at Theni",href:"https://vijayayatra.sringeri.net/archiveyatra/theni-april-15-17-2017/",note:"Sri Mahasannidhanam’s teaching on Yudhishthira’s answer to the Yaksha about mortality."},
+]:[
  {label:'Kisari Mohan Ganguli (1883–1896) · '+parvaBooks[g.book-1].name,href:'https://en.wikisource.org/wiki/The_Mahabharata/Book_'+g.book+':_'+parvaBooks[g.book-1].name.replace(' ','_'),note:'English translation (1883–1896). The passage references use its section numbers.'},
  {label:'Sanskrit Documents · Mahabharata',href:'https://sanskritdocuments.org/mirrors/mahabharata/index.html',note:'Sanskrit Critical Edition and Kumbhakonam Southern recension, consulted for selected textual comparisons.'},
 

@@ -153,6 +153,7 @@ export default function Page(){
             <ul>
               <li><Link href="/articles/why-krishna-showed-arjuna-vishvarupa-bhagavad-gita">Why Krishna showed Arjuna the Viśvarūpa →</Link></li>
               <li><Link href="/music/uth-parth">Uth Parth: Kurukshetra, lyrics and Gita references →</Link></li>
+              <li><Link href="/mahabharata/parvas/vana-parva#kirata">Arjuna’s tapas and the Pashupatastra in Vana Parva →</Link></li>
               <li><Link href="/deities/krishna">Explore the Krishna guide →</Link></li>
               <li><Link href="/festivals/gita-jayanti">Gita Jayanti guide →</Link></li>
             </ul>
