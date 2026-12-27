@@ -1,13 +1,13 @@
 'use client';
 import {useEffect,useMemo,useState} from 'react';
 import Link from 'next/link';
-import {characters,characterGroups,characterBySlug,parvaName,parvaUrl,type Character,type Group} from '@/lib/mahabharata-characters';
+import {characters,characterGroups,characterBySlug,parvaName,type Character,type Group} from '@/lib/mahabharata-characters';
 
 const normalize=(s:string)=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^\p{L}\p{N}\p{M}]+/gu,' ').trim();
 const groups=Object.entries(characterGroups) as [Group,string][];
 const matches=(c:Character,q:string)=>normalize([c.name,c.sanskrit,c.aliases,c.role,c.family,characterGroups[c.group]].join(' ')).includes(q);
 
-export function MahabharataCharacterDirectory(){
+export function MahabharataCharacterDirectory({referenceLinks}:{referenceLinks:Record<string,string[]>}){
   const [query,setQuery]=useState('');
   const [group,setGroup]=useState<Group|'all'>('all');
   const [sort,setSort]=useState<'group'|'az'>('group');
@@ -38,7 +38,7 @@ export function MahabharataCharacterDirectory(){
         {character.aliases!==character.name&&<p className="characterAliases">Also known as: {character.aliases}</p>}
         <p className="characterFamily"><strong>Family:</strong> {character.family}</p>
         <p>{character.story}</p>{character.legacy&&<p>{character.legacy}</p>}
-        <div className="characterRefs"><strong>Read in the Mahabharata</strong><ul>{character.refs.map(([book,episode,source])=><li key={book+'-'+episode}><a href={source??parvaUrl(book)} target="_blank" rel="noreferrer">{parvaName(book)}</a> · {episode}</li>)}</ul></div>
+        <div className="characterRefs"><strong>Read in the Mahabharata</strong><ul>{character.refs.map(([book,episode],i)=><li key={book+'-'+episode}><Link href={referenceLinks[character.slug][i]}>{parvaName(book)}</Link> · {episode}</li>)}</ul></div>
         <div className="characterRelated"><strong>Related:</strong> {character.related.map(slug=><a key={slug} href={'#'+slug} onClick={()=>jump(slug)}>{characterBySlug[slug]?.name}</a>)}</div>
         {character.reading&&<Link className="ink characterFurther" href={character.reading.href}>{character.reading.label} →</Link>}
       </article>)}</div>

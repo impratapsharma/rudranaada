@@ -8,6 +8,7 @@ import {JsonLd} from '@/components/JsonLd';
 import {site} from '@/lib/site';
 import {FaqSection} from '@/components/FaqSection';
 import {getHubEnhancement} from '@/lib/hub-enhancements';
+import {parvaDirectoryPath,parvaHref} from '@/lib/mahabharata-parvas';
 import {SourcePanel} from '@/components/SourcePanel';
 import {hubSources,citationUrls} from '@/lib/source-links';
 
@@ -50,7 +51,7 @@ export default function Page(){
         <div><h2>Before the first arrow</h2><p>Arjuna recognises his teacher Drona and his grandfather Bhishma in the army facing him. How can he fight the men who raised and trained him? His conversation with Krishna forms the Bhagavad Gita, part of the Bhishma Parva.</p>
         <Link className="ink" href="/bhagavad-gita">Read the 18 chapters of the Gita →</Link></div>
       </div>
-      <nav className="scriptLinks" aria-label="Mahabharata guide"><Link href="/mahabharata/characters">Character encyclopedia</Link><a href="#family">Kuru family</a><a href="#parvas">18 Parvas</a><a href="#war">War chronology</a><a href="#songs">Songs</a></nav>
+      <nav className="scriptLinks" aria-label="Mahabharata guide"><Link href="/mahabharata/characters">Character encyclopedia</Link><a href="#family">Kuru family</a><Link href={parvaDirectoryPath}>Read all 18 Parvas</Link><a href="#war">War chronology</a><a href="#songs">Songs</a></nav>
       <section id="family"><h2>The Kuru family <Link href="/mahabharata/characters">Explore all character profiles →</Link></h2>
         <div className="lineage"><div>Shantanu and Ganga’s son <b>Bhishma</b> gives up his claim to the throne.</div>
         <div>Shantanu and Satyavati’s son <b>Vichitravirya</b> becomes king after his brother Chitrangada.</div></div>
@@ -66,7 +67,7 @@ export default function Page(){
         <p>The five Pandavas marry Draupadi. Arjuna also marries Subhadra, Krishna’s sister. Their son Abhimanyu marries Uttara. Abhimanyu and Uttara’s son Parikshit succeeds Yudhishthira.</p>
         <div className="illustrated kin"><img loading="lazy" src="/images/edition/kunti-karna.webp" alt="Kunti speaks to Karna on the riverbank"/><div><h3>Where does Karna fit in?</h3><p>Before she married Pandu, Kunti gave birth to Karna. On the eve of the war she asks him to join his younger brothers. He makes her a promise about four of them.</p><Link className="ink" href="/articles/karna-mahabharata-story-text-popular-retellings">Read Karna’s answer to Kunti →</Link></div></div>
       </section>
-      <section id="parvas"><h2>The 18 Parvas</h2><p>Choose a book for a short account of the events it covers.</p><div className="books">{parvas.map(([name,summary],i)=><details key={name}><summary><b>{String(i+1).padStart(2,'0')}</b> {name} Parva</summary><p>{summary}</p>{i===5&&<Link className="ink" href="/bhagavad-gita">Bhagavad Gita →</Link>}{i===12&&<Link className="ink" href="/stotrams/vishnu-sahasranama">Vishnu Sahasranama →</Link>}</details>)}</div></section>
+      <section id="parvas"><h2>The 18 Parvas</h2><p>Read the epic in order. The first detailed guides are now available, with the remaining books listed in the reading sequence.</p><div className="books">{parvas.map(([name,summary],i)=><details key={name}><summary><b>{String(i+1).padStart(2,'0')}</b> {name} Parva</summary><p>{summary}</p>{parvaHref(i+1)?<Link className="ink" href={parvaHref(i+1)!}>Read {name} Parva →</Link>:<Link className="ink" href={parvaDirectoryPath+'#'+name.toLowerCase()+'-parva'}>View in reading order →</Link>}{i===5&&<Link className="ink" href="/bhagavad-gita">Bhagavad Gita →</Link>}{i===12&&<Link className="ink" href="/stotrams/vishnu-sahasranama">Vishnu Sahasranama →</Link>}</details>)}</div><p><Link className="ink" href={parvaDirectoryPath}>Explore the Mahabharata library →</Link></p></section>
       <section id="war"><h2>The war at Kurukshetra</h2>{battles.map(([days,event])=><div className="timeline" key={days}><b>{days==='18'?'Day':'Days'} {days}</b><span>{event}</span></div>)}</section>
       <section id="songs"><h2>Characters in song <Link href="/music">All music →</Link></h2><div className="grid3">{releases.map(v=><MusicCard key={v.videoId} entry={v}/>)}</div></section>
     </div>
