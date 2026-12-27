@@ -3,7 +3,7 @@ export const vishnuSahasranamaOriginArticle:Article={
   "slug": "vishnu-sahasranama-origin-bhishma-yudhishthira",
   "title": "Why Bhishma Taught Vishnu Sahasranama to Yudhishthira: The Mahabharata's Sacred Dialogue",
   "seoTitle": "Vishnu Sahasranama Origin: Bhishma & Yudhishthira",
-  "dek": "The thousand names of Vishnu emerge from a king's urgent questions about dharma, refuge and freedom. Discover the dialogue behind the hymn.",
+  "dek": "At Kurukshetra, Yudhishthira asks Bhishma six questions. In reply, his grandfather begins to recite the thousand names of Vishnu.",
   "description": "Discover the origin of Vishnu Sahasranama in the Mahabharata Anushasana Parva, Yudhishthira's six questions, Bhishma's answers and the hymn's structure.",
   "publishedAt": "2026-12-07",
   "readingMinutes": 11,

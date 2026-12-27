@@ -3,8 +3,6 @@ import Link from 'next/link';
 import {fullSongs} from '@/lib/content';
 import {Breadcrumbs} from '@/components/Breadcrumbs';
 import {MusicCard} from '@/components/MusicCard';
-import {FaqSection} from '@/components/FaqSection';
-import {getHubEnhancement} from '@/lib/hub-enhancements';
 import {UpcomingFestivals} from '@/components/UpcomingFestivals';
 import {festivalGuides} from '@/lib/festival-guides';
 import {JsonLd} from '@/components/JsonLd';
@@ -20,24 +18,21 @@ export const metadata:Metadata={title:'Hindu Festivals 2027 | Calendar, Stories 
 const festivalSlugs=['aaya-re-ganpati','nag-panchami','mahakali'];
 
 export default function Page(){
-  const enhancement=getHubEnhancement('festivals');
   const releases=fullSongs.filter(v=>festivalSlugs.includes(v.slug));
   const sources=hubSources.festivals??[];
   const citations=citationUrls(sources);
   return <>
     <JsonLd data={{'@context':'https://schema.org','@type':'CollectionPage',name:'Hindu Festivals 2027 | RudraNāda',description:'Festival dates, stories, regional traditions and festival guides from RudraNāda.',url:site.url+'/festivals',citation:citations,hasPart:festivalGuides.map(guide=>({'@type':'Article',name:guide.title,url:site.url+'/festivals/'+guide.slug}))}}/>
-    <section className="pageHero"><div className="shell"><Breadcrumbs items={[{label:'Festivals',href:'/festivals'}]}/><div className="eyebrow">Festivals</div><h1>Hindu Festivals in 2027</h1><p>Explore the dates, stories and traditions behind each festival, from Pongal in Tamil Nadu to Chhath in Bihar.</p></div></section>
+    <section className="pageHero"><div className="shell"><Breadcrumbs items={[{label:'Festivals',href:'/festivals'}]}/><h1>Hindu Festivals in 2027</h1><p>Explore the dates, stories and traditions behind each festival, from Pongal in Tamil Nadu to Chhath in Bihar.</p></div></section>
 
     <section className="shell edition"><h2>Upcoming festivals <Link href="/festivals/2027">Filter by month or region →</Link></h2><UpcomingFestivals limit={3}/></section>
     <section className="section"><div className="shell festivalFeatureGrid">
       <div className="featuredEssay">
-        <div className="eyebrow">Read for Diwali</div>
         <h2>Diwali 2027 · 29 October</h2>
         <p>Tamil Deepavali and Kolkata’s Kali Puja fall on 28 October. New Delhi observes Lakshmi Puja on 29 October. Follow the five days from Dhanteras to Bhai Dooj.</p>
         <Link href="/festivals/diwali">Read the Diwali 2027 guide →</Link>
       </div>
       <div className="featuredEssay">
-        <div className="eyebrow">Read before Navratri</div>
         <h2>Sharad Navratri 2027 · 30 September to 9 October</h2>
         <p>Read about the nine forms of Durga and the celebrations of Rama’s victory on Vijayadashami.</p>
         <Link href="/festivals/navratri">Read the Navratri 2027 guide →</Link>
@@ -46,12 +41,11 @@ export default function Page(){
 
     <section className="section"><div className="shell">
       <div className="sectionHead"><h2>Festival stories and customs</h2></div>
-      <div className="grid3">{festivalGuides.map(guide=><Link className="card festivalGuideCard" href={'/festivals/'+guide.slug} key={guide.slug}><div className="eyebrow">{guide.title.includes('2027') ? '2027 guide' : 'Festival guide'}</div><h3>{guide.title.replace(/ 20\d{2}:.*/, '')}</h3><p>{guide.dek}</p><span>Read guide →</span></Link>)}</div>
+      <div className="grid3">{festivalGuides.map(guide=><Link className="card festivalGuideCard" href={'/festivals/'+guide.slug} key={guide.slug}><h3>{guide.title.replace(/ 20\d{2}:.*/, '')}</h3><p>{guide.dek}</p><span>Read guide →</span></Link>)}</div>
     </div></section>
 
-    <section className="section"><div className="shell"><div className="sectionHead"><div><div className="eyebrow">From the music</div><h2>Festival songs</h2></div><p>Ganpati arrives with drums. Nag Panchami can become a quiet prayer for protection. Dussehra can be heard through the fierce presence of Mahakali.</p></div><div className="grid3">{releases.map(v=><MusicCard entry={v} key={v.videoId}/>)}</div></div></section>
+    <section className="section"><div className="shell"><div className="sectionHead"><div><h2>Festival songs</h2></div><p>Ganpati arrives with drums. Nag Panchami can become a quiet prayer for protection. Dussehra can be heard through the fierce presence of Mahakali.</p></div><div className="grid3">{releases.map(v=><MusicCard entry={v} key={v.videoId}/>)}</div></div></section>
 
-    <section className="section"><div className="shell"><div className="hubLongform"><FaqSection items={enhancement.faq}/></div></div></section>
-    <SourcePanel sources={sources} title="Calendar references"/>
+    <SourcePanel sources={sources}/>
   </>;
 }

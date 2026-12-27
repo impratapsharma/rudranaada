@@ -32,7 +32,7 @@ export function ChantLibrary({songs}:{songs:MusicEntry[]}){
   return <>
     <div className="find"><label>Search by name or phrase<input type="search" value={q} onChange={e=>setQ(e.target.value)} placeholder="Shiva, Rama, नारायणाय"/></label>
     <label>Type<select value={kind} onChange={e=>setKind(e.target.value)}><option value="">All recordings</option>{[...new Set(Object.values(chants).map(a=>a[0]))].map(k=><option key={k}>{k}</option>)}</select></label></div>
-    <p>Listen to the musical settings below. In the Roman spelling, ā and ī mark long vowels. Ś sounds like the “sh” in Shiva.</p>
+    <p>In Roman script, ā and ī mark long vowels. Ś sounds like the “sh” in Shiva.</p>
     {!results.length&&<p role="status">No recording matches. <button onClick={()=>{setQ('');setKind('')}}>Clear filters</button></p>}
     <div className="grid3">{results.map(s=>{const [type,sa,roman,meaning,url,label]=chants[s.slug];return <article className="chant" key={s.slug}><small>{type}</small><h2 lang="sa">{sa}</h2><em>{roman}</em><p>{meaning}</p><Link className="ink" href={url}>{label} →</Link><MusicCard entry={s}/></article>})}</div>
   </>

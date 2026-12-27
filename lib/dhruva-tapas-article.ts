@@ -3,7 +3,7 @@ export const dhruvaTapasArticle:Article={
   "slug": "dhruva-story-tapas-vishnu-pole-star",
   "title": "Dhruva's Story: From a Wounded Child to Vishnu's Devotee and the Pole Star",
   "seoTitle": "Dhruva Story: Tapas, Vishnu's Blessing & the Pole Star",
-  "dek": "A child leaves his father's palace seeking a place no one can take away. The Bhagavata Purana follows him through a deeper transformation of desire.",
+  "dek": "Dhruva wants a place on his father’s lap. Turned away, he goes into the forest in search of a place no one can take from him.",
   "description": "Explore Dhruva's story in Bhagavata Purana 4.8–12, Narada's mantra, Vishnu's darshan, Dhruva's later life and the meaning of Dhruvaloka.",
   "publishedAt": "2026-12-07",
   "readingMinutes": 11,

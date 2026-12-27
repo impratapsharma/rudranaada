@@ -1,3 +1,4 @@
+import {EditionNotes} from '@/components/EditionNotes';
 import type {Metadata} from 'next';
 import {Calendar} from '@/components/Calendar';
 import Link from 'next/link';
@@ -30,19 +31,17 @@ export default function Page(){
 
     <section className="pageHero festivalCalendarHero"><div className="shell">
       <Breadcrumbs items={[{label:'Festivals',href:'/festivals'},{label:'2027 Calendar',href:'/festivals/2027'}]}/>
-      <div className="eyebrow">RudraNāda · Festivals</div>
       <h1>2027 Hindu Festival Calendar</h1>
-      <p>Find festival dates by month, compare regional observances and read the stories behind each day.</p>
     </div></section>
 
     <section className="section compactSection"><div className="shell">
       <div className="calendarNotice">
-        <p>For exact puja and parana times, check your local temple or city panchanga. <a href="#sources">Calendar sources ↓</a></p>
+        <p>For exact puja and parana times, check your local temple or city panchanga.</p>
       </div>
     </div></section>
     <Calendar/>
     <section className="section"><div className="shell copyColumns">
-      <div><div className="eyebrow">How to read the calendar</div><h2>Why can two festivals share a tithi but fall on different days?</h2></div>
+      <div><h2>Why can two festivals share a tithi but fall on different days?</h2></div>
       <div className="sectionCopy">
         <p>A tithi is a lunar day. It can begin during one civil day and end during the next. The time of worship matters when deciding which date to observe.</p>
         <p>In 2027, Kolkata observes Kali Puja on 28 October and New Delhi observes Diwali Lakshmi Puja on 29 October. Both follow Amavasya.</p>
@@ -50,19 +49,14 @@ export default function Page(){
     </div></section>
 
     <section className="section"><div className="shell">
-      <div className="calendarSources" id="sources">
-        <div className="eyebrow">Calendar sources</div>
-        <h2>How we checked the dates</h2>
-        <ol>
-          {references.map(([key,source],index)=><li key={key} id={'source-'+(index+1)} style={{scrollMarginTop:'6rem'}}>
-            <div className="sourceReference">
-              <strong><a href={source.href} target="_blank" rel="noreferrer">{source.label} ↗</a></strong>
-              <span>{source.note}{key==='sringeri'&&<> <a href="https://www.sringeri.net/gallery/downloadables/panchangam">Browse Panchanga editions ↗</a></>}</span>
-            </div>
-          </li>)}
-        </ol>
-        <p><Link href="/festivals">All festival guides →</Link> · <Link href="/festivals/2026">2026 calendar archive</Link></p>
-      </div>
+      <p><Link className="ink" href="/festivals">Festival stories →</Link> · <Link className="ink" href="/festivals/2026">2026 calendar archive</Link></p>
+      <EditionNotes sources={[]}><ol className="calendarReferences">
+        {references.map(([key,source],i)=><li key={key} id={'source-'+(i+1)}>
+          <a href={source.href} target="_blank" rel="noreferrer">{source.label} ↗</a>
+          <p>{source.note}{key==='sringeri'&&<> <a href="https://www.sringeri.net/gallery/downloadables/panchangam">Panchanga editions ↗</a></>}</p>
+          <p>{festivalCalendar2027.filter(f=>f.source===key).map(f=>f.name).join(' · ')}</p>
+        </li>)}
+      </ol></EditionNotes>
     </div></section>
   </>;
 }

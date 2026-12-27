@@ -14,7 +14,7 @@ export function EditionNotes({sources,notes=[],furtherReading=[],children}:{sour
     <summary>Edition notes and sources</summary>
     <div className="editionNotesBody">
       {notes.map(note=><p key={note}>{note}</p>)}
-      <References items={sources}/>
+      {sources.length>0&&<References items={sources}/>}
       {furtherReading.length>0&&<><h3>Further reading</h3><References items={furtherReading}/></>}
       {children}
       <p><Link href="/about#editorial-method">RudraNāda’s editorial approach</Link></p>

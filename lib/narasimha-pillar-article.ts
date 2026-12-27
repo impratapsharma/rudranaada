@@ -4,7 +4,7 @@ export const narasimhaPillarArticle:Article={
  slug:'why-narasimha-appeared-from-pillar-prahlada',
  title:'Why Did Narasimha Appear from a Pillar?',
  seoTitle:'Why Did Narasimha Appear from a Pillar? Prahlada & Narasimha Explained',
- dek:'The pillar is not an incidental detail in Prahlada’s story. The Bhagavata says Bhagavan appeared there to make His devotee’s words true and reveal that the Divine is present everywhere.',
+ dek:'Prahlada has told his father that Hari is everywhere. Hiranyakashipu points to a pillar and asks if Hari is there too.',
  description:'Why did Lord Narasimha appear from a pillar? Explore Prahlada’s devotion, Hiranyakashipu’s challenge, Srimad Bhagavatam 7.8, and Sringeri’s teaching on Narasimha and divine omnipresence.',
  publishedAt:'2026-10-02',
  readingMinutes:13,
@@ -80,7 +80,7 @@ export const narasimhaPillarArticle:Article={
    'Sringeri’s explanation is especially useful here. The Narasimha story establishes omnipresence, while the same teaching goes on to explain why temples still matter. Different people have different levels of spiritual maturity, and sacred forms provide a focus through which worship becomes possible and steady.',
    'There is no contradiction between “God is everywhere” and bowing before a murti. The first describes the limitless nature of the Divine. The second describes the human act of turning toward that Divine with attention, reverence and love.'
   ]},
-  {heading:'A RudraNāda reading: the pillar between certainty and sight',paragraphs:[
+  {heading:'The pillar between certainty and sight',paragraphs:[
    'There is a moment in the story when the pillar is still only a pillar to everyone in the hall. Hiranyakashipu has issued his challenge. Prahlada has spoken. Narasimha has not yet become visible.',
    'That interval is where the story feels closest to ordinary spiritual life. Most devotion is lived before the pillar opens. We pray without seeing the whole answer. We hold to dharma without knowing how events will resolve. We repeat a divine name while the room around us looks unchanged.',
    'RudraNada reads the stambha as an image of that threshold. This is an artistic and devotional reflection, not a separate claim about what the Bhagavata verse literally says. The textual teaching is clear: Bhagavan reveals His omnipresence and makes Prahlada’s words true. The reflection begins from there. What looks silent to us need not be empty of Him.',

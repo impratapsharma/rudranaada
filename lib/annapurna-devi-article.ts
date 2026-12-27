@@ -3,7 +3,7 @@ export const annapurnaDeviArticle:Article={
   "slug": "annapurna-devi-stotram-meaning-food-wisdom",
   "title": "Annapurna Devi: Meaning, Kashi Tradition and the Prayer for Wisdom",
   "seoTitle": "Annapurna Devi Meaning & Stotram | Kashi, Shiva and Bhiksha",
-  "dek": "A bowl of food becomes an image of divine compassion. Annapurna of Kashi nourishes life and is asked for the wisdom to live it well.",
+  "dek": "In Kashi, Shiva stands before Annapurna holding a begging bowl. What does the hymn ask her to place in it?",
   "description": "Who is Annapurna Devi? Explore her Sanskrit name, Kashi and Shiva tradition, Annapurna Stotram, bhiksham dehi and the prayer for jnana and vairagya.",
   "publishedAt": "2026-12-03",
   "readingMinutes": 15,
@@ -127,7 +127,7 @@ export const annapurnaDeviArticle:Article={
       "paragraphs": [
         "In commonly seen devotional iconography the Mother holds a vessel containing food and a ladle or serving implement, often appearing to offer nourishment to Shiva or another seeker. Other representations vary, and temple murtis follow particular traditions. A generic online illustration should not be treated as an authoritative guide to every shrine.",
         "The vessel matters because it is immediately legible: people need food every day, and a bowl of nourishment is a universal sign of care. Even when the image is made grand with crowns, ornaments and divine radiance, the act remains simple. She gives.",
-        "The visuals in this guide use an offering bowl, lamp and temple architecture as symbolic educational artwork. They do not claim to photograph an original Kashi murti or depict one exact moment certified by a particular recension."
+        "In the temple image the gesture is simple. Annapurna holds the ladle, and Shiva waits with his bowl."
       ]
     },
     {

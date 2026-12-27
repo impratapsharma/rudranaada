@@ -1,3 +1,4 @@
+import {EditionNotes} from '@/components/EditionNotes';
 import {publishedArticles} from '@/lib/publications';
 export const dynamic = 'force-dynamic';
 import type {Metadata} from 'next';
@@ -8,12 +9,9 @@ import {notFound} from 'next/navigation';
 import {site} from '@/lib/site';
 import {Breadcrumbs} from '@/components/Breadcrumbs';
 import {JsonLd} from '@/components/JsonLd';
-import {getArticleEnhancement} from '@/lib/article-enhancements';
-import {QuickAnswer} from '@/components/QuickAnswer';
-import {FaqSection} from '@/components/FaqSection';
 import {GuideText} from '@/components/GuideText';
 import {DiwaliOverview} from '@/components/DiwaliOverview';
-import {citationUrls,resolveSourceHref} from '@/lib/source-links';
+import {citationUrls} from '@/lib/source-links';
 
 const markdownSlugs=new Set([
   'krishna-rasa-lila-meaning-sharad-purnima',
@@ -43,9 +41,8 @@ export default async function Page({params}:{params:Promise<{slug:string}>}){
   const {slug}=await params;
   const a=publishedArticles().find(item=>item.slug===slug);
   if(!a)notFound();
+  const story=a.body.filter(section=>section.heading!=='In brief'&&section.heading!=='Research references');
   const author=a.author??'Pratap Sharma';
-  const storedEnhancement=getArticleEnhancement(a.slug);
-  const enhancement=storedEnhancement??(a.quickAnswer&&a.keyTakeaways&&a.faq?{quickAnswer:a.quickAnswer,keyTakeaways:a.keyTakeaways,faq:a.faq}:undefined);
   const authorSchema={'@type':'Person','@id':site.url+'/authors/pratap#person',name:author,url:site.url+'/authors/pratap'};
   const citations=citationUrls(a.sources);
 
@@ -67,14 +64,13 @@ export default async function Page({params}:{params:Promise<{slug:string}>}){
       {a.featuredImage.caption&&<figcaption>{a.featuredImage.caption}</figcaption>}
     </figure>}
 
-    {enhancement&&<QuickAnswer answer={enhancement.quickAnswer} takeaways={enhancement.keyTakeaways}/>} 
 
-    {a.tableOfContents&&<nav className="articleContents" aria-label="On this page"><details><summary>Explore this guide</summary><ol>{a.body.filter(s=>s.id&&s.heading).map(s=><li key={s.id}><a href={'#'+s.id}>{s.heading}</a></li>)}</ol></details></nav>}
+    {a.tableOfContents&&story.some(s=>s.id&&s.heading)&&<nav className="articleContents" aria-label="On this page"><details><summary>On this page</summary><ol>{story.filter(s=>s.id&&s.heading).map(s=><li key={s.id}><a href={'#'+s.id}>{s.heading}</a></li>)}</ol></details></nav>}
 
     {a.slug==='diwali-2026-date-meaning-five-days-stories'&&<DiwaliOverview/>}
 
     <div className="articleBody">
-      {a.body.map((s,i)=><section key={i} id={s.id}>
+      {story.map((s,i)=><section key={i} id={s.id}>
         {s.heading&&<h2>{s.heading}</h2>}
         {s.paragraphs.map((p,j)=><p key={j}><GuideText text={p}/></p>)}
         {s.table&&<div className="articleTableWrap" role="region" aria-label={s.table.caption} tabIndex={0}><table><caption>{s.table.caption}</caption><thead><tr>{s.table.headers.map(h=><th scope="col" key={h}>{h}</th>)}</tr></thead><tbody>{s.table.rows.map((row,j)=><tr key={j}>{row.map((cell,k)=>k===0?<th scope="row" key={k}><GuideText text={cell}/></th>:<td key={k}><GuideText text={cell}/></td>)}</tr>)}</tbody></table></div>}
@@ -83,20 +79,12 @@ export default async function Page({params}:{params:Promise<{slug:string}>}){
       </section>)}
     </div>
 
-    {enhancement&&<FaqSection items={enhancement.faq}/>} 
 
     {a.relatedLinks&&a.relatedLinks.length>0&&<section className="internalJourney">
-      <div className="eyebrow">Continue inside RudraNāda</div>
+      <div className="eyebrow">Continue reading</div>
       <div className="internalJourneyLinks">{a.relatedLinks.map(link=><Link href={link.href} key={link.href}>{link.label}<span>→</span></Link>)}</div>
     </section>}
 
-    {a.sources&&a.sources.length>0&&<section className="articleSources">
-      <div className="eyebrow">Research references</div>
-      <h2>Texts and editions consulted</h2>
-      <p className="sourceIntro">Linked to the source where a stable public reference is available.</p>
-      {a.sources.map(source=>{const href=resolveSourceHref(source);return <div className="sourceReference" key={source.label}>{href?<strong><a href={href} target="_blank" rel="noreferrer">{source.label} ↗</a></strong>:<strong>{source.label}</strong>}{source.note&&<span>{source.note}</span>}</div>})}
-    </section>}
-
-    <div className="tagRow">{a.tags.map(t=><span className="tag" key={t}>{t}</span>)}</div>
+    {!!a.sources?.length&&<EditionNotes sources={a.sources}/>}
   </article></div>
 }

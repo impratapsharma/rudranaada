@@ -3,7 +3,7 @@ export const gita121314Article:Article={
   "slug": "bhagavad-gita-12-13-14-qualities-of-a-devotee",
   "title": "Bhagavad Gita 12.13–14: The Qualities of a Devotee Dear to Krishna",
   "seoTitle": "Bhagavad Gita 12.13–14 Meaning: Qualities of a Devotee",
-  "dek": "Krishna's description of a beloved bhakta begins not with a ritual, but with the absence of hatred. What do these verses ask of us?",
+  "dek": "What does Krishna recognise in a devotee? His answer begins with how that person treats other living beings.",
   "description": "Read Bhagavad Gita 12.13–14 in Sanskrit with meaning, the qualities of a true bhakta, Śṛṅgeri teachings and practical reflections on compassion and surrender.",
   "publishedAt": "2026-12-07",
   "readingMinutes": 10,

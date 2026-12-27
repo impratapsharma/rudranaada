@@ -35,9 +35,9 @@ export const diwaliArticles:Article[]=[
     body:[
       {
         paragraphs:[
-          'Diwali 2027 falls on Friday, 29 October, with the main Lakshmi Puja observed on Kartika Amavasya. But Diwali is not just one night and it does not have only one story. Across India, the festival season carries memories of Sri Rama, Goddess Lakshmi, Krishna and Narakasura, Govardhan, Kali, Bali, brothers and sisters, new account books, family meals and rows of lamps.',
+          'On Kartika Amavasya, families light lamps for Lakshmi. Elsewhere the festival begins with a bath before sunrise, a prayer to Kali or a retelling of Rama’s return to Ayodhya.',
           'That is why short explanations of Diwali often feel incomplete. “Good over evil” is true, but too broad. “Rama returned to Ayodhya” is important, but not the whole story. “Lakshmi is worshipped for wealth” is also too small. Diwali is better understood as a festival season in which different communities use light, cleaning, worship, food, family and memory to mark renewal.',
-          'This guide starts with the 2027 date, then moves through the main days, the major stories, regional differences and the simple question underneath all of them: why do people still light lamps on one of the darkest nights of the year?'
+          'The sequence of observances changes across regions. Even within a single family, different days can carry different stories.'
         ]
       },
       {

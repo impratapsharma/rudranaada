@@ -3,7 +3,7 @@ export const gita247Article:Article={
   "slug": "bhagavad-gita-2-47-meaning-karma-yoga",
   "title": "Bhagavad Gita 2.47: Meaning of Karmany Evadhikaras Te",
   "seoTitle": "Bhagavad Gita 2.47 Meaning: Karma Yoga Explained",
-  "dek": "Sri Krishna’s teaching on duty, the fruits of action and the courage not to withdraw.",
+  "dek": "Arjuna would like to put down his bow. Why does Krishna’s teaching about the fruits of action end with a warning about inaction?",
   "description": "Understand Bhagavad Gita 2.47 in Sanskrit and simple English, with Śṛṅgeri teachings, Shankaracharya and Ramanujacharya, and everyday applications.",
   "publishedAt": "2026-11-19",
   "readingMinutes": 12,

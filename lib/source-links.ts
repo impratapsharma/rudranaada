@@ -6,7 +6,7 @@ const sourceRules:{test:RegExp;href:string}[]=[
   {test:/Bhagavad Gita/i,href:'https://www.gitasupersite.iitk.ac.in/'},
   {test:/Valmiki Ramayana/i,href:'https://www.valmikiramayan.net/'},
   {test:/Goldman|Princeton Library of Asian Translations|Uttarakanda, Princeton University Press/i,href:'https://www.jstor.org/stable/j.ctt1gsmwj0'},
-  {test:/Śṛṅgeri|Sringeri/i,href:'https://books.sringeri.net/products/sri-vishnu-sahasranama-stotra'},
+  {test:/(?=.*(?:Śṛṅgeri|Sringeri))(?=.*(?:Viṣṇu|Vishnu).*Sahasra)/i,href:'https://books.sringeri.net/products/sri-vishnu-sahasranama-stotra'},
   {test:/Sanskrit Documents/i,href:'https://sanskritdocuments.org/'},
   {test:/Drik Panchang/i,href:'https://www.drikpanchang.com/'},
   {test:/Prokerala/i,href:'https://www.prokerala.com/'},

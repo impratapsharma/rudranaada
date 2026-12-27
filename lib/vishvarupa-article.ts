@@ -4,7 +4,7 @@ export const vishvarupaArticle:Article={
  slug:'why-krishna-showed-arjuna-vishvarupa-bhagavad-gita',
  title:'Why Did Krishna Show Arjuna the Vishvarupa?',
  seoTitle:'Why Did Krishna Show Arjuna the Vishvarupa? Gita 11 Explained',
- dek:'Arjuna asks to see the reality Krishna has described. What he receives is not only a vision of divine splendour, but creation, destruction, Time and a radically different understanding of his own duty.',
+ dek:'Arjuna asks Krishna to show him the form he has described. He sees Bhishma, Drona and Karna rushing into the blazing mouths of the Vishvarupa.',
  description:'Why did Krishna show Arjuna the Vishvarupa? Bhagavad Gita Chapter 11 explains the universal form, divine sight, “I am Time,” Arjuna’s fear and his duty to act.',
  publishedAt:'2026-09-24',
  updatedAt:'2026-10-04',
@@ -81,7 +81,7 @@ export const vishvarupaArticle:Article={
    'Arjuna is neither insignificant nor sovereign. He has a role.',
    'That may be the most human insight inside the Gita’s most supernatural chapter. The universal form does not make Arjuna larger. It shows him how large reality is. Once he understands that, Krishna asks him to stand.'
   ]},
-  {heading:'A RudraNāda reading: courage after the cosmic vision',paragraphs:[
+  {heading:'Courage after the cosmic vision',paragraphs:[
    'For RudraNāda, the Vishvarupa changes the emotional meaning of courage.',
    'Before the vision, Arjuna is paralysed partly because the moral weight of the battlefield feels as if it rests entirely upon him. After the vision, he sees a reality vastly larger than his individual agency while still being called to act.',
    'This is an artistic interpretation rather than a claim that the Gita states these exact words. It is also why the movement from paralysis toward “Uth Parth”, rise, Partha, is so powerful.',

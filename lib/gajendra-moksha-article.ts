@@ -4,7 +4,7 @@ export const gajendraMokshaArticle:Article={
   "slug": "gajendra-moksha-story-stotram-meaning",
   "title": "Gajendra Moksha: The Elephant King, His Prayer and the Grace of Lord Narayana",
   "seoTitle": "Gajendra Moksha Story, Stotram & Meaning | Bhagavatam",
-  "dek": "An elephant cannot escape the crocodile pulling him into the lake. When strength is no longer enough, a prayer remembered across lifetimes becomes the path to Sri Hari.",
+  "dek": "For as long as he can, Gajendra fights to pull his foot free. When the other elephants can no longer help him, an old prayer comes back to him.",
   "description": "Explore Gajendra Moksha in Bhagavata Purana 8.2–8.4: the elephant and crocodile story, Gajendra Stuti, Indradyumna, Huhu, Vishnu’s rescue and moksha.",
   "publishedAt": "2026-11-11",
   "readingMinutes": 16,
@@ -47,7 +47,7 @@ export const gajendraMokshaArticle:Article={
       "paragraphs": [
         "The main textual home is the Eighth Skandha, or Canto, of the Bhagavata Purana. Chapter 2 describes the mountain, lake and terrible struggle. Chapter 3 contains Gajendra's prayer, Sri Hari's appearance and the rescue. Chapter 4 tells us who the elephant and crocodile had been and explains the liberation that follows.",
         "This division matters when checking popular quotations. The prayer is not a standalone Vedic mantra invented for a modern devotional video; its verses belong to the Bhagavata narrative. Likewise, the story of Indradyumna and sage Agastya is given after the rescue in chapter 4, even though storytellers often place it at the beginning.",
-        "A related Gajendra account also circulates in other Puranic retellings. We use Bhagavata 8.2–8.4 for the sequence and verse numbers in this guide. That makes it possible to separate the text from later summaries without diminishing devotional traditions."
+        "The Bhagavata Purana tells Gajendra’s story across three chapters, from 8.2 to 8.4."
       ],
       "items": [
         "Bhagavata Purana 8.2: Trikuta, the lake, the crocodile and Gajendra's decision to seek shelter.",

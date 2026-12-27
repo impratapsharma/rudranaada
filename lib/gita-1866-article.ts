@@ -3,7 +3,7 @@ export const gita1866Article:Article={
   "slug": "bhagavad-gita-18-66-sarva-dharman-parityajya-meaning",
   "title": "Bhagavad Gita 18.66: What Krishna Means by Complete Surrender",
   "seoTitle": "Bhagavad Gita 18.66 Meaning: Sarva Dharman Parityajya",
-  "dek": "Why does Krishna ask Arjuna to relinquish all dharmas after teaching him the ways of dharma? Read the Sanskrit, classical commentaries and Arjuna’s response.",
+  "dek": "Krishna has spent seventeen chapters teaching Arjuna about dharma. Why does he now ask him to relinquish all dharmas and take refuge in him?",
   "description": "Explore Bhagavad Gita 18.66 in Sanskrit, word-by-word meaning, Śaṅkara and Rāmānuja’s interpretations, śaraṇāgati and the promise of refuge.",
   "publishedAt": "2026-12-17",
   "readingMinutes": 11,
@@ -36,7 +36,7 @@ export const gita1866Article:Article={
       "paragraphs": [
         "Arjuna comes to the battlefield of Kurukshetra troubled by the moral consequences of fighting people whom he loves and reveres. The first chapter of the Bhagavad Gita gives room to that anguish. The dialogue that follows does not simply answer a military question. It asks what a human being is, what action means, what binds a person to its results, and where liberation is to be found.",
         "Near the end of chapter eighteen, Krishna gives an instruction that generations of seekers have remembered as a promise of refuge. It is startling because Krishna has already spent much of the dialogue explaining dharma, disciplined action, knowledge and devotion. Why should a teacher who has explained the paths with such care now ask Arjuna to relinquish all dharmas? And why does Arjuna subsequently decide to act rather than withdraw?",
-        "The questions become clearer when we read the verse in the company of the rest of the Gita and the classical commentaries. The purpose of this guide is to distinguish the Sanskrit wording, the philosophical explanations of different Vedanta traditions, and practical reflections inspired by them. That distinction allows each tradition to speak in its own voice."
+        "Shankara and Ramanuja read this appeal to surrender in different ways. Their commentaries turn on what Arjuna is being asked to give up."
       ]
     },
     {

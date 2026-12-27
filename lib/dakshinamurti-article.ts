@@ -4,7 +4,7 @@ export const dakshinamurtiArticle:Article={
  slug:'dakshinamurti-shiva-silent-guru-meaning',
  title:'Dakshinamurti: Why Shiva Teaches in Silence',
  seoTitle:'Dakshinamurti: Shiva as the Silent Guru | Meaning & Stotram',
- dek:'Beneath the banyan tree, the Guru is young, the sages are ancient, and the highest teaching arrives without noise. Dakshinamurti is Shiva as the giver of Self-knowledge.',
+ dek:'The sages beneath the banyan tree are old. The teacher facing them is young. How does Dakshinamurti answer their questions in silence?',
  description:'Who is Dakshinamurti, and why does Shiva teach in silence? Explore the Guru form of Shiva, Adi Shankaracharya’s Dakshinamurti Stotram, Sringeri tradition, the banyan tree, sages and south-facing iconography.',
  publishedAt:'2026-10-06',
  readingMinutes:14,
@@ -77,7 +77,7 @@ export const dakshinamurtiArticle:Article={
    'The connection continues through Sri Adi Shankaracharya, the Dakshinamurti Stotram, and Sri Sureshwaracharya’s Manasollasa. It also appears in the visual and theological kinship that Sringeri draws between Dakshinamurti and Sri Sharadamba. The Guru who bestows Self-knowledge and the Goddess of knowledge are not competing images. They illuminate the same sacred culture of vidya from different forms.',
    'This is why Dakshinamurti is an ideal doorway into Guru Bodha. He helps us see that the Guru tradition is not personality worship. At its highest, Guru-tattva exists for knowledge: the removal of ignorance and the recognition of truth.'
   ]},
-  {id:'rudranaada-reading',heading:'A RudraNāda reading: when the music becomes quiet',paragraphs:[
+  {id:'rudranaada-reading',heading:'When the music becomes quiet',paragraphs:[
    'RudraNāda is built around sound: mantra, story, rhythm, voice and music. Dakshinamurti reminds us that sacred sound is always pointing beyond itself.',
    'A stotra can carry us toward understanding. A raga can prepare the heart. A teacher can use a sentence so precisely that an old confusion collapses. Yet the truth itself does not become true because the room is loud enough. At some point, sound completes its work by giving way to seeing.',
    'That is the beauty of Shiva as the silent Guru. The silence is not empty. It is what remains when the question has reached its source.'
@@ -105,7 +105,7 @@ export const dakshinamurtiArticle:Article={
  relatedLinks:[
   {label:'Explore Shiva',href:'/deities/shiva'},
   {label:'Guru Bodha: What Does a Guru Actually Give?',href:'/articles/guru-bodha-what-does-a-guru-give'},
-  {label:'The Life of Sri Adi Shankaracharya',href:'/articles/adi-shankaracharya-life-sringeri-four-peethas'},
+  {label:'The Life of Sri Adi Shankaracharya',href:'/articles/adi-shankaracharya-life-sannyasa-peethams'},
   {label:'Why Is Shiva Called Neelkantha?',href:'/articles/why-shiva-called-neelkantha-halahala-samudra-manthan'},
   {label:'Listen to RudraNāda music',href:'/music'}
  ]
