@@ -20,7 +20,7 @@ export function Gallery({expanded=false}:{expanded?:boolean}){
     <Link key={d.slug} href={'/deities/'+d.slug}><Portrait slug={d.slug}/><div><h3>{d.name}</h3>{expanded&&<p>{deityProfiles[d.slug].intro}</p>}</div></Link>)}</div>
 }
 export function ScriptLinks(){
-  return <div className="scriptLinks">{[['','English (IAST)'],['/telugu','తెలుగు'],['/hindi','देवनागरी'],['/kannada','ಕನ್ನಡ']].map(([path,name])=><Link key={name} href={'/stotrams/vishnu-sahasranama'+path}>{name}</Link>)}</div>
+  return <div className="scriptLinks">{[['','English (Roman)'],['/telugu','తెలుగు'],['/hindi','देवनागरी'],['/kannada','ಕನ್ನಡ']].map(([path,name])=><Link key={name} href={'/stotrams/vishnu-sahasranama'+path}>{name}</Link>)}</div>
 }
 export function Stories({items}:{items:Article[]}){
   return <div className="storyList">{items.map(a=><Link href={'/articles/'+a.slug} key={a.slug}>

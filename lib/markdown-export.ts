@@ -5,7 +5,7 @@ import {getMusic,fullSongs} from '@/lib/music';
 import {getRichMusic} from '@/lib/rich-music';
 import {resolveSourceHref,mahabharataHubSources} from '@/lib/source-links';
 import {toIast} from '@/lib/sanskrit-iast';
-import {vishnuSahasranamaSections} from '@/lib/vishnu-sahasranama';
+import {vishnuSahasranamaSections,vishnuRecitationSource} from '@/lib/vishnu-sahasranama';
 import {site} from '@/lib/site';
 import {parvaDirectoryPath,parvaBooks,parvaGuides,getParva,parvaSources,parvaFurtherReading,characterParvaHref} from '@/lib/mahabharata-parvas';
 import {characters,characterGroups,characterPath,characterSources,characterEditionNotes,parvaName} from '@/lib/mahabharata-characters';
@@ -181,23 +181,23 @@ function musicMarkdown(slug:string){
 function vishnuMarkdown(){
   const lines=[
     '# Śrī Viṣṇu Sahasranāma Stotram','',
-    '> Complete Sanskrit Vishnu Sahasranāma in IAST Roman transliteration, generated from the same verified Sanskrit master used by RudraNāda’s script editions.','',
+    '> Sanskrit in IAST transliteration.','',
     'Canonical: '+site.url+'/stotrams/vishnu-sahasranama',''
   ];
   for(const section of vishnuSahasranamaSections){
     lines.push('## '+section.englishTitle,'');
     for(const block of section.blocks){
+      if(block.additional)lines.push('*Additional prayer*','');
       if(block.type==='speaker')lines.push('### '+toIast(block.text),'');
       else if(block.type==='line')lines.push(toIast(block.text),'');
       else {
         if(block.number)lines.push('**'+block.number+'.**');
-        lines.push(...block.lines.map(line=>toIast(line)),'');
+        lines.push(...block.lines.map((line,i)=>toIast(line)+(i===block.lines.length-1?' ||':i%2===1?' |  ':'  ')),'');
       }
     }
   }
   lines.push('## Sources','',
-    '- [Śṛṅgeri Śāradā Pīṭham edition](https://books.sringeri.net/products/sri-vishnu-sahasranama-stotra)',
-    '- [Sanskrit Documents cross-check](https://sanskritdocuments.org/doc_vishhnu/vsahasranew.html)'
+    '- [Stotra Nidhi, Sri Vishnu Sahasranama Stotram]('+vishnuRecitationSource+')'
   );
   return lines.join('\n');
 }

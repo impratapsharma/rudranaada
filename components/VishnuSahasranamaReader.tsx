@@ -2,7 +2,7 @@ import {SizeControls} from "./Explore";
 import Link from 'next/link';
 import {scriptMeta,toIndicScript,type IndicScript} from '@/lib/indic-script';
 import {toIast} from '@/lib/sanskrit-iast';
-import {vishnuSahasranamaSections,vishnuSahasranamaCounts} from '@/lib/vishnu-sahasranama';
+import {vishnuSahasranamaSections,vishnuSahasranamaCounts,vishnuRecitationSource} from '@/lib/vishnu-sahasranama';
 import {Breadcrumbs} from '@/components/Breadcrumbs';
 
 export type ReaderScript='english'|IndicScript;
@@ -10,7 +10,7 @@ export type ReaderScript='english'|IndicScript;
 const languages:ReaderScript[]=['english','telugu','hindi','kannada'];
 
 const readerMeta:Record<ReaderScript,{label:string;nativeLabel:string;htmlLang:string}>={
-  english:{label:'English (IAST)',nativeLabel:'English',htmlLang:'sa-Latn'},
+  english:{label:'English (Roman)',nativeLabel:'English',htmlLang:'sa-Latn'},
   hindi:{label:scriptMeta.hindi.label,nativeLabel:scriptMeta.hindi.nativeLabel,htmlLang:scriptMeta.hindi.htmlLang},
   telugu:{label:scriptMeta.telugu.label,nativeLabel:scriptMeta.telugu.nativeLabel,htmlLang:scriptMeta.telugu.htmlLang},
   kannada:{label:scriptMeta.kannada.label,nativeLabel:scriptMeta.kannada.nativeLabel,htmlLang:scriptMeta.kannada.htmlLang}
@@ -28,8 +28,18 @@ function localNumber(number:number,script:ReaderScript){
 }
 
 function renderText(text:string,script:ReaderScript){
-  if(script==='english')return toIast(text);
-  return toIndicScript(text,script);
+  if(script==='english'){
+    // Retain the long vowel marks used in the recitation edition.
+    return toIast(text).replace(/e/g,'ē').replace(/o/g,'ō').replace(/ṃ/g,'ṁ').replace(/ṛ/g,'r̥');
+  }
+  if(script==='hindi')return text;
+  // Use the regional anusvara spellings only in this reader. Keep clusters
+  // like the one in Śārṅga intact, where a virama already precedes ṅ.
+  const localText=text.replace(/मङ्गल/g,'मङ्गळ').replace(/नलिन/g,'नळिन')
+    .replace(/ङ्(?=[क-घ])|ञ्(?=[च-झ])|ण्(?=[ट-ढ])|न्(?=[त-ध])|म्(?=[प-भष])/g,
+      (match,offset:number)=>text[offset-1]==='्'?match:'ं')
+    .replace(/स्तोत्रम् (?=स्तुति|नाम)/g,'स्तोत्रं ');
+  return toIndicScript(localText,script);
 }
 
 function scriptHref(script:ReaderScript){
@@ -53,7 +63,7 @@ export function VishnuSahasranamaReader({script}:{script:ReaderScript}){
       <div className="eyebrow">Vishnu Sahasranāma · {meta.nativeLabel}</div>
       <h1 className="stotraMainTitle" lang={meta.htmlLang}>{title}</h1>
       <p className="stotraHeroDek">{script==='english'
-        ? 'The complete Sanskrit Vishnu Sahasranāma in accurate IAST Roman transliteration, made for easy reading and recitation.'
+        ? 'Read the Sanskrit text in Roman letters. The marks ē and ō indicate long vowels.'
         : <>The complete Sanskrit Vishnu Sahasranāma in {meta.label} script.</>
       }</p>
       <div className="stotraHeroActions">
@@ -76,21 +86,12 @@ export function VishnuSahasranamaReader({script}:{script:ReaderScript}){
       <SizeControls/>
       <nav className="stotraJumpNav" aria-label="Jump to section">
         <a href="#purva-pithika">Opening</a>
+        <a href="#purva-nyasa">Viniyoga</a>
         <a href="#dhyana">Dhyānam</a>
         <a href="#sahasranama">1000 Names</a>
         <a href="#phala-shruti">Phalaśruti</a>
       </nav>
 
-      <details className="stotraAccuracyNote">
-        <summary>About this text & accuracy</summary>
-        <div>
-          <p>{script==='english'
-            ? 'This edition uses IAST to show Sanskrit in Roman letters.'
-            : <>This is Sanskrit rendered in {meta.label} script.</>
-          } All script editions are generated from one Devanagari Sanskrit master so the wording stays identical across versions.</p>
-          <p>The master follows the Śaṅkara/Śṛṅgeri textual policy described in the source notes below.</p>
-        </div>
-      </details>
     </div>
 
     <article className="stotraText shell" lang={meta.htmlLang}>
@@ -102,25 +103,27 @@ export function VishnuSahasranamaReader({script}:{script:ReaderScript}){
         <div className="stotraBlocks">
           {section.blocks.map((block,index)=>{
             if(block.type==='speaker')return <h3 className="stotraSpeaker" key={index}>{renderText(block.text,script)}</h3>;
-            if(block.type==='line')return <p className="stotraStandalone" key={index}>{renderText(block.text,script)}</p>;
+            const extra=block.additional?<small lang="en" style={{display:'block',color:'var(--muted)',fontSize:'0.82rem'}}>Additional prayer</small>:null;
+            if(block.type==='line')return <p className="stotraStandalone" key={index}>{extra}{renderText(block.text,script)}</p>;
             return <div className="stotraVerse" key={index}>
               {block.number&&<span className="stotraVerseNumber" aria-label={'Verse '+block.number}>{localNumber(block.number,script)}</span>}
-              <div>{block.lines.map((line,lineIndex)=><span className="stotraLine" key={lineIndex}>{renderText(line,script)}{punctuation(lineIndex===block.lines.length-1)}</span>)}</div>
+              <div>{extra}{block.lines.map((line,lineIndex)=>{
+                const last=lineIndex===block.lines.length-1;
+                const mark=last||lineIndex%2===1?punctuation(last):'';
+                return <span className="stotraLine" key={lineIndex}>{renderText(line,script)}{mark}{!last&&' '}</span>;
+              })}</div>
             </div>;
           })}
         </div>
       </section>)}
     </article>
 
-    <section className="section stotraSourceSection"><div className="shell"><div className="stotraSourcePanel">
-      <div className="eyebrow">Accuracy and variants</div>
-      <h2>Why this text may differ slightly from another book.</h2>
-      <p>Vishnu Sahasranāma has small pāṭhabhedas across printed traditions. This reader intentionally keeps one Śaṅkara-aligned master rather than mixing variants. If you recite from a family or maṭha edition with a different reading, follow your received tradition.</p>
-      <p>Primary editorial reference: the Śṛṅgeri Śāradā Pīṭham Sanskrit edition, which states that its text follows Śrī Śaṅkara Bhagavatpāda's commentary tradition.</p>
-      <div className="stotraSourceLinks">
-        <a href="https://books.sringeri.net/products/sri-vishnu-sahasranama-stotra" target="_blank" rel="noreferrer">Śṛṅgeri edition ↗</a>
-        <a href="https://sanskritdocuments.org/doc_vishhnu/vsahasranew.html" target="_blank" rel="noreferrer">Sanskrit Documents cross-check ↗</a>
-      </div>
-    </div></div></section>
+    <section className="section stotraSourceSection"><div className="shell">
+      <details className="stotraSourcePanel">
+        <summary>Edition notes and sources</summary>
+        <p>The wording and order of prayers follow <a className="ink" href={vishnuRecitationSource}>Stotra Nidhi’s Sri Vishnu Sahasranama Stotram</a>. All four scripts share the same Sanskrit text.</p>
+        <p>Verse 51 uses <span lang={meta.htmlLang}>{renderText('सदसत्क्षरमक्षरम्',script)}</span>. Stotra Nidhi also records the reading <span lang={meta.htmlLang}>{renderText('सदक्षरमसत्क्षरम्',script)}</span>.</p>
+      </details>
+    </div></section>
   </div>;
 }

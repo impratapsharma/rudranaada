@@ -15,7 +15,7 @@ export async function generateMetadata({params}:{params:Promise<{language:string
   const languageName=language==='hindi'?'Hindi / Devanagari':meta.label;
   return {
     title:'Vishnu Sahasranama in '+languageName+' | Full Stotram',
-    description:'Read the complete Sri Vishnu Sahasranama in '+languageName+' script, including pūrvapīṭhikā, nyāsa, dhyāna, all 108 core verses and phalaśruti.',
+    description:'Read the complete Sri Vishnu Sahasranama in '+languageName+' script, including the opening prayers, viniyoga, dhyāna, all 108 verses and phalaśruti.',
     alternates:{
       canonical:path,
       languages:{
