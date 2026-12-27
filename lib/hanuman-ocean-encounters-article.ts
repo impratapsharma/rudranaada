@@ -3,7 +3,7 @@ export const hanumanOceanEncountersArticle:Article={
   "slug": "hanuman-mainaka-surasa-simhika-sundara-kanda",
   "title": "Hanuman, Mainaka, Surasa and Simhika: Three Encounters on the Way to Lanka",
   "seoTitle": "Hanuman, Mainaka, Surasa and Simhika | Sundara Kanda",
-  "dek": "Three encounters over the ocean reveal Hanuman's gratitude, intelligence and courage in Sri Rama's service.",
+  "dek": "A mountain offers Hanuman rest. Surasa asks him to enter her mouth. Then, with Lanka still ahead, something catches his shadow.",
   "description": "Explore Hanuman's encounters with Mainaka, Surasa and Simhika in Sundara Kanda, with Valmiki Ramayana references and Sringeri teachings.",
   "publishedAt": "2026-11-21",
   "readingMinutes": 12,
@@ -42,7 +42,7 @@ export const hanumanOceanEncountersArticle:Article={
       "paragraphs": [
         "In the first sarga of the Sundara Kanda, Hanuman crosses the ocean in search of Mother Sita. Along the way he encounters Mainaka, Surasa and Simhika. Their encounters ask different things of him: courtesy without delay, intelligence without aggression, and decisive courage when faced with genuine danger.",
         "The journey begins with a purpose greater than a display of strength. Hanuman is carrying Sri Rama's hope across the sea. The beauty of this episode lies in the fact that he never forgets why he is travelling. His response changes with the situation, while his dedication remains steady.",
-        "The Valmiki Ramayana narrates all three encounters in Sundara Kanda, sarga 1. Chapter and verse divisions vary among printed editions, so this article cites the sarga rather than assigning a potentially misleading universal verse number."
+        "All three encounters take place in the first sarga of Sundara Kanda."
       ]
     },
     {
@@ -121,7 +121,7 @@ export const hanumanOceanEncountersArticle:Article={
     {
       "heading": "How does this story connect with Hanuman's earlier awakening?",
       "paragraphs": [
-        "Before the ocean crossing, Jambavan reminds Hanuman of his capacity at the end of Kishkindha Kanda. RudraNāda has a separate article on [why Hanuman forgot his powers](/articles/why-hanuman-forgot-his-powers), which belongs to the preceding narrative moment.",
+        "On the shore, [Jambavan reminds Hanuman of the strength he has forgotten](/articles/why-hanuman-forgot-his-powers-jambavan-ramayana). Now, high above the water, Hanuman has to decide when to use it.",
         "The two episodes complement one another without repeating the same question. The earlier story concerns encouragement and the recognition of capacity. The crossing shows how that capacity is exercised with judgment. Once Hanuman remembers his strength, he still has to decide how to use it.",
         "For devotees, this progression is worth contemplating. Courage may begin with the recognition that one can act. Wisdom appears in choosing the right action at the right time. Hanuman's devotion gives both their direction.",
         "The [Ramayana hub](/ramayana) provides the larger sequence, while the [Sundara Kanda page](/ramayana/sundara-kanda) places the crossing within the search for Mother Sita."

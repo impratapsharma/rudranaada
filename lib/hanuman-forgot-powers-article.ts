@@ -4,7 +4,7 @@ export const hanumanForgotPowersArticle:Article={
   slug:'why-hanuman-forgot-his-powers-jambavan-ramayana',
   title:'Why Did Hanuman Forget His Powers? What the Ramayana Actually Says',
   seoTitle:'Why Did Hanuman Forget His Powers? Jambavan & Ramayana Explained',
-  dek:'Hanuman did not simply lose his strength. The Ramayana tradition says his awareness of it was obscured until his own greatness was recalled to him.',
+  dek:'On the shore, the vanaras measure how far each can leap. Hanuman sits quietly until Jambavan begins to tell him the story of his own childhood.',
   description:'Why did Hanuman forget his powers, who reminded him, and what did the curse mean? Read the Ramayana account of Jambavan, Hanuman’s strength and the leap to Lanka.',
   publishedAt:'2026-09-24',
   updatedAt:'2026-10-04',
@@ -96,7 +96,7 @@ export const hanumanForgotPowersArticle:Article={
       'He can look at Hanuman and see both his history and his possibility. That is a different form of strength.',
       'The vanaras initially approach the ocean problem by asking how far each of them can jump. Jambavan asks the better question: who among us has not yet understood what he can do? The answer changes the epic.'
     ]},
-    {heading:'A RudraNāda reading: the moment before the leap',paragraphs:[
+    {heading:'The moment before the leap',paragraphs:[
       'For RudraNāda, the most powerful image in this episode is not Hanuman flying through the sky. It is the moment immediately before.',
       'An ocean ahead. An army out of answers. A hero sitting silently. An old warrior who remembers. Then a story is told, and the person hearing it becomes capable of changing the story still to come.',
       'This is an artistic interpretation of the episode, not a claim about an explicit philosophical doctrine in the Ramayana.',

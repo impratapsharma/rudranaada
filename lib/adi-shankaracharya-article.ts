@@ -56,7 +56,7 @@ export const adiShankaracharyaArticle:Article={
   slug:'adi-shankaracharya-life-sannyasa-peethams',
   title:'Adi Shankaracharya: His Life, Sannyasa and Living Legacy',
   seoTitle:'Adi Shankaracharya: Life, Sannyasa, Teachings & Peethams',
-  dek:'A mother’s prayer, a young seeker’s renunciation, and a teaching carried across generations. Follow Adi Shankaracharya from the traditions of his birth to the peethams and readers who keep his work alive.',
+  dek:'In Kalady, Aryamba’s only son asks her permission to become a sannyasi. The traditional biographies remember the circumstances in which she finally agrees.',
   description:'Adi Shankaracharya’s life, from his parents’ prayers and sannyasa to Advaita, his disciples, mukti traditions and the peethams carrying his legacy today.',
   publishedAt:'2026-10-02',
   readingMinutes:33,

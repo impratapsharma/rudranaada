@@ -60,11 +60,11 @@ export function VishnuSahasranamaReader({script}:{script:ReaderScript}){
         {label:'Vishnu Sahasranāma',href:'/stotrams/vishnu-sahasranama'},
         ...(script==='english'?[]:[{label:meta.label,href:scriptHref(script)}])
       ]}/>
-      <div className="eyebrow">Vishnu Sahasranāma · {meta.nativeLabel}</div>
+
       <h1 className="stotraMainTitle" lang={meta.htmlLang}>{title}</h1>
       <p className="stotraHeroDek">{script==='english'
         ? 'Read the Sanskrit text in Roman letters. The marks ē and ō indicate long vowels.'
-        : <>The complete Sanskrit Vishnu Sahasranāma in {meta.label} script.</>
+        : <>Sanskrit in {meta.label} script.</>
       }</p>
       <div className="stotraHeroActions">
         <a className="button buttonSmall" href="#purva-pithika">Start recitation ↓</a>
@@ -72,7 +72,7 @@ export function VishnuSahasranamaReader({script}:{script:ReaderScript}){
       </div>
     </div></section>
 
-    <div className="stotraLanguageBar" aria-label="Choose script"><div className="shell">
+    <nav className="stotraLanguageBar" aria-label="Choose script"><div className="shell">
       <span className="stotraLanguageBarLabel">Read in</span>
       {languages.map(item=><Link
         className={item===script?'active':''}
@@ -80,7 +80,7 @@ export function VishnuSahasranamaReader({script}:{script:ReaderScript}){
         key={item}
         aria-current={item===script?'page':undefined}
       >{readerMeta[item].nativeLabel}</Link>)}
-    </div></div>
+    </div></nav>
 
     <div className="stotraUtility shell">
       <SizeControls/>
@@ -105,7 +105,7 @@ export function VishnuSahasranamaReader({script}:{script:ReaderScript}){
             if(block.type==='speaker')return <h3 className="stotraSpeaker" key={index}>{renderText(block.text,script)}</h3>;
             const extra=block.additional?<small lang="en" style={{display:'block',color:'var(--muted)',fontSize:'0.82rem'}}>Additional prayer</small>:null;
             if(block.type==='line')return <p className="stotraStandalone" key={index}>{extra}{renderText(block.text,script)}</p>;
-            return <div className="stotraVerse" key={index}>
+            return <div className="stotraVerse" key={index} id={block.number?section.id+'-'+block.number:undefined}>
               {block.number&&<span className="stotraVerseNumber" aria-label={'Verse '+block.number}>{localNumber(block.number,script)}</span>}
               <div>{extra}{block.lines.map((line,lineIndex)=>{
                 const last=lineIndex===block.lines.length-1;
@@ -119,11 +119,11 @@ export function VishnuSahasranamaReader({script}:{script:ReaderScript}){
     </article>
 
     <section className="section stotraSourceSection"><div className="shell">
-      <details className="stotraSourcePanel">
-        <summary>Edition notes and sources</summary>
+      <details className="editionNotes" id="sources">
+        <summary>Edition notes and sources</summary><div className="editionNotesBody">
         <p>The wording and order of prayers follow <a className="ink" href={vishnuRecitationSource}>Stotra Nidhi’s Sri Vishnu Sahasranama Stotram</a>. All four scripts share the same Sanskrit text.</p>
         <p>Verse 51 uses <span lang={meta.htmlLang}>{renderText('सदसत्क्षरमक्षरम्',script)}</span>. Stotra Nidhi also records the reading <span lang={meta.htmlLang}>{renderText('सदक्षरमसत्क्षरम्',script)}</span>.</p>
-      </details>
+      </div></details>
     </div></section>
   </div>;
 }

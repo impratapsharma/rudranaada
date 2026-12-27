@@ -3,7 +3,7 @@ export const mahamrityunjayaMantraArticle:Article={
   "slug": "mahamrityunjaya-mantra-meaning-rigveda-tryambakam",
   "title": "Mahamrityunjaya Mantra: Meaning of Tryambakam and the Vedic Prayer",
   "seoTitle": "Mahamrityunjaya Mantra Meaning | Rigveda 7.59.12",
-  "dek": "The Vedic prayer to Tryambaka asks for release from death as gently as ripe fruit leaves its stem. Its words hold nourishment, reverence and the hope of the deathless.",
+  "dek": "Why does a Vedic prayer for release from death speak of a fruit coming away from its stem?",
   "description": "Read the original Mahamrityunjaya Mantra from Rigveda 7.59.12, its Sanskrit meaning, Tryambakam, the ripe-fruit image, Shiva worship and recitation.",
   "publishedAt": "2026-12-03",
   "readingMinutes": 16,
@@ -99,7 +99,7 @@ export const mahamrityunjayaMantraArticle:Article={
       "heading": "How should mrityor mukshiya ma amritat be understood?",
       "paragraphs": [
         "Mṛtyor mukṣīya is a prayer: may I be released from death. Mā amṛtāt adds, in the received devotional understanding, 'not from immortality' or 'may I not be separated from the deathless.' The juxtaposition is important. What is requested is not merely escape from a frightening event but closeness to the imperishable.",
-        "The Sanskrit has been interpreted in different ways by translators and traditional expositors, particularly the relation between liberation from death and the deathless state. This guide retains the prayer's direction without pretending that a brief English paraphrase exhausts the Vedic words.",
+        "Translators differ over how the last words of the mantra connect release from death with immortality.",
         "It would be misleading to market the line as a biological guarantee. Every human body remains subject to mortality, and religious chanting should never replace medical care. The enduring meaning is the seeker's appeal to Rudra for protection, spiritual steadiness and liberation."
       ]
     },
@@ -164,7 +164,7 @@ export const mahamrityunjayaMantraArticle:Article={
     },
     {
       "id": "a-rudranada-reading-ripeness-and-release",
-      "heading": "A RudraNāda reading: ripeness and release",
+      "heading": "Ripeness and release",
       "paragraphs": [
         "The Tryambakam verse can be spoken in a moment of fear, but it also deserves a place in quiet reflection. The world nourishes the fruit until it is ready to separate from the stem. That simple image joins the nourishment named earlier in the mantra with its longing for freedom.",
         "RudraNāda hears in the verse a movement from fragrance and fullness to release. The prayer honors life, and yet asks not to be bound by the fear of losing it. Devotion gives words to that tension without pretending every question has become easy.",

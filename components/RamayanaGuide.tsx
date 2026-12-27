@@ -1,3 +1,4 @@
+import {EditionNotes} from '@/components/EditionNotes';
 import Link from 'next/link';
 import {GuideText} from '@/components/GuideText';
 import {kandaGuides,ramayanaSources,type GuideSection,type GuideLink,type KandaGuide} from '@/lib/ramayana';
@@ -8,11 +9,10 @@ export function GuideContents({items}:{items:{id:string;heading:string}[]}){
   </nav>;
 }
 
-export function GuideSections({sections,guide}:{sections:GuideSection[];guide?:KandaGuide}){
+export function GuideSections({sections}:{sections:GuideSection[]}){
   return <div className="guideProse">{sections.map(section=><section id={section.id} key={section.id}>
     <h2>{section.heading}</h2>
     {section.paragraphs.map((paragraph,index)=><p key={index}><GuideText text={paragraph}/></p>)}
-    {section.reference&&guide&&<p className="guideReference"><a href={ramayanaSources[guide.sourceKey].href}>Source: {guide.name}, {section.reference.includes('–')?'sargas':'sarga'} {section.reference}</a><span> · Edition identified below</span></p>}
   </section>)}</div>;
 }
 
@@ -21,18 +21,17 @@ export function KandaDirectory({current}:{current?:string}){
     <Link href={'/ramayana/'+guide.slug} aria-current={current===guide.slug?'page':undefined}>
       <span className="kandaNumber">{String(guide.number).padStart(2,'0')}</span>
       <div><span className="kandaName">{guide.name}</span><span className="kandaDescription">{guide.title.split(': ')[1]}</span></div>
-      <span aria-hidden="true">↗</span>
+      <span aria-hidden="true">→</span>
     </Link>
   </li>)}</ol>;
 }
 
-export function GuideSources({sourceKeys,editionNote}:{sourceKeys:string[];editionNote?:string}){
-  return <section id="sources" className="guideSources">
-    <div className="eyebrow">Read the sources</div><h2>Texts, editions and references</h2>
-    {editionNote&&<p>{editionNote}</p>}
-    <ul>{sourceKeys.map(key=>{const source=ramayanaSources[key];return <li key={key}><a href={source.href}>{source.label} ↗</a><p>{source.note}</p></li>})}</ul>
-    <p>Our narrative summaries and reflections are original prose. Translations and commentary at the linked sources remain the work of their named authors. The chapter maps help you locate passages; they do not replace reading the full text.</p>
-  </section>;
+export function GuideSources({sourceKeys,guide}:{sourceKeys:string[];guide?:KandaGuide}){
+  return <EditionNotes sources={sourceKeys.map(key=>ramayanaSources[key])} notes={guide?[guide.editionNote]:['The first six Kandas follow the sarga numbering of the translations by Desiraju Hanumanta Rao and K. M. K. Murthy. For Uttara Kanda we follow Hari Prasad Shastri’s numbering.']}>
+    {guide&&<><h3>Passage references</h3><ul className="editionPassages">
+      {guide.sections.filter(s=>s.reference).map(s=><li key={s.id}><a href={'#'+s.id}>{s.heading}</a><span>{s.reference?.includes('–')?'Sargas':'Sarga'} {s.reference}</span></li>)}
+    </ul></>}
+  </EditionNotes>;
 }
 
 export function GuideRelated({links}:{links:GuideLink[]}){
@@ -41,13 +40,11 @@ export function GuideRelated({links}:{links:GuideLink[]}){
 
 export function KandaReadingMap({guide}:{guide:KandaGuide}){
   return <section id="chapter-guide" className="guideReadingMap">
-    <div className="eyebrow">Read at your own pace</div><h2>{guide.name}: chapter-range guide</h2>
-    <p>The ranges follow the source edition below. Each row groups a continuous part of the story; together they cover its main numbered chapter sequence.</p>
+    <h2>Sargas of {guide.name}</h2>
     <div className="guideTableScroll" role="region" aria-label={guide.name+' chapter ranges'} tabIndex={0}>
-      <table><caption>{guide.chapterCount} main numbered sargas{guide.number===7?' plus the supplementary groups noted below':''}</caption><thead><tr><th scope="col">Sargas</th><th scope="col">What happens</th></tr></thead>
+      <table><caption>{guide.chapterCount} main numbered sargas{guide.number===7?' and supplementary chapters':''}</caption><thead><tr><th scope="col">Sargas</th><th scope="col">What happens</th></tr></thead>
       <tbody>{guide.readingMap.map(row=><tr key={row.from}><th scope="row">{row.from===row.to?row.from:`${row.from}–${row.to}`}</th><td><strong>{row.title}</strong><p>{row.summary}</p></td></tr>)}</tbody></table>
     </div>
-    <p className="guideReference"><a href={ramayanaSources[guide.sourceKey].href}>Open the {guide.name} source contents and choose a sarga ↗</a></p>
   </section>;
 }
 

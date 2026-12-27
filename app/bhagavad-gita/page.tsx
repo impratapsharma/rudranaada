@@ -1,11 +1,11 @@
+import {EditionNotes} from '@/components/EditionNotes';
 import type {Metadata} from 'next';
 import Link from 'next/link';
 import {Breadcrumbs} from '@/components/Breadcrumbs';
 import {JsonLd} from '@/components/JsonLd';
-import {FaqSection} from '@/components/FaqSection';
 import {site} from '@/lib/site';
 
-const updatedAt='2026-12-23';
+const updatedAt='2026-12-27';
 
 export const metadata:Metadata={
   title:'Bhagavad Gita: 18 Chapters, Meaning & Key Teachings',
@@ -63,15 +63,6 @@ const keyVerses=[
   ['18.73','Arjuna’s response is practical: his confusion has been dispelled and he is ready to act. The Gita ends the crisis by returning him to responsibility.']
 ];
 
-const faq=[
-  {question:'What is the Bhagavad Gita?',answer:'The Bhagavad Gita is a dialogue between Sri Krishna and Arjuna within the Bhishma Parva of the Mahabharata. It begins just before the Kurukshetra war, when Arjuna is overcome by grief and moral confusion.'},
-  {question:'How many chapters are in the Bhagavad Gita?',answer:'The Bhagavad Gita has 18 chapters. The commonly received text is usually counted as 700 verses, although manuscript and recension traditions can produce a small variation in verse counting.'},
-  {question:'Is the Bhagavad Gita only about Karma Yoga?',answer:'No. Karma Yoga is central, but the Gita also teaches knowledge, meditation, devotion, the Self, Ishvara, prakriti, the three gunas, renunciation and liberation. The text repeatedly integrates these themes rather than presenting them as sealed compartments.'},
-  {question:'Where is the Bhagavad Gita in the Mahabharata?',answer:'It occurs in the Bhishma Parva, immediately before the great war fully begins. Chapter numbering differs across editions and recensions, so verse references are more stable when citing the Gita itself by chapter and verse.'},
-  {question:'Did Adi Shankaracharya write a commentary on the Bhagavad Gita?',answer:'Yes. Shankara’s Bhagavad Gita Bhashya is the earliest known complete extant commentary on the Gita. Sringeri’s Advaita Sharada preserves the Sanskrit text and commentary online.'},
-  {question:'What is the best way to start reading the Bhagavad Gita?',answer:'Read the dialogue in sequence at least once. Chapter 2 gives a broad map, but later chapters refine and sometimes reframe earlier ideas. Use a reliable Sanskrit text and compare more than one traditional commentary when a verse carries major philosophical weight.'}
-];
-
 const sources=[
   ['Advaita Sharada · Sringeri','https://advaitasharada.sringeri.net/read/bhagavadgita-bhashya/1/','Sanskrit Bhagavad Gita Bhashya of Adi Shankaracharya with chapter navigation and traditional commentary.'],
   ['Sharada Granthalaya · Sringeri','https://books.sringeri.net/products/the-bhagavad-gita','Sringeri’s description of the Gita with the English translation of Adi Shankaracharya’s Bhashya by Alladi Mahadeva Sastri.'],
@@ -84,7 +75,6 @@ export default function Page(){
   return <article className="ramayanaGuide">
     <JsonLd data={[
       {'@context':'https://schema.org','@type':'Article',headline:'Bhagavad Gita: 18 Chapters, Meaning & Key Teachings',description:'A guide to the Bhagavad Gita, its place in the Mahabharata, 18 chapters and major teachings.',mainEntityOfPage:site.url+'/bhagavad-gita',dateModified:updatedAt,inLanguage:'en-IN',author:{'@type':'Person','@id':site.url+'/authors/pratap#person',name:'Pratap Sharma',url:site.url+'/authors/pratap'},publisher:{'@id':site.url+'/#organization'},citation},
-      {'@context':'https://schema.org','@type':'FAQPage',mainEntity:faq.map(item=>({'@type':'Question',name:item.question,acceptedAnswer:{'@type':'Answer',text:item.answer}}))}
     ]}/>
 
     <header className="guideHero shell">
@@ -92,7 +82,7 @@ export default function Page(){
       <h1>Bhagavad Gita</h1>
       <p className="guideDek">In chapter 2, Arjuna asks Krishna to be his teacher. By chapter 18, Krishna has one question for him. Has his confusion cleared?</p>
       <div className="scriptLinks"><a href="#eighteen-chapters">All 18 chapters</a><a href="#key-verses">Key verses</a><a href="#shankara">Shankara’s commentary</a></div>
-      <div className="guideMeta"><span>By <Link href="/authors/pratap">Pratap Sharma</Link></span><span>Updated <time dateTime={updatedAt}>23 December 2026</time></span></div>
+      <div className="guideMeta"><span>By <Link href="/authors/pratap">Pratap Sharma</Link></span><span>Updated <time dateTime={updatedAt}>27 December 2026</time></span></div>
     </header>
 
     <div className="shell guideLayout">
@@ -105,9 +95,7 @@ export default function Page(){
             <li><a href="#main-teachings">Main teachings</a></li>
             <li><a href="#key-verses">Key verses</a></li>
             <li><a href="#shankara">Shankara and the Gita</a></li>
-            <li><a href="#how-to-read">How to read it</a></li>
-            <li><a href="#questions">Questions</a></li>
-            <li><a href="#sources">Sources</a></li>
+            <li><a href="#how-to-read">Three verses to read together</a></li>
           </ol>
         </nav>
       </aside>
@@ -120,9 +108,7 @@ export default function Page(){
         </section>
 
         <section id="eighteen-chapters">
-          <div className="eyebrow">A reader’s map</div>
           <h2>The eighteen chapters of the Bhagavad Gita</h2>
-          <p>Chapter titles can vary slightly across editions and traditions. The names below follow the widely used Sanskrit chapter traditions. Their value is navigational: the argument of the Gita continues across chapters and should not be boxed into eighteen unrelated topics.</p>
           <div className="guideTableScroll" role="region" aria-label="Bhagavad Gita chapters" tabIndex={0}>
             <table>
               <caption>All 18 chapters with a short reading guide</caption>
@@ -146,15 +132,6 @@ export default function Page(){
         <section id="key-verses">
           <h2>Twelve key verses</h2>
           <div className="referenceList">{keyVerses.map(([verse,note])=><div className="referenceItem" key={verse}><div className="referenceVerse">Bhagavad Gita {verse}</div><p>{note}</p></div>)}</div>
-          <div className="guideRelated">
-            <h2>Related stories and music</h2>
-            <ul>
-              <li><Link href="/articles/why-krishna-showed-arjuna-vishvarupa-bhagavad-gita">Why Krishna showed Arjuna the Viśvarūpa →</Link></li>
-              <li><Link href="/music/uth-parth">Uth Parth: Kurukshetra, lyrics and Gita references →</Link></li>
-              <li><Link href="/deities/krishna">Explore the Krishna guide →</Link></li>
-              <li><Link href="/festivals/gita-jayanti">Gita Jayanti guide →</Link></li>
-            </ul>
-          </div>
         </section>
 
         <section id="shankara">
@@ -170,14 +147,17 @@ export default function Page(){
           <p>To compare commentaries, start with <Link href="/articles/bhagavad-gita-18-66-sarva-dharman-parityajya-meaning">Krishna’s invitation to take refuge in him</Link>.</p>
         </section>
 
-        <div id="questions"><FaqSection items={faq}/></div>
 
-        <section id="sources" className="guideSources">
-          <div className="eyebrow">Primary text and traditional references</div>
-          <h2>Sources used for this guide</h2>
-          <p>We favour stable institutional or scholarly text repositories for the Sanskrit and traditional commentary. Interpretive claims are identified as interpretation rather than silently presented as the only possible reading.</p>
-          <ul>{sources.map(([label,href,note])=><li key={href}><a href={href} target="_blank" rel="noreferrer"><strong>{label} ↗</strong></a><p>{note}</p></li>)}</ul>
-        </section>
+          <div className="guideRelated">
+            <h2>Related stories and music</h2>
+            <ul>
+              <li><Link href="/articles/why-krishna-showed-arjuna-vishvarupa-bhagavad-gita">Why Krishna showed Arjuna the Viśvarūpa →</Link></li>
+              <li><Link href="/music/uth-parth">Uth Parth: Kurukshetra, lyrics and Gita references →</Link></li>
+              <li><Link href="/deities/krishna">Explore the Krishna guide →</Link></li>
+              <li><Link href="/festivals/gita-jayanti">Gita Jayanti guide →</Link></li>
+            </ul>
+          </div>
+        <EditionNotes sources={sources.map(([label,href,note])=>({label,href,note}))} notes={['Chapter titles vary slightly across Sanskrit editions. Verse numbers here refer to the Gita’s own eighteen chapters.']}/>
       </div>
     </div>
   </article>;

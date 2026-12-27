@@ -36,15 +36,9 @@ function articleMarkdown(slug:string,kind:'article'|'festival'){
     '',
     'Canonical: '+canonical,
     '',
-    '## In brief',
-    '',
-    a.quickAnswer??a.description,
-    ''
   ];
-  if(a.keyTakeaways?.length){
-    lines.push('## Key takeaways','',...a.keyTakeaways.map(item=>'- '+item),'');
-  }
   for(const section of a.body){
+    if(section.heading==='In brief'||section.heading==='Research references')continue;
     if(section.heading)lines.push('## '+section.heading,'');
     lines.push(...section.paragraphs.flatMap(p=>[p,'']));
     if(section.table){
@@ -53,12 +47,8 @@ function articleMarkdown(slug:string,kind:'article'|'festival'){
     }
     if(section.items?.length)lines.push(...section.items.map(item=>'- '+item),'');
   }
-  if(a.faq?.length){
-    lines.push('## Questions readers ask','');
-    for(const item of a.faq)lines.push('### '+item.question,'',item.answer,'');
-  }
-  if(a.sources?.length)lines.push('## Sources','',...a.sources.map(sourceLine),'');
   if(a.relatedLinks?.length)lines.push('## Continue reading','',...a.relatedLinks.map(link=>'- ['+link.label+']('+site.url+link.href+')'),'');
+  if(a.sources?.length)lines.push('## Edition notes and sources','',...a.sources.map(sourceLine),'');
   return lines.join('\n');
 }
 
@@ -70,23 +60,21 @@ function ramayanaMarkdown(kanda?:string){
     const lines=[
       '# '+guide.title,'','> '+guide.dek,'',
       'Canonical: '+site.url+'/ramayana/'+guide.slug,'',
-      '## '+guide.name+' in brief','',guide.summary,''
     ];
     for(const section of guide.sections){
       lines.push('## '+section.heading,'',...section.paragraphs.flatMap(p=>[p,'']));
-      if(section.reference)lines.push('Reference: '+guide.name+', '+section.reference,'');
     }
     lines.push('## Chapter-range guide','');
     for(const row of guide.readingMap)lines.push('- **'+(row.from===row.to?row.from:row.from+'–'+row.to)+': '+row.title+'** — '+row.summary);
-    lines.push('','## Questions readers ask','');
-    for(const item of guide.questions)lines.push('### '+item.question,'',item.answer,'');
-    lines.push('## Sources','');
+    lines.push('','## All seven Kandas','');
+    for(const item of kandaGuides)lines.push('- ['+item.name+']('+site.url+'/ramayana/'+item.slug+')');
+    lines.push('','## Edition notes and sources','',guide.editionNote,'');
+    for(const section of guide.sections)if(section.reference)lines.push('- '+section.heading+' · '+section.reference);
+    lines.push('');
     for(const key of sourceKeys){
       const source=ramayanaSources[key];
       lines.push('- ['+source.label+']('+source.href+') — '+source.note);
     }
-    lines.push('','## All seven Kandas','');
-    for(const item of kandaGuides)lines.push('- ['+item.name+']('+site.url+'/ramayana/'+item.slug+')');
     return lines.join('\n');
   }
 
@@ -94,15 +82,12 @@ function ramayanaMarkdown(kanda?:string){
   const lines=[
     '# '+guide.title,'','> '+guide.dek,'',
     'Canonical: '+site.url+'/ramayana','',
-    '## In brief','',guide.summary,'',
     '## The seven Kandas',''
   ];
   for(const item of kandaGuides)lines.push('- ['+item.name+']('+site.url+'/ramayana/'+item.slug+') — '+item.title);
   lines.push('');
   for(const section of guide.sections)lines.push('## '+section.heading,'',...section.paragraphs.flatMap(p=>[p,'']));
-  lines.push('## Questions readers ask','');
-  for(const item of guide.questions)lines.push('### '+item.question,'',item.answer,'');
-  lines.push('## Sources','');
+  lines.push('## Edition notes and sources','');
   for(const source of Object.values(ramayanaSources))lines.push('- ['+source.label+']('+source.href+') — '+source.note);
   return lines.join('\n');
 }
@@ -159,7 +144,6 @@ function musicMarkdown(slug:string){
     if(m.description)lines.push('## About the song','',m.description,'');
     return lines.join('\n');
   }
-  lines.push('## In brief','',rich.quickAnswer,'','## Key takeaways','',...rich.keyTakeaways.map(item=>'- '+item),'');
   lines.push('## '+rich.contextHeading,'',...rich.context.flatMap(p=>[p,'']));
   lines.push('## Lyrics','');
   for(const section of rich.lyrics){
@@ -168,13 +152,11 @@ function musicMarkdown(slug:string){
   }
   lines.push('## '+rich.meaningsHeading,'');
   for(const item of rich.meanings)lines.push('### '+item.heading,'',item.text,'');
-  lines.push('## '+rich.referencesHeading,'');
+  lines.push('## Edition notes and sources','');
   for(const ref of rich.references){
     const href=ref.url??resolveSourceHref(ref.source??ref.verse);
     lines.push('- **'+ref.verse+' · '+ref.title+'** — '+ref.note+(href?' ['+(ref.source??'Source')+']('+href+')':''));
   }
-  lines.push('','## Questions listeners ask','');
-  for(const item of rich.faq)lines.push('### '+item.question,'',item.answer,'');
   return lines.join('\n');
 }
 

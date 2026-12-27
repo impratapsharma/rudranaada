@@ -3,7 +3,7 @@ export const mahishasuramardiniArticle:Article={
   "slug": "mahishasuramardini-devi-mahatmya-story-meaning",
   "title": "Mahishasuramardini: Devi’s Victory and the Meaning of Durga’s Form",
   "seoTitle": "Mahishasuramardini Story & Meaning | Devi Mahatmya",
-  "dek": "When the devas could no longer protect their realm, the Divine Mother appeared in radiance. Her victory over Mahishasura endures in scripture, worship and song.",
+  "dek": "Shiva gives her a trishula. Vishnu gives her a chakra. As the devas gather around the Goddess, each offers a weapon for the battle with Mahishasura.",
   "description": "Read Mahishasuramardini’s story in Devi Mahatmya chapters 2–4, her lion and weapons, Sringeri Navratri tradition and the meaning of Durga’s victory.",
   "publishedAt": "2026-12-03",
   "readingMinutes": 15,
@@ -68,7 +68,7 @@ export const mahishasuramardiniArticle:Article={
       "paragraphs": [
         "In Devi Mahatmya chapter 2 the devas offer weapons and emblems to the newly manifest Goddess. Shiva gives the trident, Vishnu the discus, and others contribute their own insignia and instruments. Himavan gives the lion. These details explain why temple images of Mahishasuramardini often show several arms holding distinctive attributes, with a lion alongside her.",
         "The image expresses many forms of divine capacity united in the Mother. A trident and discus are not simply props. They remind the worshipper that the power revered in different divine forms is present in her. The precise number of arms and arrangement of weapons differ among regional sculpture, ritual manuals, painting and household images. One icon need not be forced upon every tradition.",
-        "RudraNāda’s accompanying illustrations deliberately use the lotus, rays of light and the lion as symbols. They do not pretend to reproduce the physical details of a historical encounter or a prescribed temple murti."
+        "The lion beside Durga recalls Himavat’s gift as the devas prepare her for battle."
       ]
     },
     {
@@ -150,7 +150,7 @@ export const mahishasuramardiniArticle:Article={
     },
     {
       "id": "a-rudranada-reflection-the-strength-that-protects",
-      "heading": "A RudraNāda reflection: the strength that protects",
+      "heading": "The strength that protects",
       "paragraphs": [
         "The Goddess is often shown at the most dramatic moment of victory. The image is arresting, and it deserves its place in art. But the text begins before that moment, with beings who have nowhere left to turn. And it continues afterward, when the rescued devas bend their heads and offer thanks.",
         "The beginning and ending illuminate the center. Divine strength is invoked because beings are in danger. The force of the Mother is remembered through the safety it restores. When the battle ends, the sound becomes praise. This movement from fear to gratitude is one reason the Devi Mahatmya remains alive wherever its words are chanted.",

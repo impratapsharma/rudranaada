@@ -8,7 +8,7 @@ export const metadata:Metadata={title:'Original Devotional Music',description:'L
 
 export default function Page(){return <>
   <Heading name="Music" path="/music" title="Devotional music">
-    <p>Play a song here or open its cover for lyrics and background where available. <a className="ink" href={site.youtube}>RudraNāda on YouTube ↗</a></p>
+    <p><a className="ink" href={site.youtube}>RudraNāda on YouTube ↗</a></p>
   </Heading>
   <section className="shell edition"><MusicCatalogue entries={music}/></section>
 </>}

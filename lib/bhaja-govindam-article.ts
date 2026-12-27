@@ -20,7 +20,7 @@ export const bhajaGovindamArticle:Article={
   slug:'bhaja-govindam-meaning-adi-shankaracharya',
   title:'Bhaja Govindam: Meaning and Sri Adi Shankaracharya’s Teaching',
   seoTitle:'Bhaja Govindam Meaning: Adi Shankaracharya’s Teaching',
-  dek:'Worship Govinda. Remember what lasts. Sri Adi Shankaracharya’s beloved hymn brings devotion, discernment and the urgency of spiritual practice into ordinary life.',
+  dek:'A student of grammar is repeating a rule when Shankara hears him. The story behind Bhaja Govindam begins with an interruption.',
   description:'Explore the meaning of Bhaja Govindam, also called Moha Mudgara: Govinda, satsanga, detachment, bhakti, Advaita and the Guru, with Sringeri references.',
   publishedAt:'2026-10-23',
   readingMinutes:15,

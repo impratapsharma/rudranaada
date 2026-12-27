@@ -1,3 +1,4 @@
+import {EditionNotes} from '@/components/EditionNotes';
 import {GuideRelated} from '@/components/RamayanaGuide';
 import {ramayanaConnections} from '@/lib/ramayana';
 import type {Metadata} from 'next';
@@ -37,6 +38,7 @@ export default async function Page({params}:{params:Promise<{slug:string}>}){
   if(!m)notFound();
   const rich=getRichMusic(m.slug);
   const displayTitle=rich?.displayTitle ?? getDisplayTitle(m.slug,m.title);
+  const fullRecording=m.format==='short'&&m.relatedVideoId?music.find(v=>v.videoId===m.relatedVideoId&&v.format==='video'):undefined;
   const related=music.filter(v=>v.videoId!==m.videoId&&v.format==='video'&&v.themes.some(t=>m.themes.includes(t))).sort((a,b)=>Number(b.videoId===m.relatedVideoId)-Number(a.videoId===m.relatedVideoId)).slice(0,3);
   const hubs=deityHubs.filter(d=>m.themes.some(t=>t.toLowerCase()===d.name.toLowerCase()));
   const referenceUrls=rich?[...new Set(rich.references.map(ref=>ref.url??resolveSourceHref(ref.source??ref.verse)).filter((url):url is string=>Boolean(url)))]:[];
@@ -72,25 +74,19 @@ export default async function Page({params}:{params:Promise<{slug:string}>}){
         <iframe src={`https://www.youtube-nocookie.com/embed/${m.videoId}`} title={m.title} allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen referrerPolicy="strict-origin-when-cross-origin"/>
       </div>
       <div className="heroActions">
+        {fullRecording&&<Link className="button" href={'/music/'+fullRecording.slug}>Listen to the full recording →</Link>}
         <a className="button" href={m.youtubeUrl} target="_blank" rel="noreferrer">Watch on YouTube ↗</a>
         {m.themes.includes('Mahabharata') && <Link className="button buttonGhost" href="/mahabharata">Explore Mahabharata</Link>}
         {!m.themes.includes('Mahabharata') && <Link className="button buttonGhost" href="/music">Explore all music</Link>}
       </div>
 
       {rich ? <>
-        <section className="answerBlock">
-          <div className="eyebrow">In brief</div>
-          <p className="answerLead">{rich.quickAnswer}</p>
-          <ul>{rich.keyTakeaways.map(item=><li key={item}>{item}</li>)}</ul>
-        </section>
-        <div className="callout richNote"><strong>Before you read</strong><p>{rich.editorialNote}</p></div>
-
         <div className="articleBody">
           <h2>{rich.contextHeading}</h2>
           {rich.context.map((paragraph,index)=><p key={index}>{paragraph}</p>)}
 
           <h2>The lyrics</h2>
-          <p className="sectionIntro">{rich.lyricsIntro}</p>
+
           <div className="lyrics">
             {rich.lyrics.map(section=><section className="lyricSection" key={section.label}>
               <h3>{section.label}</h3>
@@ -104,31 +100,16 @@ export default async function Page({params}:{params:Promise<{slug:string}>}){
             {rich.meanings.map(item=><section className="meaningCard" key={item.heading}><h3>{item.heading}</h3><p>{item.text}</p></section>)}
           </div>
 
-          <h2>{rich.referencesHeading}</h2>
-          <p className="sectionIntro">{rich.referencesIntro}</p>
-          <div className="referenceList">
-            {rich.references.map(ref=><section className="referenceItem" key={ref.verse}>
-              <div className="referenceVerse">{ref.verse}</div>
-              <h3>{ref.title}</h3>
-              <p>{ref.note}</p>
-              {(()=>{const sourceLabel=ref.source ?? 'Reference checked: IIT Kanpur Gita Supersite';const href=ref.url??resolveSourceHref(sourceLabel)??resolveSourceHref(ref.verse);return <div className="referenceSource">{href?<a href={href} target="_blank" rel="noreferrer">{sourceLabel} ↗</a>:sourceLabel}</div>})()}
-            </section>)}
-          </div>
-
-          <h2>Questions listeners ask</h2>
-          <div className="faqList">
-            {rich.faq.map(item=><details key={item.question}><summary>{item.question}</summary><p>{item.answer}</p></details>)}
-          </div>
-
-          <div className="sourceNote">{rich.sourceNote}</div>
         </div>
-      </> : m.description && <div className="articleBody"><h2>About the song</h2><div className="releaseDescription">{m.description}</div></div>}
+            </> : m.format!=='short' && m.description && <div className="articleBody"><h2>About the song</h2><div className="releaseDescription">{m.description}</div></div>}
 
       {ramayanaConnections[m.slug]&&<GuideRelated links={ramayanaConnections[m.slug]}/>}
       <div className="tagRow">{m.themes.map(t=><span className="tag" key={t}>{t}</span>)}</div>
       {hubs.length>0&&<div className="heroActions">{hubs.map(d=><Link key={d.slug} href={'/deities/'+d.slug}>Explore {d.name} →</Link>)}</div>}
+      {rich&&<EditionNotes notes={m.slug==='uth-parth'?['The lyrics give voice to Krishna in RudraNāda’s own words. The passages below inspired the song.']:m.slug==='kalabhairava-ashtakam'?['The hymn is traditionally attributed to Adi Shankaracharya. This recording sets the Sanskrit verses to music in the Carnatic tradition.']:[]}
+        sources={rich.references.map(ref=>({label:ref.verse+' · '+ref.title,href:ref.url??resolveSourceHref(ref.source??ref.verse),note:ref.note+(ref.source?' '+ref.source:'')}))}/>}
     </article>
 
-    {related.length>0&&<section className="section"><div className="shell"><div className="sectionHead"><div><div className="eyebrow">Stay in this world</div><h2>More from the same story-world</h2></div></div><div className="grid3">{related.map(v=><MusicCard key={v.videoId} entry={v}/>)}</div></div></section>}
+    {related.length>0&&<section className="section"><div className="shell"><div className="sectionHead"><div><h2>Related music</h2></div></div><div className="grid3">{related.map(v=><MusicCard key={v.videoId} entry={v}/>)}</div></div></section>}
   </>;
 }

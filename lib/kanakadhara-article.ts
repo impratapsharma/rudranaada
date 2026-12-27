@@ -4,7 +4,7 @@ export const kanakadharaArticle:Article={
   "slug": "kanakadhara-stotram-meaning-story-lakshmi",
   "title": "Kanakadhara Stotram: Meaning, the Golden Gooseberry Story and Mahalakshmi’s Grace",
   "seoTitle": "Kanakadhara Stotram Meaning, Story & Verses | Lakshmi",
-  "dek": "A poor woman gave her last gooseberry. Sri Adi Shankaracharya answered with a prayer to Mahalakshmi. The hymn remembers both the gift and the grace.",
+  "dek": "In the traditional account of Shankara’s childhood, a woman searching her home for alms finds a single dried amalaka. She puts it in the young student’s bowl.",
   "description": "Explore Kanakadhara Stotram meaning, Sri Adi Shankaracharya’s golden gooseberry story, Lakshmi’s compassionate glance, key verses and the 18-versus-21-verse tradition.",
   "publishedAt": "2026-10-24",
   "readingMinutes": 15,
