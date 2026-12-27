@@ -6,11 +6,9 @@ import {fullSongs} from '@/lib/content';
 import {MusicCard} from '@/components/MusicCard';
 import {JsonLd} from '@/components/JsonLd';
 import {site} from '@/lib/site';
-import {FaqSection} from '@/components/FaqSection';
-import {getHubEnhancement} from '@/lib/hub-enhancements';
 import {parvaDirectoryPath,parvaHref} from '@/lib/mahabharata-parvas';
-import {SourcePanel} from '@/components/SourcePanel';
-import {hubSources,citationUrls} from '@/lib/source-links';
+import {EditionNotes} from '@/components/EditionNotes';
+import {mahabharataHubSources,citationUrls} from '@/lib/source-links';
 
 export const metadata:Metadata={title:'Mahabharata: Stories, Characters & RudraNāda Music',description:'Explore the Mahabharata through Krishna, Arjuna, Karna, Abhimanyu, Draupadi, Bhishma, Kurukshetra, the Bhagavad Gita and RudraNāda music.',alternates:{canonical:'/mahabharata',types:{'text/markdown':'/markdown/mahabharata'}},robots:{index:true,follow:true}};
 
@@ -36,10 +34,9 @@ const parvas=[
 ];
 const battles=[['1–10','Bhishma leads the Kauravas. On the tenth day Arjuna advances with Shikhandi.'],['11–15','Drona takes command. Abhimanyu dies on day 13 and Arjuna pursues Jayadratha the next day.'],['16–17','Karna leads the army until his duel with Arjuna.'],['18','Yudhishthira kills Shalya. Bhima faces Duryodhana by the lake.']];
 export default function Page(){
-  const enhancement=getHubEnhancement('mahabharata');
   const releases=fullSongs.filter(v=>v.themes.includes('Mahabharata'));
   const uthParth=releases.find(v=>v.slug==='uth-parth');
-  const sources=[...(hubSources.mahabharata??[]),{label:'Mahabharata · K. M. Ganguli translation, Books 1–18',href:'https://sacred-texts.com/categories/mahabharata',note:'Books 6–9 cover the battle. The genealogy below follows the royal line of succession.'}];
+  const sources=mahabharataHubSources;
   const citations=citationUrls(sources);
   return <>
     <JsonLd data={{'@context':'https://schema.org','@type':'CollectionPage',name:'Mahabharata | RudraNāda',description:'RudraNāda music and story pathways through the Mahabharata.',url:site.url+'/mahabharata',mainEntity:{'@type':'ItemList',itemListElement:releases.map((v,index)=>({'@type':'ListItem',position:index+1,name:v.title,url:site.url+'/music/'+v.slug}))},citation:citations}}/>
@@ -67,11 +64,10 @@ export default function Page(){
         <p>The five Pandavas marry Draupadi. Arjuna also marries Subhadra, Krishna’s sister. Their son Abhimanyu marries Uttara. Abhimanyu and Uttara’s son Parikshit succeeds Yudhishthira.</p>
         <div className="illustrated kin"><img loading="lazy" src="/images/edition/kunti-karna.webp" alt="Kunti speaks to Karna on the riverbank"/><div><h3>Where does Karna fit in?</h3><p>Before she married Pandu, Kunti gave birth to Karna. On the eve of the war she asks him to join his younger brothers. He makes her a promise about four of them.</p><Link className="ink" href="/articles/karna-mahabharata-story-text-popular-retellings">Read Karna’s answer to Kunti →</Link></div></div>
       </section>
-      <section id="parvas"><h2>The 18 Parvas</h2><p>Read the epic in order. The first detailed guides are now available, with the remaining books listed in the reading sequence.</p><div className="books">{parvas.map(([name,summary],i)=><details key={name}><summary><b>{String(i+1).padStart(2,'0')}</b> {name} Parva</summary><p>{summary}</p>{parvaHref(i+1)?<Link className="ink" href={parvaHref(i+1)!}>Read {name} Parva →</Link>:<Link className="ink" href={parvaDirectoryPath+'#'+name.toLowerCase()+'-parva'}>View in reading order →</Link>}{i===5&&<Link className="ink" href="/bhagavad-gita">Bhagavad Gita →</Link>}{i===12&&<Link className="ink" href="/stotrams/vishnu-sahasranama">Vishnu Sahasranama →</Link>}</details>)}</div><p><Link className="ink" href={parvaDirectoryPath}>Explore the Mahabharata library →</Link></p></section>
+      <section id="parvas"><h2>The 18 Parvas</h2><p>The story spans eighteen books, from the Bharata dynasty’s origins to Yudhishthira’s final journey.</p><div className="books">{parvas.map(([name,summary],i)=><details key={name}><summary><b>{String(i+1).padStart(2,'0')}</b> {name} Parva</summary><p>{summary}</p>{parvaHref(i+1)?<Link className="ink" href={parvaHref(i+1)!}>Read {name} Parva →</Link>:null}{i===5&&<Link className="ink" href="/bhagavad-gita">Bhagavad Gita →</Link>}{i===12&&<Link className="ink" href="/stotrams/vishnu-sahasranama">Vishnu Sahasranama →</Link>}</details>)}</div><p><Link className="ink" href={parvaDirectoryPath}>Explore the Mahabharata library →</Link></p></section>
       <section id="war"><h2>The war at Kurukshetra</h2>{battles.map(([days,event])=><div className="timeline" key={days}><b>{days==='18'?'Day':'Days'} {days}</b><span>{event}</span></div>)}</section>
       <section id="songs"><h2>Characters in song <Link href="/music">All music →</Link></h2><div className="grid3">{releases.map(v=><MusicCard key={v.videoId} entry={v}/>)}</div></section>
+      <EditionNotes sources={sources} notes={['The Mahabharata is traditionally attributed to Bhagavan Veda Vyasa. Regional and manuscript traditions preserve different readings; the Bhandarkar Critical Edition compares that manuscript evidence.']}/>
     </div>
-    <section className="section"><div className="shell"><div className="hubLongform"><FaqSection items={enhancement.faq}/></div></div></section>
-    <SourcePanel sources={sources}/>
   </>
 }

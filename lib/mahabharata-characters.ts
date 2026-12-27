@@ -22,11 +22,15 @@ export type Group = keyof typeof characterGroups;
 const parvas = ['','Adi','Sabha','Vana','Virata','Udyoga','Bhishma','Drona','Karna','Shalya','Sauptika','Stri','Shanti','Anushasana','Ashvamedhika','Ashramavasika','Mausala','Mahaprasthanika','Svargarohana'];
 export const parvaName = (book:number) => `${parvas[book]} Parva`;
 export const parvaUrl = (book:number) => `https://www.mahabharataonline.com/translation/index${book}.php`;
+export const characterEditionNotes=[
+  'The directory brings together narrative profiles and names recorded in the Sanskrit Kaurava catalogues. Variant spellings and repeated names do not necessarily identify distinct individuals.',
+  'Parva links lead to the corresponding stories or to the book in the reading order. The roster preserves the references to its particular Sanskrit witnesses.'
+];
 export const characterSources = [
   {label:'GRETIL · Sanskrit Critical Edition, Adi Parva 1.108',href:'https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b01/b01c108.htm',note:'Primary Sanskrit roster of Dhritarashtra’s sons. Repeated names are indexed once.'},
   {label:'Kumbhakonam Southern recension · Adi Parva 1.131',href:'https://www.itihasa.io/mahabharata/1/131',note:'A second textual witness; additional readings are marked, rather than assumed to represent distinct individuals.'},
   {label:'K. M. Ganguli · Adi Parva, Section CXVII',href:'https://www.wisdomlib.org/hinduism/book/the-mahabharata-mohan/d/doc4110.html',note:'English rendering of the Kaurava name list; spellings vary between editions.'},
-  {label:'Mahabharata · K. M. Ganguli English translation (1883–1896)',href:'https://www.mahabharataonline.com/translation/',note:'Reading references below identify the Parva and episode in this older complete translation. Chapter numbering can differ across editions.'},
+  {label:'Mahabharata · K. M. Ganguli English translation (1883–1896)',href:'https://www.mahabharataonline.com/translation/',note:'English translation; Parva names and narrative episodes follow its order. Chapter numbering can differ across editions.'},
   {label:'Sanskrit Documents · Critical Edition and Southern Recension',href:'https://sanskritdocuments.org/mirrors/mahabharata/',note:'Sanskrit parallel texts for comparing readings across editions.'},
   {label:'Bhandarkar Oriental Research Institute · The Mahabharata',href:'https://bori.ac.in/department/mahabharata/',note:'Background on the Critical Edition and the manuscript tradition. This directory is not a verse-by-verse Critical Edition concordance.'},
 ];
