@@ -7,7 +7,12 @@ export const hanumanForgotPowersArticle:Article={
   dek:'On the shore, the vanaras measure how far each can leap. Hanuman sits quietly until Jambavan begins to tell him the story of his own childhood.',
   description:'Why did Hanuman forget his powers, who reminded him, and what did the curse mean? Read the Ramayana account of Jambavan, Hanuman’s strength and the leap to Lanka.',
   publishedAt:'2026-09-24',
-  updatedAt:'2026-10-04',
+  updatedAt:'2026-12-28',
+  readingLinks:[
+    {label:'The sages’ curse',href:'#curse'},
+    {label:'Jambavan’s words',href:'#jambavan'},
+    {label:'The leap to Lanka',href:'/ramayana/sundara-kanda'}
+  ],
   readingMinutes:14,
   category:'Ramayana',
   author:'Pratap Sharma',
@@ -22,12 +27,10 @@ export const hanumanForgotPowersArticle:Article={
   ],
   body:[
     {paragraphs:[
-      'Hanuman forgot the full measure of his strength because sages cursed him after his extraordinary childhood powers repeatedly disturbed their hermitages. The curse did not permanently remove his abilities. It clouded his awareness of them until his own greatness was recalled to him.',
-      'That moment comes when the search for Sita reaches the ocean. While the other vanaras measure how far they can leap, Hanuman remains quiet. Jambavan turns to him, recounts his extraordinary birth and childhood, and awakens the hero who will cross the sea to Lanka.',
-      'There is an important textual detail that popular retellings often miss: the famous awakening scene and the full explanation of the curse occur in different parts of the Ramayana.'
+      'As a child, Hanuman disturbed the sages at their hermitages. They cursed him to forget the extent of his strength until someone reminded him of it. On the shore, with the search for Sita at a standstill, Jambavan does just that.',
+      'We hear Jambavan speak in the Kishkindha Kanda. Only much later, when Agastya tells Rama about Hanuman’s childhood in the Uttara Kanda, do we learn why those words were needed.'
     ]},
-    {heading:'Did Hanuman really forget his powers?',paragraphs:[
-      'Yes. The Valmiki Ramayana contains an explicit tradition that Hanuman did not know the full measure of his own strength because of a curse. The explanation comes in the Uttara Kanda, after the main war and return to Ayodhya.',
+    {id:'curse',heading:'What did the sages take away?',paragraphs:[
       'In Uttara Kanda 36, the sage Agastya recounts Hanuman’s childhood to Rama. Young Hanuman has already received remarkable boons. His energy is enormous and his sense of restraint has not caught up with it.',
       'He enters the hermitages of sages and disrupts their lives, damaging sacrificial implements, bark garments and other objects. Eventually, sages belonging to the lineages of Bhrigu and Angiras respond.',
       'Their curse is unusually precise. Hanuman will remain unaware of the strength by which he has been troubling them. But when his own glory is recalled to him, that strength will grow again.',
@@ -52,7 +55,7 @@ export const hanumanForgotPowersArticle:Article={
       'One by one, the vanara heroes state how far they can leap. Jambavan acknowledges that his youthful strength has diminished. Angada believes he can cross a vast distance but is uncertain whether he can return. Hanuman, meanwhile, has been sitting quietly.',
       'Jambavan notices. In [Kishkindha Kanda, Sarga 66](/ramayana/kishkindha-kanda#jambavan), he turns toward Hanuman and asks why he is silent. Then he begins to tell Hanuman who he is.'
     ]},
-    {heading:'What does Jambavan actually tell Hanuman?',paragraphs:[
+    {id:'jambavan',heading:'What does Jambavan tell Hanuman?',paragraphs:[
       'Jambavan does more than offer encouragement. He reconstructs Hanuman’s identity through memory.',
       'He recalls Anjana, Vayu, Hanuman’s extraordinary speed, his childhood flight toward the sun, Indra’s thunderbolt and the protections associated with him. Then Jambavan turns memory toward purpose: Hanuman possesses the strength needed for the task before them.',
       'This is richer than a modern confidence speech. Jambavan possesses knowledge that the younger hero does not presently bring to bear. He knows the past, he knows the mission, and he knows that this person and this task belong together.',

@@ -18,6 +18,7 @@ export type Article={
   tags:string[];
   body:ArticleSection[];
   sources?:ArticleSource[];
+  readingLinks?:ArticleLink[];
   relatedLinks?:ArticleLink[];
   quickAnswer?:string;
   keyTakeaways?:string[];

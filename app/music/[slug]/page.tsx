@@ -65,6 +65,12 @@ export default async function Page({params}:{params:Promise<{slug:string}>}){
       <div className="eyebrow">{m.eyebrow}</div>
       <h1>{displayTitle}</h1>
       <p className="lede">{rich?.dek ?? m.summary}</p>
+      {m.slug==='kalabhairava-ashtakam'&&<nav className="scriptLinks" aria-label="Read along">
+        <Link href="/stotrams/kalabhairava-ashtakam">Roman text</Link>
+        <Link href="/stotrams/kalabhairava-ashtakam/telugu">తెలుగు</Link>
+        <Link href="/stotrams/kalabhairava-ashtakam/kannada">ಕನ್ನಡ</Link>
+        <Link href="/stotrams/kalabhairava-ashtakam/hindi">देवनागरी</Link>
+      </nav>}
       <div className="articleMeta">
         <span>{m.format==='short'?'YouTube Short':'Full video'}</span>
         <span>{formatDuration(m.durationSeconds)}</span>
