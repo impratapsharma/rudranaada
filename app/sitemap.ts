@@ -16,6 +16,8 @@ const majorFestivalSlugs=new Set([
 
 export default function sitemap():MetadataRoute.Sitemap{
   const staticRoutes=[
+    {path:'/mahabharata/arjuna-wives-and-children',priority:0.85,frequency:'monthly' as const},
+    {path:'/mahabharata/kurukshetra-war',priority:0.85,frequency:'monthly' as const},
     ...hymnPaths.map(path=>({path,priority:0.85,frequency:'monthly' as const})),
     {path:'',priority:1,frequency:'weekly' as const},
     {path:'/festivals',priority:0.95,frequency:'weekly' as const},

@@ -40,6 +40,8 @@ export function MahabharataCharacterDirectory({referenceLinks}:{referenceLinks:R
         <p>{character.story}</p>{character.legacy&&<p>{character.legacy}</p>}
         <div className="characterRefs"><strong>Read in the Mahabharata</strong><ul>{character.refs.map(([book,episode],i)=><li key={book+'-'+episode}><Link href={referenceLinks[character.slug][i]}>{parvaName(book)}</Link> · {episode}</li>)}</ul></div>
         <div className="characterRelated"><strong>Related:</strong> {character.related.map(slug=><a key={slug} href={'#'+slug} onClick={()=>jump(slug)}>{characterBySlug[slug]?.name}</a>)}</div>
+        {['arjuna','draupadi','ulupi','chitrangada-manipura','subhadra','iravan','babruvahana','abhimanyu'].includes(character.slug)&&<Link className="ink characterFurther" href="/mahabharata/arjuna-wives-and-children">Arjuna’s wives and children →</Link>}
+        {['abhimanyu','bhishma','drona','karna','shalya','jayadratha','ghatotkacha','duryodhana'].includes(character.slug)&&<Link className="ink characterFurther" href="/mahabharata/kurukshetra-war">The eighteen days at Kurukshetra →</Link>}
         {character.reading&&<Link className="ink characterFurther" href={character.reading.href}>{character.reading.label} →</Link>}
       </article>)}</div>
     </section>)}
