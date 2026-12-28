@@ -1,10 +1,12 @@
+import {parvaGuides} from './mahabharata-parvas';
+import {remainingCharacters} from './mahabharata-characters-remaining';
 /** Narrative profiles and a source-indexed roster; not an exhaustive concordance. */
 import {vanaCharacters} from './mahabharata-characters-vana';
 import {virataCharacters} from './mahabharata-characters-virata';
 import {phase2Profiles} from './mahabharata-characters-phase2';
 import {kauravaRoster} from './mahabharata-kaurava-roster';
 export const characterPath = '/mahabharata/characters';
-export const charactersUpdatedAt = '2026-12-27';
+export const charactersUpdatedAt = '2026-12-28';
 export const characterGroups = {
   pandavas: 'The Pandavas',
   lineage: 'The Kuru dynasty',
@@ -89,5 +91,14 @@ const phaseOneCharacters:Character[] = [
  {slug:'sanjaya',name:'Sanjaya',sanskrit:'सञ्जय',aliases:'Sañjaya, Sanjay',group:'succession',role:'Counsellor and narrator of the battlefield events',family:'Associated with the Suta lineage; trusted attendant of Dhritarashtra.',story:'Sanjaya carries messages during negotiations before the conflict. When the war approaches, Vyasa grants him extraordinary sight so that he may relate what happens to the blind king. The Bhagavad Gita begins with Dhritarashtra’s question and Sanjaya’s reply; much of the battlefield narrative is conveyed through their conversation.',legacy:'After the war he accompanies the old king into retirement and survives the forest fire in which Dhritarashtra, Gandhari and Kunti die.',refs:[[5,'Peace embassy'],[6,'Gift of vision and Bhagavad Gita'],[15,'Forest retirement']],related:['vyasa','dhritarashtra','krishna','arjuna']},
  {slug:'parikshit',name:'Parikshit',sanskrit:'परीक्षित्',aliases:'Parīkṣit, Parikshita, Parikshit Maharaja',group:'succession',role:'Heir who continues the Kuru dynasty after the Pandavas',family:'Son of Abhimanyu and Uttara; grandson of Arjuna and Subhadra; father of Janamejaya.',story:'Parikshit is still unborn when Ashwatthama’s weapon threatens the descendants of the Pandavas. Krishna restores the child to life when he is born. When the Pandavas leave the kingdom, Parikshit succeeds them in Hastinapura. In the epic’s framing story, his later death from a snakebite leads Janamejaya to undertake the serpent sacrifice.',legacy:'It is at Janamejaya’s sacrifice that Vaishampayana recites the Mahabharata. Parikshit thus links the war’s conclusion with the telling of the epic itself.',refs:[[1,'Parikshit and Janamejaya’s sacrifice'],[10,'Threat to the unborn heir'],[14,'Birth and revival'],[17,'Succession']],related:['abhimanyu','uttara','arjuna','krishna','yudhishthira']},
 ];
-export const characters:Character[] = [...phaseOneCharacters,...phase2Profiles,...vanaCharacters,...virataCharacters,...kauravaRoster];
+export const characters:Character[] = [...phaseOneCharacters,...phase2Profiles,...vanaCharacters,...virataCharacters,...remainingCharacters,...kauravaRoster].map(c=>{
+ if(c.kind==='catalogue')return c;
+ const refs:Character['refs']=[...c.refs];
+ for(const g of parvaGuides.filter(g=>g.book>=5)){
+  if(refs.some(r=>r[0]===g.book))continue;
+  const section=g.sections.find(s=>s.characters?.includes(c.slug));
+  if(section)refs.push([g.book,section.heading,section.id]);
+ }
+ return {...c,refs:refs.sort((a,b)=>a[0]-b[0])};
+});
 export const characterBySlug = Object.fromEntries(characters.map(c=>[c.slug,c])) as Record<string,Character>;

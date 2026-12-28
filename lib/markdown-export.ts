@@ -119,7 +119,7 @@ function characterMarkdown(){
   for(const [key,label] of Object.entries(characterGroups)){
     lines.push('## '+label,'');
     for(const c of characters.filter(c=>c.group===key)){
-      lines.push('### '+c.name+' ('+c.sanskrit+')','',c.role,'','Also known as: '+c.aliases,'','Family: '+c.family,'',c.story,'',...(c.legacy?[c.legacy,'']:[]),'Reading references:','',...c.refs.map(([book,episode,anchor])=>'- ['+parvaName(book)+']('+site.url+(c.kind==='catalogue'?parvaDirectoryPath+'/adi-parva#births':characterParvaHref(book,c.slug,episode,anchor)??parvaDirectoryPath+'#'+parvaBooks[book-1].slug)+') — '+episode),'');
+      lines.push('### '+c.name+' ('+c.sanskrit+')','',c.role,'','Also known as: '+c.aliases,'',...(c.family?['Family: '+c.family,'']:[]),c.story,'',...(c.legacy?[c.legacy,'']:[]),'Reading references:','',...c.refs.map(([book,episode,anchor])=>'- ['+parvaName(book)+']('+site.url+(c.kind==='catalogue'?parvaDirectoryPath+'/adi-parva#births':characterParvaHref(book,c.slug,episode,anchor)??parvaDirectoryPath+'#'+parvaBooks[book-1].slug)+') — '+episode),'');
     }
   }
   lines.push('## Edition notes and sources','',...characterEditionNotes.flatMap(n=>[n,'']),...characterSources.map(sourceLine),'','[RudraNāda’s editorial approach]('+site.url+'/about#editorial-method)');return lines.join('\n');

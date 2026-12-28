@@ -36,7 +36,7 @@ export function MahabharataCharacterDirectory({referenceLinks}:{referenceLinks:R
         <header className="characterEntryHead"><h3>{character.name} <span lang="sa">{character.sanskrit}</span></h3><a className="characterPermalink" href={'#'+character.slug} aria-label={'Link to '+character.name}>#</a></header>
         <p className="characterRole">{character.role}</p>
         {character.aliases!==character.name&&<p className="characterAliases">Also known as: {character.aliases}</p>}
-        <p className="characterFamily"><strong>Family:</strong> {character.family}</p>
+        {character.family&&<p className="characterFamily"><strong>Family:</strong> {character.family}</p>}
         <p>{character.story}</p>{character.legacy&&<p>{character.legacy}</p>}
         <div className="characterRefs"><strong>Read in the Mahabharata</strong><ul>{character.refs.map(([book,episode],i)=><li key={book+'-'+episode}><Link href={referenceLinks[character.slug][i]}>{parvaName(book)}</Link> · {episode}</li>)}</ul></div>
         <div className="characterRelated"><strong>Related:</strong> {character.related.map(slug=><a key={slug} href={'#'+slug} onClick={()=>jump(slug)}>{characterBySlug[slug]?.name}</a>)}</div>

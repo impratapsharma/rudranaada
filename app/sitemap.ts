@@ -6,7 +6,7 @@ import {fullSongs,deityHubs} from '@/lib/content';
 import {site} from '@/lib/site';
 import {festivalGuides} from '@/lib/festival-guides';
 import {kandaGuides,ramayanaUpdatedAt} from '@/lib/ramayana';
-import {parvaDirectoryPath,parvaGuides,parvasUpdatedAt} from '@/lib/mahabharata-parvas';
+import {parvaDirectoryPath,parvaGuides,parvasUpdatedAt,parvaDate} from '@/lib/mahabharata-parvas';
 import {characterPath,charactersUpdatedAt} from '@/lib/mahabharata-characters';
 
 const majorFestivalSlugs=new Set([
@@ -49,7 +49,7 @@ export default function sitemap():MetadataRoute.Sitemap{
       ...(route.path==='/ramayana'?{lastModified:new Date(ramayanaUpdatedAt)}:route.path===characterPath?{lastModified:new Date(charactersUpdatedAt)}:route.path===parvaDirectoryPath?{lastModified:new Date(parvasUpdatedAt)}:{}),
       priority:route.priority
     })),
-    ...parvaGuides.map(guide=>({url:site.url+parvaDirectoryPath+'/'+guide.slug,lastModified:new Date(parvasUpdatedAt),changeFrequency:'monthly' as const,priority:0.9})),
+    ...parvaGuides.map(guide=>({url:site.url+parvaDirectoryPath+'/'+guide.slug,lastModified:new Date(parvaDate(guide)),changeFrequency:'monthly' as const,priority:0.9})),
     ...kandaGuides.map(guide=>({
       url:site.url+'/ramayana/'+guide.slug,
       lastModified:new Date(ramayanaUpdatedAt),
