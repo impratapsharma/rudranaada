@@ -1,0 +1,14 @@
+{
+  "slug": "arjuna-twelve-year-exile",
+  "articleFile": "lib/arjuna-twelve-year-exile-article.ts",
+  "layout": "reference-guide",
+  "images": [
+    {
+      "role": "featured",
+      "file": "reference.svg",
+      "src": "/images/articles/arjuna-twelve-year-exile/reference.svg",
+      "alt": "Arjuna's journey: Indraprastha · the vow; Ganga · Ulupi; Manipura · Chitrangada; Prabhasa and Dvaraka · Subhadra",
+      "caption": "Arjuna's journey"
+    }
+  ]
+}

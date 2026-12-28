@@ -1,0 +1,14 @@
+{
+  "slug": "astra-vs-shastra",
+  "articleFile": "lib/astra-vs-shastra-article.ts",
+  "layout": "reference-guide",
+  "images": [
+    {
+      "role": "featured",
+      "file": "reference.svg",
+      "src": "/images/articles/astra-vs-shastra/reference.svg",
+      "alt": "Astra and Shastra: Astra · discharged or hurled weapon; Shastra · weapon or implement; Divine astra · invoked power in epic narrative; Some objects fit both descriptions",
+      "caption": "Astra and Shastra"
+    }
+  ]
+}

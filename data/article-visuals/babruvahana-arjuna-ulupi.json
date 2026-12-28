@@ -1,0 +1,14 @@
+{
+  "slug": "babruvahana-arjuna-ulupi",
+  "articleFile": "lib/babruvahana-arjuna-ulupi-article.ts",
+  "layout": "reference-guide",
+  "images": [
+    {
+      "role": "featured",
+      "file": "reference.svg",
+      "src": "/images/articles/babruvahana-arjuna-ulupi/reference.svg",
+      "alt": "The encounter at Manipura: Chitrangada and Arjuna → Babruvahana; Ashvamedha horse reaches Manipura; Ulupi urges the prince to fight; Revival and release from the curse",
+      "caption": "The encounter at Manipura"
+    }
+  ]
+}

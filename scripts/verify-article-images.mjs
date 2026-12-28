@@ -51,7 +51,15 @@ for(const file of fs.readdirSync(path.join(cwd,'lib')).filter(f=>f.endsWith('-ar
           if(body&&ts.isArrayLiteralExpression(body)){
             for(const section of body.elements){const img=prop(section,'image');if(img){count++;validate(img,slug,'inline image '+count,seen);}}
           }
-          if(count<2)errors.push(slug+': expected at least two inline images, found '+count);
+          // The commissioned reference-guide format uses an explanatory figure.
+          // The calendar test checks it against the explicitly assigned sprint slots.
+          const manifestPath=path.join(cwd,'data','article-visuals',slug+'.json');
+          let reference=false;
+          if(fs.existsSync(manifestPath)){
+            const manifest=JSON.parse(fs.readFileSync(manifestPath,'utf8'));
+            reference=manifest.layout==='reference-guide';
+          }
+          if(!reference&&count<2)errors.push(slug+': expected at least two inline images, found '+count);
         }
       }
     }

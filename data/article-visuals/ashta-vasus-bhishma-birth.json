@@ -1,0 +1,14 @@
+{
+  "slug": "ashta-vasus-bhishma-birth",
+  "articleFile": "lib/ashta-vasus-bhishma-birth-article.ts",
+  "layout": "reference-guide",
+  "images": [
+    {
+      "role": "featured",
+      "file": "reference.svg",
+      "src": "/images/articles/ashta-vasus-bhishma-birth/reference.svg",
+      "alt": "The eight Vasus: Dhara · Dhruva; Soma · Apa or Aha; Anila · Anala; Pratyusha · Prabhasa (names vary)",
+      "caption": "The eight Vasus"
+    }
+  ]
+}

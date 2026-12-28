@@ -3,6 +3,8 @@ import {Heading,chariot} from '@/components/Edition';
 import {Player} from '@/components/Player';
 import Link from 'next/link';
 import {fullSongs} from '@/lib/content';
+import {publishedArticles} from '@/lib/publications';
+export const dynamic = 'force-dynamic';
 import {MusicCard} from '@/components/MusicCard';
 import {JsonLd} from '@/components/JsonLd';
 import {site} from '@/lib/site';
@@ -67,6 +69,7 @@ export default function Page(){
       </section>
       <section id="parvas"><h2>The 18 Parvas</h2><p>The story spans eighteen books, from the Bharata dynasty’s origins to Yudhishthira’s final journey.</p><div className="books">{parvas.map(([name,summary],i)=><details key={name}><summary><b>{String(i+1).padStart(2,'0')}</b> {name} Parva</summary><p>{summary}</p>{parvaHref(i+1)?<Link className="ink" href={parvaHref(i+1)!}>Read {name} Parva →</Link>:null}{i===5&&<Link className="ink" href="/bhagavad-gita">Bhagavad Gita →</Link>}{i===12&&<Link className="ink" href="/stotrams/vishnu-sahasranama">Vishnu Sahasranama →</Link>}</details>)}</div><p><Link className="ink" href={parvaDirectoryPath}>Explore the Mahabharata library →</Link></p></section>
       <section id="war"><h2>The war at Kurukshetra</h2>{battles.map(([days,event])=><div className="timeline" key={days}><b>{days==='18'?'Day':'Days'} {days}</b><span>{event}</span></div>)}<Link className="ink" href="/mahabharata/kurukshetra-war">Follow the battle day by day →</Link></section>
+      <section id="stories"><h2>Stories from the Mahabharata</h2><ul>{publishedArticles().filter(a=>a.category==='Mahabharata').map(a=><li key={a.slug}><Link href={'/articles/'+a.slug}>{a.title}</Link></li>)}</ul></section>
       <section id="songs"><h2>Characters in song <Link href="/music">All music →</Link></h2><div className="grid3">{releases.map(v=><MusicCard key={v.videoId} entry={v}/>)}</div></section>
       <EditionNotes sources={sources} notes={['The Mahabharata is traditionally attributed to Bhagavan Veda Vyasa. Regional and manuscript traditions preserve different readings; the Bhandarkar Critical Edition compares that manuscript evidence.']}/>
     </div>

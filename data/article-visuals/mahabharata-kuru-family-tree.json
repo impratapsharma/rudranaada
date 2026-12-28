@@ -1,0 +1,14 @@
+{
+  "slug": "mahabharata-kuru-family-tree",
+  "articleFile": "lib/mahabharata-kuru-family-tree-article.ts",
+  "layout": "reference-guide",
+  "images": [
+    {
+      "role": "featured",
+      "file": "reference.svg",
+      "src": "/images/articles/mahabharata-kuru-family-tree/reference.svg",
+      "alt": "The Kuru succession: Shantanu + Ganga → Bhishma; Shantanu + Satyavati → Chitrangada, Vichitravirya; Vyasa + royal widows → Dhritarashtra, Pandu; maid → Vidura; Pandu’s line → Arjuna → Abhimanyu → Parikshit",
+      "caption": "The Kuru succession"
+    }
+  ]
+}

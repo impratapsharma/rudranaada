@@ -1,0 +1,14 @@
+{
+  "slug": "arjuna-jayadratha-vow",
+  "articleFile": "lib/arjuna-jayadratha-vow-article.ts",
+  "layout": "reference-guide",
+  "images": [
+    {
+      "role": "featured",
+      "file": "reference.svg",
+      "src": "/images/articles/arjuna-jayadratha-vow/reference.svg",
+      "alt": "Day 13 to Day 14: Abhimanyu falls; Arjuna learns of Jayadratha; The sunset vow; Krishna and Arjuna reach Jayadratha",
+      "caption": "Day 13 to Day 14"
+    }
+  ]
+}

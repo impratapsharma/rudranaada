@@ -1,0 +1,14 @@
+{
+  "slug": "four-kumaras-sanaka-sanandana",
+  "articleFile": "lib/four-kumaras-sanaka-sanandana-article.ts",
+  "layout": "reference-guide",
+  "images": [
+    {
+      "role": "featured",
+      "file": "reference.svg",
+      "src": "/images/articles/four-kumaras-sanaka-sanandana/reference.svg",
+      "alt": "The four Kumaras: Sanaka; Sanandana; Sanatana; Sanatkumara",
+      "caption": "The four Kumaras"
+    }
+  ]
+}

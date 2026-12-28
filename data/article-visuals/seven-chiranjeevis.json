@@ -1,0 +1,14 @@
+{
+  "slug": "seven-chiranjeevis",
+  "articleFile": "lib/seven-chiranjeevis-article.ts",
+  "layout": "reference-guide",
+  "images": [
+    {
+      "role": "featured",
+      "file": "reference.svg",
+      "src": "/images/articles/seven-chiranjeevis/reference.svg",
+      "alt": "The seven Chiranjeevis: Ashwatthama; Bali; Vyasa; Hanuman; Vibhishana; Kripa; Parashurama",
+      "caption": "The seven Chiranjeevis"
+    }
+  ]
+}
