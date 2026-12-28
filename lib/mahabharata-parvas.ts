@@ -1,10 +1,24 @@
+import {guide as udyogaParva} from './mahabharata-parvas-udyoga';
+import {guide as bhishmaParva} from './mahabharata-parvas-bhishma';
+import {guide as dronaParva} from './mahabharata-parvas-drona';
+import {guide as karnaParva} from './mahabharata-parvas-karna';
+import {guide as shalyaParva} from './mahabharata-parvas-shalya';
+import {guide as sauptikaParva} from './mahabharata-parvas-sauptika';
+import {guide as striParva} from './mahabharata-parvas-stri';
+import {guide as shantiParva} from './mahabharata-parvas-shanti';
+import {guide as anushasanaParva} from './mahabharata-parvas-anushasana';
+import {guide as ashvamedhikaParva} from './mahabharata-parvas-ashvamedhika';
+import {guide as ashramavasikaParva} from './mahabharata-parvas-ashramavasika';
+import {guide as mausalaParva} from './mahabharata-parvas-mausala';
+import {guide as mahaprasthanikaParva} from './mahabharata-parvas-mahaprasthanika';
+import {guide as svargarohanaParva} from './mahabharata-parvas-svargarohana';
 import {adiParva} from './mahabharata-parvas-adi';
 import {sabhaParva} from './mahabharata-parvas-sabha';
 import {vanaParva} from './mahabharata-parvas-vana';
 import {virataParva} from './mahabharata-parvas-virata';
 
 export const parvaDirectoryPath='/mahabharata/parvas';
-export const parvasUpdatedAt='2026-12-27';
+export const parvasUpdatedAt='2026-12-28';
 export type ParvaSection={id:string;heading:string;division:string;reference:string;paragraphs:string[];characters?:string[]};
 export type ParvaGuide={book:number;slug:string;title:string;description:string;dek:string;summary:string;sections:ParvaSection[];questions:{question:string;answer:string}[];notes:string[];places:{name:string;description:string}[];verse?:{text:string;meaning:string;ref:string};image?:{src:string;alt:string;caption:string}};
 export const parvaBooks=[
@@ -27,7 +41,8 @@ export const parvaBooks=[
  ['Mahaprasthanika','महाप्रस्थानिकपर्व','The Pandavas and Draupadi undertake their final journey.'],
  ['Svargarohana','स्वर्गारोहणपर्व','Yudhishthira’s final trials and the conclusion.'],
 ].map(([name,sanskrit,summary],i)=>({book:i+1,name:name+' Parva',slug:name.toLowerCase()+'-parva',sanskrit,summary}));
-export const parvaGuides:ParvaGuide[]=[adiParva,sabhaParva,vanaParva,virataParva];
+export const parvaGuides:ParvaGuide[]=[adiParva,sabhaParva,vanaParva,virataParva,udyogaParva,bhishmaParva,dronaParva,karnaParva,shalyaParva,sauptikaParva,striParva,shantiParva,anushasanaParva,ashvamedhikaParva,ashramavasikaParva,mausalaParva,mahaprasthanikaParva,svargarohanaParva];
+export const parvaDate=(g:ParvaGuide)=>g.book<=4?'2026-12-27':parvasUpdatedAt;
 export const getParva=(slug:string)=>parvaGuides.find(g=>g.slug===slug);
 export const getParvaByBook=(book:number)=>parvaGuides.find(g=>g.book===book);
 export const parvaHref=(book:number,section?:string)=>{const guide=getParvaByBook(book);return guide?parvaDirectoryPath+'/'+guide.slug+(section?'#'+section:''):undefined;};
@@ -41,12 +56,27 @@ export function characterParvaHref(book:number,slug:string,episode:string,anchor
  return parvaHref(book,section?.id);
 }
 export const readingTime=(g:ParvaGuide)=>Math.max(1,Math.ceil(g.sections.flatMap(s=>s.paragraphs).join(' ').trim().split(/\s+/).length/220));
-export const parvaFurtherReading=(g:ParvaGuide)=>(g.book===3||g.book===4)?[
+const gitaVolume=(g:ParvaGuide)=>g.book<=6?3:g.book<=11?4:g.book===12?5:6;
+const gitaPressProducts:Record<number,string>={
+ 3:'https://gitapress.org/product/mahabharat-volume-3-udyoga-parva-and-bhishma-parva-illustrated-hindi-translation-or-language-hindi-or-code-34',
+ 4:'https://gitapress.org/product/mahabharat-volume-4-sampurna-mahakavya-with-simple-hindi-translation-and-illustrations-or-language-hindi-or-code-35',
+ 5:'https://gitapress.org/product/mahabharat-volume-5-shanti-parva-with-illustrations-and-simple-hindi-translation-or-language-hindi-or-code-36',
+ 6:'https://gitapress.org/product/mahabharat-volume-6-anushasan-ashwamedhika-ashramavasika-mausal-mahaprasthanika-and-svargarohan-parva-with-illustrations-and-simple-hindi-translation-or-language-hindi-or-code-37'
+};
+const ganguliDocs=['','','','','','374930','375137','492981','825735','825835','825906','825925','825955','826325','826494','826589','826633','826643','826648'];
+export const parvaFurtherReading=(g:ParvaGuide)=>g.book>=5?[
+ {label:'Gita Press, Gorakhpur · Mahabharat, Volume '+gitaVolume(g),href:gitaPressProducts[gitaVolume(g)],note:'Sanskrit text and Hindi translation (book code '+(31+gitaVolume(g))+'). The corresponding volume’s contents were consulted; the entire Sanskrit–Hindi text has not been collated verse by verse.'}
+]:(g.book===3||g.book===4)?[
  {label:"Gita Press, Gorakhpur · Mahabharat, Volume 2",href:"https://gitapress.org/product/mahabharat-volume-2-van-parva-and-virat-parva-illustrated-hindi-translation-or-language-hindi-or-code-33",note:g.book===4?"Sanskrit text and Hindi translation of Vana and Virata Parva (book code 33). Selected chapters of a digitized copy were consulted.":"Sanskrit text and Hindi translation of Vana and Virata Parva (book code 33). The chapter contents of a digitized reprint were consulted."},
 ]:[
  {label:'Gita Press, Gorakhpur · Mahabharat, Volume 1',href:'https://gitapress.org/product/mahabharat-volume-1-adi-parva-and-sabha-parva-illustrated-hindi-translation-or-language-hindi-or-code-32',note:'Traditional Hindi edition containing Adi and Sabha Parva. Listed as further reading; the full volume has not been cross-checked.'},
 ];
-export const parvaSources=(g:ParvaGuide)=>g.book===4?[
+export const parvaSources=(g:ParvaGuide)=>g.book>=5?[
+ {label:'Kisari Mohan Ganguli (1883–1896) · '+parvaBooks[g.book-1].name,href:'https://www.wisdomlib.org/hinduism/book/the-mahabharata-mohan/d/doc'+ganguliDocs[g.book]+'.html',note:'Traditional English translation, episode index and selected passages.'},
+ {label:'Gita Press · Mahabharata, Volume '+gitaVolume(g)+' (digitized contents)',href:'https://sarvakosh.com/granth/mahabharat-by-gita-press-vol-'+gitaVolume(g),note:'Sanskrit–Hindi edition; chapter sequence and contents used to orient the narrative.'},
+ ...(g.book===6?[{label:'Sringeri Sharada Peetham · Gita Jayanti Celebrations',href:'https://www.sringeri.net/events/gita-jayanti-celebrations-2017',note:'Sri Sannidhanam’s discourse on Self-knowledge, svadharma and disciplined action in the Bhagavad Gita.'}]:[]),
+ ...(g.book===13?[{label:'Sharada Granthalaya · Sri Vishnu Sahasranama Stotram',href:'https://books.sringeri.net/products/sri-vishnu-sahasranama-stotra',note:'The traditional hymn and its association with Sri Shankara Bhagavatpada’s commentary; edition information.'}]:[])
+]:g.book===4?[
  {label:"Kisari Mohan Ganguli (1883–1896) · Virata Parva",href:"https://www.wisdomlib.org/hinduism/book/the-mahabharata-mohan/d/doc374929.html",note:"Traditional English translation and numbered passage index."},
  {label:"Gita Press · Virata Parva, adhyaya 6",href:"https://sarvakosh.com/granth/mahabharat-by-gita-press-vol-2?from=2136",note:"Digitized Sanskrit–Hindi text of Yudhishthira’s Durga stuti."},
  {label:"Gita Press · Virata Parva, adhyayas 31–32",href:"https://sarvakosh.com/granth/mahabharat-by-gita-press-vol-2?from=2333",note:"Selected passage from the defence of Matsya against the Trigartas."},

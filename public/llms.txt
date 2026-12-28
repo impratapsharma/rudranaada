@@ -15,11 +15,25 @@ RudraNāda publishes original devotional and cinematic music alongside readable 
 ## Mahabharata
 
 - [Mahabharata](https://rudranaada.com/mahabharata): Main hub for Mahabharata stories, characters, themes, and related music.
-- [18 Parvas of the Mahabharata](https://rudranaada.com/mahabharata/parvas): Reading order and detailed guides as published.
+- [18 Parvas of the Mahabharata](https://rudranaada.com/mahabharata/parvas): Reading order and narrative guides for all eighteen books.
 - [Adi Parva](https://rudranaada.com/mahabharata/parvas/adi-parva): Origins, dynasties, the Pandavas, and Indraprastha.
 - [Sabha Parva](https://rudranaada.com/mahabharata/parvas/sabha-parva): Maya Sabha, Rajasuya and the dice games.
 - [Vana Parva](https://rudranaada.com/mahabharata/parvas/vana-parva): The twelve years of exile, pilgrimage, celestial weapons, Nala and Damayanti, Hanuman, Savitri, Karna and the Yaksha Prashna.
 - [Virata Parva](https://rudranaada.com/mahabharata/parvas/virata-parva): The year in disguise, Durga stuti, Kichaka, the cattle raids, Arjuna’s ten names and Abhimanyu’s wedding.
+- [Udyoga Parva](https://rudranaada.com/mahabharata/parvas/udyoga-parva): The Pandavas seek the return of their kingdom, Krishna undertakes his embassy, and the Kuru elders fail to prevent war.
+- [Bhishma Parva](https://rudranaada.com/mahabharata/parvas/bhishma-parva): Sanjaya relates the opening of the war, Krishna instructs Arjuna, and Bhishma falls on the tenth day.
+- [Drona Parva](https://rudranaada.com/mahabharata/parvas/drona-parva): The next five days of the war bring the death of Abhimanyu, Arjuna's vow and the loss of Ghatotkacha and Drona.
+- [Karna Parva](https://rudranaada.com/mahabharata/parvas/karna-parva): The seventeenth day brings the fulfilment of Bhima's vow and the final encounter between the two sons of Kunti.
+- [Shalya Parva](https://rudranaada.com/mahabharata/parvas/shalya-parva): Shalya takes command, Balarama undertakes a pilgrimage along the Sarasvati, and Duryodhana falls.
+- [Sauptika Parva](https://rudranaada.com/mahabharata/parvas/sauptika-parva): The night after the battle brings the destruction of the Pandava camp and the danger to Abhimanyu's unborn son.
+- [Stri Parva](https://rudranaada.com/mahabharata/parvas/stri-parva): The survivors mourn the fallen, Gandhari confronts Krishna, and Kunti reveals the truth about Karna.
+- [Shanti Parva](https://rudranaada.com/mahabharata/parvas/shanti-parva): Yudhishthira's questions elicit the Rajadharma, Apaddharma and Mokshadharma teachings from Bhishma.
+- [Anushasana Parva](https://rudranaada.com/mahabharata/parvas/anushasana-parva): The teachings on dana, compassion, worship and the Vishnu Sahasranama culminate in Bhishma's chosen departure.
+- [Ashvamedhika Parva](https://rudranaada.com/mahabharata/parvas/ashvamedhika-parva): The horse sacrifice, Krishna's further instruction to Arjuna, and the restoration of the Kuru line follow the war.
+- [Ashramavasika Parva](https://rudranaada.com/mahabharata/parvas/ashramavasika-parva): Dhritarashtra, Gandhari and Kunti relinquish the household; Vyasa grants the grieving family a reunion with the dead.
+- [Mausala Parva](https://rudranaada.com/mahabharata/parvas/mausala-parva): The curse of Gandhari comes to fruition at Prabhasa, Krishna leaves the world, and Dvaraka disappears beneath the sea.
+- [Mahaprasthanika Parva](https://rudranaada.com/mahabharata/parvas/mahaprasthanika-parva): The brothers relinquish their kingdom and ascend towards the Himalayas; Yudhishthira is tested by his devotion to a dog.
+- [Svargarohana Parva](https://rudranaada.com/mahabharata/parvas/svargarohana-parva): Yudhishthira refuses a heaven without those he loves, passes his final test and is reunited with the departed.
 - [Mahabharata Characters](https://rudranaada.com/mahabharata/characters): Searchable character encyclopedia with family relationships and Parva references.
 - [Bhagavad Gita](https://rudranaada.com/bhagavad-gita): Source-aware guide to the Gita in the Mahabharata, all 18 chapters, major teachings, key verses and Adi Shankaracharya’s commentary.
 - [Uth Parth](https://rudranaada.com/music/uth-parth): Krishna's call to Arjuna on Kurukshetra, inspired by the Bhagavad Gita.

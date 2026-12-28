@@ -8,7 +8,7 @@ import {GuideText} from '@/components/GuideText';
 import {GuideContents} from '@/components/RamayanaGuide';
 import {ParvaPagination} from '@/components/MahabharataParvas';
 import {characterBySlug,characterPath} from '@/lib/mahabharata-characters';
-import {getParva,parvaGuides,parvaBooks,parvaDirectoryPath,parvasUpdatedAt,readingTime,parvaSources,parvaFurtherReading} from '@/lib/mahabharata-parvas';
+import {getParva,parvaGuides,parvaBooks,parvaDirectoryPath,parvaDate,readingTime,parvaSources,parvaFurtherReading} from '@/lib/mahabharata-parvas';
 import {site} from '@/lib/site';
 
 export const dynamicParams=false;
@@ -16,15 +16,15 @@ export function generateStaticParams(){return parvaGuides.map(g=>({parva:g.slug}
 export async function generateMetadata({params}:{params:Promise<{parva:string}>}):Promise<Metadata>{
  const guide=getParva((await params).parva);if(!guide)notFound();
  const path=parvaDirectoryPath+'/'+guide.slug;
- return {title:guide.title,description:guide.description,alternates:{canonical:path,types:{'text/markdown':'/markdown'+path}},robots:{index:true,follow:true},openGraph:{title:guide.title,description:guide.description,type:'article',url:site.url+path,publishedTime:parvasUpdatedAt,modifiedTime:parvasUpdatedAt,...(guide.image?{images:[{url:guide.image.src,alt:guide.image.alt}]}:{})},twitter:{card:'summary_large_image',title:guide.title,description:guide.description,...(guide.image?{images:[guide.image.src]}:{})}};
+ return {title:guide.title,description:guide.description,alternates:{canonical:path,types:{'text/markdown':'/markdown'+path}},robots:{index:true,follow:true},openGraph:{title:guide.title,description:guide.description,type:'article',url:site.url+path,publishedTime:parvaDate(guide),modifiedTime:parvaDate(guide),...(guide.image?{images:[{url:guide.image.src,alt:guide.image.alt}]}:{})},twitter:{card:'summary_large_image',title:guide.title,description:guide.description,...(guide.image?{images:[guide.image.src]}:{})}};
 }
 export default async function Page({params}:{params:Promise<{parva:string}>}){
  const guide=getParva((await params).parva);if(!guide)notFound();
  const book=parvaBooks[guide.book-1],path=parvaDirectoryPath+'/'+guide.slug,sources=parvaSources(guide);
  const contents=[...guide.sections.map(s=>({id:s.id,heading:s.heading})),{id:'places',heading:'Places and kingdoms'}];
  return <article className="ramayanaGuide parvaGuide">
- <JsonLd data={{'@context':'https://schema.org','@type':'Article',headline:guide.title,description:guide.description,mainEntityOfPage:site.url+path,datePublished:parvasUpdatedAt,dateModified:parvasUpdatedAt,inLanguage:'en-IN',author:{'@type':'Organization',name:site.name,url:site.url},publisher:{'@id':site.url+'/#organization'},isPartOf:{'@type':'CollectionPage',name:'Mahabharata: the 18 Parvas',url:site.url+parvaDirectoryPath},citation:sources.map(s=>s.href),...(guide.image?{image:site.url+guide.image.src}:{})}}/>
- <header className="guideHero shell"><Breadcrumbs items={[{label:'Mahabharata',href:'/mahabharata'},{label:'18 Parvas',href:parvaDirectoryPath},{label:book.name,href:path}]}/><div className="eyebrow">Book {book.book} of 18 · <span lang="sa">{book.sanskrit}</span></div><h1>{guide.title}</h1><p className="guideDek">{guide.dek}</p><div className="guideMeta"><span>By RudraNāda</span><time dateTime={parvasUpdatedAt}>27 December 2026</time><span>{readingTime(guide)} min read</span></div>
+ <JsonLd data={{'@context':'https://schema.org','@type':'Article',headline:guide.title,description:guide.description,mainEntityOfPage:site.url+path,datePublished:parvaDate(guide),dateModified:parvaDate(guide),inLanguage:'en-IN',author:{'@type':'Organization',name:site.name,url:site.url},publisher:{'@id':site.url+'/#organization'},isPartOf:{'@type':'CollectionPage',name:'Mahabharata: the 18 Parvas',url:site.url+parvaDirectoryPath},citation:sources.map(s=>s.href),...(guide.image?{image:site.url+guide.image.src}:{})}}/>
+ <header className="guideHero shell"><Breadcrumbs items={[{label:'Mahabharata',href:'/mahabharata'},{label:'18 Parvas',href:parvaDirectoryPath},{label:book.name,href:path}]}/><div className="eyebrow">Book {book.book} of 18 · <span lang="sa">{book.sanskrit}</span></div><h1>{guide.title}</h1><p className="guideDek">{guide.dek}</p><div className="guideMeta"><span>By RudraNāda</span><time dateTime={parvaDate(guide)}>{new Date(parvaDate(guide)+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})}</time><span>{readingTime(guide)} min read</span></div>
  {guide.image&&<figure className="parvaHeroArt"><img src={guide.image.src} alt={guide.image.alt} width="1200" height="675" fetchPriority="high"/><figcaption>{guide.image.caption}</figcaption></figure>}
  </header>
  <div className="shell guideLayout"><aside className="guideSidebar"><GuideContents items={contents}/></aside><div className="guideBody">

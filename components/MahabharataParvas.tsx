@@ -13,6 +13,6 @@ export function ParvaPagination({book}:{book:number}){
  const next=parvaGuides.find(g=>g.book===book+1);
  return <nav className="kandaPagination" aria-label="Read the Mahabharata in order">
  <Link href={previous?parvaDirectoryPath+'/'+previous.slug:parvaDirectoryPath}><span>← {previous?'Previous Parva':'All Parvas'}</span><strong>{previous?parvaBooks[previous.book-1].name:'The 18 Parvas'}</strong></Link>
- <Link href={next?parvaDirectoryPath+'/'+next.slug:parvaDirectoryPath+'#'+(parvaBooks[book]?.slug??'')}><span>{next?'Next Parva':'Next in the reading order'} →</span><strong>{parvaBooks[book]?.name??'All Parvas'}</strong></Link>
+ <Link href={next?parvaDirectoryPath+'/'+next.slug:parvaDirectoryPath}><span>{next?'Next Parva':'All Parvas'} →</span><strong>{parvaBooks[book]?.name??'All Parvas'}</strong></Link>
  </nav>
 }
