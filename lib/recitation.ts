@@ -37,3 +37,16 @@ export function renderText(text:string,script:ReaderScript){
   return toIndicScript(localText,script);
 }
 
+
+// Tulsidas wrote the Chalisa in Awadhi. Preserve written vowels and the
+// original orthography; do not apply the regional Sanskrit reading rules.
+export function renderHymnText(text:string,script:ReaderScript,language:'Sanskrit'|'Awadhi'='Sanskrit'){
+  if(language==='Sanskrit')return renderText(text,script);
+  if(script==='hindi')return text;
+  const normalized=text.normalize('NFD').replace(/[\u093c]/g,'').normalize('NFC');
+  return script==='english'?toIast(normalized):toIndicScript(normalized,script);
+}
+
+export function hymnHtmlLang(script:ReaderScript,language:'Sanskrit'|'Awadhi'='Sanskrit'){
+  return language==='Awadhi'?readerMeta[script].htmlLang.replace(/^sa-/,'awa-'):readerMeta[script].htmlLang;
+}

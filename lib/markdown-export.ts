@@ -1,4 +1,6 @@
 import {getArticle} from '@/lib/content';
+import {hymns,hymnUrl} from '@/lib/hymns';
+import {renderHymnText} from '@/lib/recitation';
 import {getFestivalGuide} from '@/lib/festival-guides';
 import {getKanda,kandaGuides,ramayanaOverview,ramayanaSources} from '@/lib/ramayana';
 import {getMusic,fullSongs} from '@/lib/music';
@@ -184,6 +186,30 @@ function vishnuMarkdown(){
   return lines.join('\n');
 }
 
+function hymnMarkdown(slug:string){
+  const h=hymns.find(h=>h.slug===slug);
+  if(!h)return null;
+  const render=(text:string)=>renderHymnText(text,'english',h.language);
+  const lines=['# '+h.title,'',h.introduction,'',
+    'Canonical: '+site.url+hymnUrl(h.slug),'',
+    'Original language: '+(h.language??'Sanskrit')+'; Roman transliteration.',''];
+  for(const b of h.opening??[])lines.push('## '+b.title,'',render(b.text),'');
+  h.text.split('\n\n').forEach((v,i)=>{
+    const n=h.first+i;
+    const section=h.sections?.find(s=>s.verse===n);
+    if(section)lines.push('## '+section.title,'');
+    if(i===h.core)lines.push('## '+(h.closingLabel??'Phalaśruti'),'');
+    lines.push('**'+n+'.**',render(v),'');
+  });
+  for(const b of h.closing??[])lines.push('## '+b.title,'',render(b.text),'');
+  if(h.guide){lines.push('## Meaning and context','');
+    for(const g of h.guide)lines.push('### '+g.heading,'',g.text,'');
+  }
+  lines.push('## Edition notes and sources','',h.note,'','- ['+h.source+']('+h.url+')');
+  for(const src of h.extraSources??[])lines.push('- ['+src.label+']('+src.href+')');
+  return lines.join('\n');
+}
+
 export function getMarkdownExport(segments:string[]){
   if(segments[0]==='articles'&&segments[1]&&articleSlugs.has(segments[1]))return articleMarkdown(segments[1],'article');
   if(segments[0]==='festivals'&&segments[1]&&festivalSlugs.has(segments[1]))return articleMarkdown(segments[1],'festival');
@@ -193,6 +219,7 @@ export function getMarkdownExport(segments:string[]){
   if(segments.join('/')==='mahabharata/characters')return characterMarkdown();
   if(segments.length===1&&segments[0]==='mahabharata')return mahabharataMarkdown();
   if(segments.join('/')==='stotrams/vishnu-sahasranama')return vishnuMarkdown();
+  if(segments.length===2&&segments[0]==='stotrams')return hymnMarkdown(segments[1]!);
   return null;
 }
 
@@ -214,7 +241,8 @@ export const cornerstoneMarkdownPaths=[
   ['music','uth-parth'],
   ['music','surya-putra-karna'],
   ['music','kalabhairava-ashtakam'],
-  ['stotrams','vishnu-sahasranama']
+  ['stotrams','vishnu-sahasranama'],
+  ...hymns.filter(h=>h.guide).map(h=>['stotrams',h.slug])
 ];
 
 export function getFullMarkdownExport(){

@@ -26,6 +26,8 @@ export default async function Page({params}:{params:Promise<{slug:string}>}){con
   {slug==='shiva'&&<section className="section"><div className="shell">
     <h2>Prayers to Shiva</h2>
     <nav aria-label="Shiva prayers and stories" className="scriptLinks">
+      <Link href="/stotrams/shiva-sahasranama">Shiva Sahasranama</Link>
+      <Link href="/stotrams/shiva-tandava-stotram">Shiva Tandava Stotram</Link>
       <Link href="/stotrams/shiva-panchakshara-stotram">Shiva Panchakshara Stotram</Link>
       <Link href="/stotrams/lingashtakam">Lingashtakam</Link>
       <Link href="/stotrams/kalabhairava-ashtakam">Kalabhairava Ashtakam</Link>
@@ -34,7 +36,8 @@ export default async function Page({params}:{params:Promise<{slug:string}>}){con
     </nav>
   </div></section>}
   {slug==='krishna'&&<div className="shell scriptLinks"><Link href="/stotrams/achyutashtakam">Recite Achyutashtakam</Link></div>}
-  {slug==='devi'&&<div className="shell scriptLinks"><Link href="/stotrams/mahalakshmi-ashtakam">Recite Mahalakshmi Ashtakam</Link></div>}
+  {slug==='devi'&&<div className="shell scriptLinks"><Link href="/stotrams/lalita-sahasranama">Lalita Sahasranama</Link><Link href="/stotrams/soundarya-lahari">Soundarya Lahari</Link><Link href="/stotrams/kanakadhara-stotram">Kanakadhara Stotram</Link><Link href="/stotrams/mahalakshmi-ashtakam">Mahalakshmi Ashtakam</Link></div>}
+  {slug==='hanuman'&&<div className="shell scriptLinks"><Link href="/stotrams/hanuman-chalisa">Read Hanuman Chalisa</Link></div>}
   {ramayanaConnections[slug]&&<section className="section"><div className="shell hubLongform"><GuideRelated links={ramayanaConnections[slug]}/></div></section>}
   {related.length>0&&<section className="section"><div className="shell"><div className="sectionHead"><div><h2>Songs about {d.name}</h2></div></div><div className="grid3">{related.map(m=><MusicCard entry={m} key={m.videoId}/>)}</div></div></section>}
   <SourcePanel sources={sources}/>

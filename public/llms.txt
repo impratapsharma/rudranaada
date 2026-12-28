@@ -77,6 +77,13 @@ RudraNāda publishes original devotional and cinematic music alongside readable 
 - [Vishnu Sahasranama in Hindi](https://rudranaada.com/stotrams/vishnu-sahasranama/hindi): Hindi version.
 - [Vishnu Sahasranama in Telugu](https://rudranaada.com/stotrams/vishnu-sahasranama/telugu): Telugu version.
 - [Vishnu Sahasranama in Kannada](https://rudranaada.com/stotrams/vishnu-sahasranama/kannada): Kannada version.
+- [Lalita Sahasranama](https://rudranaada.com/stotrams/lalita-sahasranama): Traditional text in Roman, Telugu, Hindi/Devanagari and Kannada scripts, with meaning and context.
+- [Shiva Sahasranama](https://rudranaada.com/stotrams/shiva-sahasranama): Traditional text in Roman, Telugu, Hindi/Devanagari and Kannada scripts, with meaning and context.
+- [Hanuman Chalisa](https://rudranaada.com/stotrams/hanuman-chalisa): Traditional text in Roman, Telugu, Hindi/Devanagari and Kannada scripts, with meaning and context.
+- [Aditya Hrudayam](https://rudranaada.com/stotrams/aditya-hrudayam): Traditional text in Roman, Telugu, Hindi/Devanagari and Kannada scripts, with meaning and context.
+- [Soundarya Lahari](https://rudranaada.com/stotrams/soundarya-lahari): Traditional text in Roman, Telugu, Hindi/Devanagari and Kannada scripts, with meaning and context.
+- [Shiva Tandava Stotram](https://rudranaada.com/stotrams/shiva-tandava-stotram): Traditional text in Roman, Telugu, Hindi/Devanagari and Kannada scripts, with meaning and context.
+- [Kanakadhara Stotram](https://rudranaada.com/stotrams/kanakadhara-stotram): Traditional text in Roman, Telugu, Hindi/Devanagari and Kannada scripts, with meaning and context.
 - [Kalabhairava Ashtakam](https://rudranaada.com/music/kalabhairava-ashtakam): RudraNāda's Carnatic rendition and context.
 
 ## Festivals
@@ -116,4 +123,11 @@ RudraNāda publishes original devotional and cinematic music alongside readable 
 - [Ramayana Markdown](https://rudranaada.com/markdown/ramayana): Clean Markdown version of the Ramayana guide.
 - [Mahabharata Markdown](https://rudranaada.com/markdown/mahabharata): Clean Markdown version of the Mahabharata hub.
 - [Vishnu Sahasranama Markdown](https://rudranaada.com/markdown/stotrams/vishnu-sahasranama): Clean IAST Markdown edition.
+- [Lalita Sahasranama Markdown](https://rudranaada.com/markdown/stotrams/lalita-sahasranama): Verse text and editorial guide.
+- [Shiva Sahasranama Markdown](https://rudranaada.com/markdown/stotrams/shiva-sahasranama): Verse text and editorial guide.
+- [Hanuman Chalisa Markdown](https://rudranaada.com/markdown/stotrams/hanuman-chalisa): Verse text and editorial guide.
+- [Aditya Hrudayam Markdown](https://rudranaada.com/markdown/stotrams/aditya-hrudayam): Verse text and editorial guide.
+- [Soundarya Lahari Markdown](https://rudranaada.com/markdown/stotrams/soundarya-lahari): Verse text and editorial guide.
+- [Shiva Tandava Stotram Markdown](https://rudranaada.com/markdown/stotrams/shiva-tandava-stotram): Verse text and editorial guide.
+- [Kanakadhara Stotram Markdown](https://rudranaada.com/markdown/stotrams/kanakadhara-stotram): Verse text and editorial guide.
 - Individual cornerstone articles, festival guides, Kandas and selected music pages advertise their Markdown versions with `rel="alternate"` and `type="text/markdown"`.

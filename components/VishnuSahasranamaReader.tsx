@@ -54,6 +54,7 @@ export function VishnuSahasranamaReader({script}:{script:ReaderScript}){
         <a href="#dhyana">Dhyānam</a>
         <a href="#sahasranama">1000 Names</a>
         <a href="#phala-shruti">Phalaśruti</a>
+        <a href="#meaning">Meaning</a>
       </nav>
 
     </div>
@@ -83,6 +84,17 @@ export function VishnuSahasranamaReader({script}:{script:ReaderScript}){
     </article>
 
     <section className="section stotraSourceSection"><div className="shell">
+      <div className="stotraReadingGuide" lang="en" id="meaning">
+        <h2>Understanding the Vishnu Sahasranama</h2>
+        <p>In the Anushasana Parva of the Mahabharata, Yudhishthira asks Bhishma about the highest dharma and the divine name by which a person may be freed from the bonds of worldly life. Bhishma answers with the praise of Vishnu.</p>
+        <h3>From Viśvam to the thousand names</h3>
+        <p>The opening names, Viśvam and Viṣṇuḥ, address the divine as the universe and the one who pervades it. Names such as Bhūtakṛt and Bhūtabhṛt describe the creator and sustainer of beings. Puruṣottama, the supreme person, and Nārāyaṇa, the name of the abiding refuge, belong to this larger portrait.</p>
+        <h3>Reading the full stotram</h3>
+        <p>The preliminary dialogue and prayers set the context, the dhyāna evokes the form of the deity, and the 108 core verses contain the thousand names. The phalaśruti returns to the fruits of remembrance and devotion. The four script editions above reproduce the same Sanskrit text, rather than four different translations.</p>
+        <p><Link className="ink" href="/articles/vishnu-sahasranama-origin-bhishma-yudhishthira">The full story of Bhishma and Yudhishthira →</Link></p>
+        <h3>Related recitations</h3>
+        <ul><li><Link className="ink" href="/stotrams/lalita-sahasranama">Lalita Sahasranama</Link></li><li><Link className="ink" href="/stotrams/shiva-sahasranama">Shiva Sahasranama</Link></li><li><Link className="ink" href="/stotrams/gajendra-stuti">Gajendra Stuti</Link></li></ul>
+      </div>
       <details className="editionNotes" id="sources">
         <summary>Edition notes and sources</summary><div className="editionNotesBody">
         <p>The wording and order of prayers follow <a className="ink" href={vishnuRecitationSource}>Stotra Nidhi’s Sri Vishnu Sahasranama Stotram</a>. All four scripts share the same Sanskrit text.</p>

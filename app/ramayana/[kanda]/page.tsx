@@ -1,4 +1,5 @@
 import type {Metadata} from 'next';
+import Link from 'next/link';
 import {notFound} from 'next/navigation';
 import {Breadcrumbs} from '@/components/Breadcrumbs';
 import {JsonLd} from '@/components/JsonLd';
@@ -39,6 +40,8 @@ export default async function Page({params}:{params:Promise<{kanda:string}>}){
       <div className="guideBody">
         <GuideSections sections={guide.sections}/>
         <KandaReadingMap guide={guide}/>
+        {guide.slug==='yuddha-kanda'&&<section><h2>Agastya’s prayer to the Sun</h2><p>Read the 31 verses of <Link className="ink" href="/stotrams/aditya-hrudayam">Aditya Hrudayam</Link> in English, Hindi, Telugu or Kannada script.</p></section>}
+        {guide.slug==='sundara-kanda'&&<section><h2>Hanuman in devotional poetry</h2><p>Read <Link className="ink" href="/stotrams/hanuman-chalisa">Hanuman Chalisa</Link>, Tulsidas’s forty chaupais recalling Hanuman’s service to Rama.</p></section>}
         <GuideRelated links={guide.related}/>
         <KandaPagination guide={guide}/>
         <section id="all-kandas"><h2>Explore all seven Kandas</h2><KandaDirectory current={guide.slug}/></section>

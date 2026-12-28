@@ -1,12 +1,22 @@
 import {languages,type ReaderScript} from './recitation';
+import {clusterHymns} from './cluster-hymns';
 
 export type Hymn = {
   slug:string; title:string; sanskrit:string; introduction:string;
   source:string; url:string; note:string; related:string; link:string;
   first:number; core:number; text:string;
+  language?:'Sanskrit'|'Awadhi';
+  opening?:{title:string;text:string}[];
+  closing?:{title:string;text:string}[];
+  sections?:{verse:number;title:string}[];
+  closingLabel?:string;
+  guide?:{heading:string;text:string}[];
+  links?:{href:string;label:string}[];
+  extraSources?:{href:string;label:string}[];
 };
 
 export const hymns:Hymn[] = [
+  ...clusterHymns,
   {
     slug:'gajendra-stuti', title:'Gajendra Stuti', sanskrit:'गजेन्द्रस्तुतिः',
     introduction:'Gajendra remembers a prayer he learnt in another life. In the last verse he is still in the lake, still caught in the crocodile’s jaws.',
