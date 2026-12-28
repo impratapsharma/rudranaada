@@ -179,26 +179,24 @@ export const researchArticles:Article[]=[
   },
   {
     slug:'karna-mahabharata-story-text-popular-retellings',
-    title:'Karna: The Warrior We Keep Trying to Simplify',
+    title:'Karna’s Kavach and Kundal, and the Choice He Made',
     seoTitle:'Karna in Mahabharata: Why He Was Born with Kavach Kundal',
-    dek:'At the tournament in Hastinapura, Duryodhana gives Karna a kingdom. Years later, when Kunti asks him to join his brothers, Karna remembers who stood beside him that day.',
-    description:'Why was Karna born with Kavach and Kundal? A source-aware Mahabharata guide to Karna’s birth, divine protection, Duryodhana, Draupadi, Kunti and his death.',
+    dek:'Kunti asked Surya for a son born with armour and earrings. Years later, warned that Indra would come to ask for both, Karna waited for him.',
+    description:'Why was Karna born with kavach and kundal? Follow the promise Surya made to Kunti, Indra’s request and the choices that bound Karna to Duryodhana.',
     publishedAt:'2026-09-21',
-    updatedAt:'2026-10-04',
+    updatedAt:'2026-12-28',
+    readingLinks:[
+      {label:'The promise to Kunti',href:'#kavach-kundal'},
+      {label:'The gift to Indra',href:'#indra'},
+      {label:'Listen to Surya Putra Karna',href:'/music/surya-putra-karna'}
+    ],
     readingMinutes:14,
     category:'Mahabharata',
     author:'Pratap Sharma',
     tags:['Karna','Mahabharata','Kavach Kundal','Draupadi','Duryodhana','Kurukshetra'],
     body:[
       {
-        paragraphs:[
-          'Few Mahabharata characters produce arguments as quickly as Karna. To one reader he is the epic’s greatest victim, denied respect because of birth. To another he is a gifted man who repeatedly chose the wrong side. Popular films and television often sharpen that split because a clean hero or villain is easier to love than a person whose virtues and failures grow from the same wound.',
-          'The Mahabharata is less cooperative. Its Karna can give away what protects his life, refuse the throne when it is effectively placed within reach, stand by the friend who first gave him public dignity, humiliate Draupadi, feed Duryodhana’s hostility toward the Pandavas, fight magnificently and die invoking a dharma he himself has violated.',
-          'His tragedy is not that he was secretly perfect. It is that greatness did not save him from the consequences of resentment, loyalty and choice.'
-        ]
-      },
-      {
-        heading:'He enters the story carrying a secret',
+        heading:'The child in the basket',
         paragraphs:[
           'Kunti receives a mantra through which she can invoke a deity. Before her marriage, she tests it and calls Surya. Karna is born with divine kavach and kundal that mark his extraordinary origin. Afraid of social disgrace, Kunti places the infant in a basket and sends him away.',
           'He is found and raised by Adhiratha, a charioteer, and Radha. This is not a footnote to Karna’s identity. Radha is his mother in the life he actually knows. Adhiratha is his father in affection, upbringing and society. When later characters reveal his biological birth, the revelation does not erase the people who raised him.',
@@ -206,7 +204,7 @@ export const researchArticles:Article[]=[
         ]
       },
       {
-        heading:'Why was Karna born with kavach and kundal?',
+        id:'kavach-kundal',heading:'Why was Karna born with kavach and kundal?',
         paragraphs:[
           'Karna was born with kavach and kundal because Kunti asked Surya for a son who would possess them, and Surya promised to grant her request. In K. M. Ganguli’s translation of the Mahabharata, Vana Parva, Section CCCV (305), Kunti asks for a strong son with kavach and kundal. Surya says they will be made of amrita and that the kavach will be invulnerable.',
           'Section CCCVI (306) then describes Karna’s birth with the kavach and kundal already present. They belong to him from birth; he does not earn them later through tapas or receive them during his training. The passage also connects their protection with his survival as the infant travels down the river.',
@@ -238,7 +236,7 @@ export const researchArticles:Article[]=[
         ]
       },
       {
-        heading:'Then comes the gift that made him immortal',
+        id:'indra',heading:'Why did Karna give his armour and earrings to Indra?',
         paragraphs:[
           'Indra knows that Karna’s kavach and kundal protect him. Disguised as a Brahmin, he approaches Karna and asks for them. Karna has been warned, yet he gives them away.',
           'This scene is often read as proof that Karna is the greatest giver. That reading has strong support in the tradition, but the moment is richer than simple generosity. Karna knows the power of reputation. He has built an identity around never refusing a worthy request. To keep the kavach would preserve his body but fracture the self he has chosen to be.',
@@ -270,11 +268,9 @@ export const researchArticles:Article[]=[
         ]
       },
       {
-        heading:'Read Karna in layers, not slogans',
+        heading:'A name Karna kept',
         paragraphs:[
-          'If you encounter a dramatic Karna story online, ask a simple question: which Mahabharata? Is the detail in the Critical Edition, in a widely circulated vulgate, in a regional retelling, in later literature, or in a modern screenplay?',
-          'None of those categories automatically makes a story worthless. A later retelling may carry profound devotional or artistic truth. But history becomes clearer when we name the layer.',
-          'For RudraNāda, that distinction matters because music compresses. A song can give one emotional truth four minutes of fire. The article beside the song has a different duty: to reopen the complexity that the song had to compress.'
+          'Long after he learns that Kunti bore him, we still know Karna as Radheya, Radha’s son. The name carries us back to the river and to the woman who raised the child she found there.'
         ]
       }
     ],
@@ -414,6 +410,7 @@ export const researchArticles:Article[]=[
       {label:'BMJ study of rosary prayer and yoga mantras, 2001',note:'Small physiological study on rhythmic recitation and breathing patterns.'}
     ],
     relatedLinks:[
+      {label:'Recite the Shiva Panchakshara Stotram',href:'/stotrams/shiva-panchakshara-stotram'},
       {label:'Listen to Om Namah Shivaya meditation',href:'/music/om-namah-shivaya-meditation'},
       {label:'Explore Shiva',href:'/deities/shiva'},
       {label:'Explore mantras and sacred sound',href:'/mantras'}

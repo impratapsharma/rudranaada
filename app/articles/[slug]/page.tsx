@@ -59,6 +59,9 @@ export default async function Page({params}:{params:Promise<{slug:string}>}){
       {a.author?<Link href="/authors/pratap" className="authorLink">{author}</Link>:<span>{author}</span>}
     </div>
 
+    {a.readingLinks?.length ? <nav className="scriptLinks" aria-label="Reading options">
+      {a.readingLinks.map(link=><Link key={link.href} href={link.href}>{link.label}</Link>)}
+    </nav> : null}
     {a.featuredImage&&<figure className="articleFeaturedImage">
       <Image src={a.featuredImage.src} alt={a.featuredImage.alt} width={1280} height={720} sizes="(max-width: 920px) 100vw, 920px"/>
       {a.featuredImage.caption&&<figcaption>{a.featuredImage.caption}</figcaption>}

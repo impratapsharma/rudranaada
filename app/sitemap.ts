@@ -1,3 +1,4 @@
+import {hymnPaths} from '@/lib/hymns';
 import {publishedArticles} from '@/lib/publications';
 export const dynamic = 'force-dynamic';
 import type {MetadataRoute} from 'next';
@@ -15,6 +16,7 @@ const majorFestivalSlugs=new Set([
 
 export default function sitemap():MetadataRoute.Sitemap{
   const staticRoutes=[
+    ...hymnPaths.map(path=>({path,priority:0.85,frequency:'monthly' as const})),
     {path:'',priority:1,frequency:'weekly' as const},
     {path:'/festivals',priority:0.95,frequency:'weekly' as const},
     {path:'/mahabharata',priority:0.9,frequency:'weekly' as const},

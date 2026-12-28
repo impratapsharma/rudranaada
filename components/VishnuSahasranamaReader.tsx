@@ -1,46 +1,9 @@
 import {SizeControls} from "./Explore";
 import Link from 'next/link';
-import {scriptMeta,toIndicScript,type IndicScript} from '@/lib/indic-script';
-import {toIast} from '@/lib/sanskrit-iast';
+import {languages,readerMeta,localNumber,renderText,type ReaderScript} from '@/lib/recitation';
+export type {ReaderScript} from '@/lib/recitation';
 import {vishnuSahasranamaSections,vishnuSahasranamaCounts,vishnuRecitationSource} from '@/lib/vishnu-sahasranama';
 import {Breadcrumbs} from '@/components/Breadcrumbs';
-
-export type ReaderScript='english'|IndicScript;
-
-const languages:ReaderScript[]=['english','telugu','hindi','kannada'];
-
-const readerMeta:Record<ReaderScript,{label:string;nativeLabel:string;htmlLang:string}>={
-  english:{label:'English (Roman)',nativeLabel:'English',htmlLang:'sa-Latn'},
-  hindi:{label:scriptMeta.hindi.label,nativeLabel:scriptMeta.hindi.nativeLabel,htmlLang:scriptMeta.hindi.htmlLang},
-  telugu:{label:scriptMeta.telugu.label,nativeLabel:scriptMeta.telugu.nativeLabel,htmlLang:scriptMeta.telugu.htmlLang},
-  kannada:{label:scriptMeta.kannada.label,nativeLabel:scriptMeta.kannada.nativeLabel,htmlLang:scriptMeta.kannada.htmlLang}
-};
-
-const digitSets:Record<ReaderScript,string>={
-  english:'0123456789',
-  hindi:'०१२३४५६७८९',
-  telugu:'౦౧౨౩౪౫౬౭౮౯',
-  kannada:'೦೧೨೩೪೫೬೭೮೯'
-};
-
-function localNumber(number:number,script:ReaderScript){
-  return String(number).replace(/\d/g,d=>digitSets[script][Number(d)]!);
-}
-
-function renderText(text:string,script:ReaderScript){
-  if(script==='english'){
-    // Retain the long vowel marks used in the recitation edition.
-    return toIast(text).replace(/e/g,'ē').replace(/o/g,'ō').replace(/ṃ/g,'ṁ').replace(/ṛ/g,'r̥');
-  }
-  if(script==='hindi')return text;
-  // Use the regional anusvara spellings only in this reader. Keep clusters
-  // like the one in Śārṅga intact, where a virama already precedes ṅ.
-  const localText=text.replace(/मङ्गल/g,'मङ्गळ').replace(/नलिन/g,'नळिन')
-    .replace(/ङ्(?=[क-घ])|ञ्(?=[च-झ])|ण्(?=[ट-ढ])|न्(?=[त-ध])|म्(?=[प-भष])/g,
-      (match,offset:number)=>text[offset-1]==='्'?match:'ं')
-    .replace(/स्तोत्रम् (?=स्तुति|नाम)/g,'स्तोत्रं ');
-  return toIndicScript(localText,script);
-}
 
 function scriptHref(script:ReaderScript){
   return script==='english'
@@ -68,6 +31,7 @@ export function VishnuSahasranamaReader({script}:{script:ReaderScript}){
       }</p>
       <div className="stotraHeroActions">
         <a className="button buttonSmall" href="#purva-pithika">Start recitation ↓</a>
+        <a className="ink" download href={'/downloads/vishnu-sahasranama-'+script+'.pdf'}>Download PDF · {meta.nativeLabel} ↓</a>
         <span className="stotraCount">{vishnuSahasranamaCounts.sahasranamaVerses} core verses</span>
       </div>
     </div></section>

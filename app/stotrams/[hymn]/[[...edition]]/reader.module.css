@@ -1,0 +1,8 @@
+.reader,.reader [id]{scroll-margin-top:10rem}
+.reader [id]:target{background:#f9f1e0;outline:1px solid var(--line)}
+.reader span{overflow-wrap:anywhere;letter-spacing:normal}
+.reader h2{margin:1.8rem 0 1rem;font:500 1.6rem var(--serif)}
+@media print{
+  .reader [id]{break-inside:avoid}
+  .reader h2{break-after:avoid}
+}

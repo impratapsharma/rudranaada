@@ -7,6 +7,11 @@ export const gajendraMokshaArticle:Article={
   "dek": "For as long as he can, Gajendra fights to pull his foot free. When the other elephants can no longer help him, an old prayer comes back to him.",
   "description": "Explore Gajendra Moksha in Bhagavata Purana 8.2–8.4: the elephant and crocodile story, Gajendra Stuti, Indradyumna, Huhu, Vishnu’s rescue and moksha.",
   "publishedAt": "2026-11-11",
+  "updatedAt": "2026-12-28",
+  "readingLinks": [
+    {"label":"Read the story","href":"#lake-and-struggle"},
+    {"label":"Recite Gajendra Stuti","href":"/stotrams/gajendra-stuti"}
+  ],
   "readingMinutes": 16,
   "category": "Vishnu",
   "tableOfContents": true,
@@ -159,7 +164,7 @@ export const gajendraMokshaArticle:Article={
       "heading": "Is Gajendra Stuti the same as the full Gajendra Moksha story?",
       "paragraphs": [
         "Not exactly. Gajendra Stuti is the elephant king's hymn, principally in Bhagavata 8.3. The larger Gajendra Moksha story includes chapters 8.2 through 8.4: the lake, the struggle, the decision to surrender, the prayer, the rescue and the background of both creatures.",
-        "Someone searching for 'Gajendra Moksha Stotram lyrics' usually wants the Sanskrit prayer. Someone searching for 'Gajendra Moksha story' may want the complete narrative and its meaning. Keeping these distinct makes it easier to choose an authentic text. Printed stotra collections sometimes use different headings or include surrounding narrative verses in their recitation format; compare their source and verse divisions.",
+        "In the [prayer itself](/stotrams/gajendra-stuti), Gajendra’s words run from verse 2 to verse 29 of the third chapter. Listen for the change of voice in verse 30. Shuka takes up the story again, and only then do we see who has heard the elephant.",
         "If you begin with just one passage, read the resolution in 8.2.31–33, the opening prayer in 8.3.1–5, the lotus and rescue in 8.3.31–33, and the explanation of liberation in 8.4.3–13. Together these passages preserve the episode's full devotional movement."
       ]
     },
