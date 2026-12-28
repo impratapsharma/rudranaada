@@ -19,7 +19,7 @@ import {virataParva} from './mahabharata-parvas-virata';
 
 export const parvaDirectoryPath='/mahabharata/parvas';
 export const parvasUpdatedAt='2026-12-28';
-export type ParvaSection={id:string;heading:string;division:string;reference:string;paragraphs:string[];characters?:string[]};
+export type ParvaSection={id:string;heading:string;division:string;reference:string;paragraphs:string[];characters?:string[];verse?:{text:string;meaning:string;ref:string}};
 export type ParvaGuide={book:number;slug:string;title:string;description:string;dek:string;summary:string;sections:ParvaSection[];questions:{question:string;answer:string}[];notes:string[];places:{name:string;description:string}[];verse?:{text:string;meaning:string;ref:string};image?:{src:string;alt:string;caption:string}};
 export const parvaBooks=[
  ['Adi','आदिपर्व','The beginnings of the Bharata dynasty, the serpent sacrifice, the Pandavas’ childhood and the founding of Indraprastha.'],
@@ -75,7 +75,15 @@ export const parvaSources=(g:ParvaGuide)=>g.book>=5?[
  {label:'Kisari Mohan Ganguli (1883–1896) · '+parvaBooks[g.book-1].name,href:'https://www.wisdomlib.org/hinduism/book/the-mahabharata-mohan/d/doc'+ganguliDocs[g.book]+'.html',note:'Traditional English translation, episode index and selected passages.'},
  {label:'Gita Press · Mahabharata, Volume '+gitaVolume(g)+' (digitized contents)',href:'https://sarvakosh.com/granth/mahabharat-by-gita-press-vol-'+gitaVolume(g),note:'Sanskrit–Hindi edition; chapter sequence and contents used to orient the narrative.'},
  ...(g.book===6?[{label:'Sringeri Sharada Peetham · Gita Jayanti Celebrations',href:'https://www.sringeri.net/events/gita-jayanti-celebrations-2017',note:'Sri Sannidhanam’s discourse on Self-knowledge, svadharma and disciplined action in the Bhagavad Gita.'}]:[]),
- ...(g.book===13?[{label:'Sharada Granthalaya · Sri Vishnu Sahasranama Stotram',href:'https://books.sringeri.net/products/sri-vishnu-sahasranama-stotra',note:'The traditional hymn and its association with Sri Shankara Bhagavatpada’s commentary; edition information.'}]:[])
+ ...(g.book===12?[
+ {label:'Sanskrit Mahabharata · 12.70.6',href:'https://www.wisdomlib.org/hinduism/book/mahabharata-sanskrit/d/doc1019084.html',note:'Verse on the king as the cause of the age; the corresponding chapter division differs in the Gita Press edition.'},
+ {label:'Sanskrit Mahabharata · 12.261.32',href:'https://www.wisdomlib.org/hinduism/book/mahabharata-sanskrit/d/doc1025878.html',note:'Verse on freedom from fear and one’s relation to all beings in the Kapila–Syumarasmi discussion.'}
+ ]:[]),
+ ...(g.book===13?[
+ {label:'Sanskrit Mahabharata · 13.117.37',href:'https://www.wisdomlib.org/hinduism/book/mahabharata-sanskrit/d/doc1034970.html',note:'Verse praising ahimsa, with numbering from the Sanskrit edition.'},
+ {label:'Sanskrit Mahabharata · 13.135.2',href:'https://www.wisdomlib.org/hinduism/book/mahabharata-sanskrit/d/doc1035685.html',note:'Yudhishthira’s opening question to Bhishma before the Vishnu Sahasranama.'},
+ {label:'Sringeri Sharada Peetham · Anugraha Bhashanam at Lingannapeta, December 2012',href:'https://vijayayatra.sringeri.net/archiveyatra/lingannapeta-december-19-21-2012/',note:'Sri Bharati Tirtha on the movement from duties of a king to the universal practice of divine remembrance in Bhishma’s teaching.'},
+ {label:'Sharada Granthalaya · Sri Vishnu Sahasranama Stotram',href:'https://books.sringeri.net/products/sri-vishnu-sahasranama-stotra',note:'The traditional hymn and its association with Sri Shankara Bhagavatpada’s commentary; edition information.'}]:[])
 ]:g.book===4?[
  {label:"Kisari Mohan Ganguli (1883–1896) · Virata Parva",href:"https://www.wisdomlib.org/hinduism/book/the-mahabharata-mohan/d/doc374929.html",note:"Traditional English translation and numbered passage index."},
  {label:"Gita Press · Virata Parva, adhyaya 6",href:"https://sarvakosh.com/granth/mahabharat-by-gita-press-vol-2?from=2136",note:"Digitized Sanskrit–Hindi text of Yudhishthira’s Durga stuti."},

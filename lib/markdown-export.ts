@@ -130,7 +130,7 @@ function parvaMarkdown(slug?:string){
   const g=getParva(slug);if(!g)return null;
   const lines=['# '+g.title,'','Canonical: '+site.url+parvaDirectoryPath+'/'+g.slug,'',g.dek,''];
   if(g.verse)lines.push(g.verse.text,'',g.verse.meaning,'',g.verse.ref,'');
-  for(const s of g.sections){lines.push('## '+s.heading,'','Traditional division: '+s.division,'',...s.paragraphs.flatMap(p=>[p,'']),'');if(s.characters?.length)lines.push('Related characters: '+s.characters.map(slug=>'['+(characters.find(c=>c.slug===slug)?.name??slug)+']('+site.url+characterPath+'#'+slug+')').join(', '),'');}
+  for(const s of g.sections){lines.push('## '+s.heading,'','Traditional division: '+s.division,'',...s.paragraphs.flatMap(p=>[p,'']),'');if(s.verse)lines.push(s.verse.text,'',s.verse.meaning,'',s.verse.ref,'');if(s.characters?.length)lines.push('Related characters: '+s.characters.map(slug=>'['+(characters.find(c=>c.slug===slug)?.name??slug)+']('+site.url+characterPath+'#'+slug+')').join(', '),'');}
   lines.push('## Places and kingdoms','',...g.places.map(p=>'- '+p.name+': '+p.description),'');
   lines.push('[All 18 Parvas]('+site.url+parvaDirectoryPath+')','','## Edition notes and sources','',...g.notes.map(n=>'- '+n),'',...parvaSources(g).map(sourceLine),'','### Further reading','',...parvaFurtherReading(g).map(sourceLine),'','### Passage references','',...g.sections.map(s=>'- '+s.heading+': '+s.reference),'','[RudraNāda’s editorial approach]('+site.url+'/about#editorial-method)');return lines.join('\n');
 }

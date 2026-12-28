@@ -30,7 +30,7 @@ export default async function Page({params}:{params:Promise<{parva:string}>}){
  <div className="shell guideLayout"><aside className="guideSidebar"><GuideContents items={contents}/></aside><div className="guideBody">
 
  {guide.verse&&<figure className="parvaVerse"><blockquote lang="sa">{guide.verse.text}</blockquote><figcaption>{guide.verse.meaning}<small>{guide.verse.ref}</small></figcaption></figure>}
- <div className="guideProse">{guide.sections.map(s=><section key={s.id} id={s.id} className="parvaSection"><div className="parvaDivision">{s.division}</div><h2>{s.heading}</h2>{s.paragraphs.map((p,i)=><p key={i}><GuideText text={p}/></p>)}
+ <div className="guideProse">{guide.sections.map(s=><section key={s.id} id={s.id} className="parvaSection"><div className="parvaDivision">{s.division}</div><h2>{s.heading}</h2>{s.paragraphs.map((p,i)=><p key={i}><GuideText text={p}/></p>)}{s.verse&&<figure className="parvaVerse"><blockquote lang="sa">{s.verse.text}</blockquote><figcaption>{s.verse.meaning}<small>{s.verse.ref}</small></figcaption></figure>}
  {!!s.characters?.length&&<nav className="parvaPeople" aria-label={'Characters in '+s.heading}><strong>Characters in this episode</strong><div>{s.characters.map(slug=><Link key={slug} href={characterPath+'#'+slug}>{characterBySlug[slug]?.name}</Link>)}</div></nav>}
  {s.id==='maya'&&<Link className="ink" href={parvaDirectoryPath+'/sabha-parva#maya-sabha'}>Continue to the construction of Maya Sabha →</Link>}
  {s.id==='maya-sabha'&&<Link className="ink" href={parvaDirectoryPath+'/adi-parva#maya'}>Read how Arjuna rescued Maya →</Link>}
