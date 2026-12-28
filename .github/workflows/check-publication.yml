@@ -7,7 +7,9 @@ on:
       - 'scripts/check-release.mjs'
       - 'scripts/notify-articles.mjs'
   schedule:
-    - cron: '42 2 * * *'
+    - cron: '42 2 * * *' # 08:12 IST
+    - cron: '42 12 * * *' # 18:12 IST
+    - cron: '42 15 28 12 *' # 21:12 IST, Dec 28 sprint slot
   workflow_dispatch:
 permissions:
   contents: read
@@ -19,6 +21,9 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
       - run: node scripts/check-release.mjs
   notify:
     runs-on: ubuntu-latest

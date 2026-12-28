@@ -13,7 +13,7 @@ while(Date.now()<timeout){
   try{
     const res=await get(url);
     const html=res.ok?await res.text():'';
-    const titleOk=html.includes('<h1>')&&html.includes('articleFeaturedImage')&&html.includes('articleInlineImage');
+    const titleOk=html.includes('<h1>')&&html.includes('articleFeaturedImage')&&(manifest.layout==='reference-guide'||html.includes('articleInlineImage'));
     const expected=manifest.images.every(i=>html.includes(i.file));
     const sitemap=await get(base+'/sitemap.xml'),map=sitemap.ok?await sitemap.text():'';
     let assets=true;
@@ -24,7 +24,7 @@ while(Date.now()<timeout){
       if(payload.byteLength<(img.file.endsWith('.svg')?2000:15000)){assets=false;break;}
     }
     if(res.ok&&titleOk&&expected&&sitemap.ok&&map.includes(url)&&assets){
-      console.log('LIVE VERIFIED: '+url+' (HTTP 200, featured plus inline images, assets and sitemap)');
+      console.log('LIVE VERIFIED: '+url+' (HTTP 200, required images, assets and sitemap)');
       process.exit(0);
     }
     detail='page='+res.status+', markup='+titleOk+', references='+expected+', sitemap='+sitemap.status+', assets='+assets;
