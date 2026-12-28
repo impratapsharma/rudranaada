@@ -1381,5 +1381,839 @@ export const remainingCharacters:Character[]=[
       "karna",
       "arjuna"
     ]
+  },
+  {
+    "slug": "arundhati",
+    "name": "Arundhati",
+    "sanskrit": "अरुन्धती",
+    "aliases": "Arundhati",
+    "group": "sages",
+    "role": "Sage and wife of Vasishtha",
+    "family": "",
+    "story": "Accompanies the ascetics in the story of their refusal of Vrishadarbhi's gifts. She also appears as a teacher of dharma in Anushasana Parva.",
+    "legacy": "",
+    "refs": [
+      [
+        13,
+        "Why the seven sages refuse a king's wealth",
+        "saptarishis-gifts"
+      ]
+    ],
+    "related": [
+      "vasishtha",
+      "indra"
+    ]
+  },
+  {
+    "slug": "atri",
+    "name": "Atri",
+    "sanskrit": "अत्रि",
+    "aliases": "Atri",
+    "group": "sages",
+    "role": "Ancient rishi",
+    "family": "",
+    "story": "Instructs Nimi about the observance of shraddha and appears among the celebrated sages of the epic.",
+    "legacy": "",
+    "refs": [
+      [
+        13,
+        "Nimi, Atri and the origin of the ancestral offering",
+        "nimi-shraddha"
+      ],
+      [
+        13,
+        "Kartavirya Arjuna and the limits of royal power",
+        "kartavirya-vayu"
+      ]
+    ],
+    "related": [
+      "nimi",
+      "agastya",
+      "vasishtha"
+    ]
+  },
+  {
+    "slug": "bodhya",
+    "name": "Bodhya",
+    "sanskrit": "बोध्य",
+    "aliases": "Bodhya",
+    "group": "sages",
+    "role": "Renunciant who instructs Nahusha",
+    "family": "",
+    "story": "Names six teachers encountered in ordinary life in the discourse known as the Bodhya Gita.",
+    "legacy": "",
+    "refs": [
+      [
+        12,
+        "Manki, Bodhya and the teachers found in ordinary life",
+        "manki"
+      ]
+    ],
+    "related": [
+      "nahusha",
+      "manki"
+    ]
+  },
+  {
+    "slug": "charvaka-rakshasa",
+    "name": "Charvaka (rakshasa)",
+    "sanskrit": "चार्वाक",
+    "aliases": "Charvaka (rakshasa)",
+    "group": "tales",
+    "role": "Rakshasa allied with Duryodhana",
+    "family": "",
+    "story": "Disguises himself in the assembly at Yudhishthira's return to Hastinapura and falsely claims to speak for the Brahmanas. This character is distinct from the philosophical school called Charvaka.",
+    "legacy": "",
+    "refs": [
+      [
+        12,
+        "Entering Hastinapura after the destruction",
+        "charvaka"
+      ]
+    ],
+    "related": [
+      "duryodhana",
+      "yudhishthira",
+      "krishna"
+    ]
+  },
+  {
+    "slug": "dattatreya",
+    "name": "Dattatreya",
+    "sanskrit": "दत्तात्रेय",
+    "aliases": "Dattatreya",
+    "group": "sages",
+    "role": "Sage who bestows boons on Kartavirya Arjuna",
+    "family": "",
+    "story": "Grants the Haihaya ruler extraordinary powers; the ruler's pride later becomes the subject of Vayu's instruction.",
+    "legacy": "",
+    "refs": [
+      [
+        13,
+        "Kartavirya Arjuna and the limits of royal power",
+        "kartavirya-vayu"
+      ]
+    ],
+    "related": [
+      "kartavirya-arjuna",
+      "atri"
+    ]
+  },
+  {
+    "slug": "gadhi",
+    "name": "Gadhi",
+    "sanskrit": "गाधि",
+    "aliases": "Gadhi",
+    "group": "ancestors",
+    "role": "King of the Kushika dynasty",
+    "family": "",
+    "story": "Father of Vishvamitra and of Satyavati, the wife of Richika. His family is connected with the lineage of Jamadagni.",
+    "legacy": "",
+    "refs": [
+      [
+        13,
+        "Vishvamitra, Richika and the complexity of ancestry",
+        "vishvamitra-ruchika"
+      ]
+    ],
+    "related": [
+      "vishvamitra",
+      "richika",
+      "satyavati-richika",
+      "kushika"
+    ]
+  },
+  {
+    "slug": "ikshvaku",
+    "name": "Ikshvaku",
+    "sanskrit": "इक्ष्वाकु",
+    "aliases": "Ikshvaku",
+    "group": "ancestors",
+    "role": "Ancient royal ancestor",
+    "family": "",
+    "story": "In the Mokshadharma japa narrative, a king named Ikshvaku debates the merit of sacred recitation with a Brahmana.",
+    "legacy": "",
+    "refs": [
+      [
+        12,
+        "Meditation, japa and the Brahmana who refused a reward",
+        "japa"
+      ]
+    ],
+    "related": [
+      "yama"
+    ]
+  },
+  {
+    "slug": "jamadagni",
+    "name": "Jamadagni",
+    "sanskrit": "जमदग्नि",
+    "aliases": "Jamadagni",
+    "group": "sages",
+    "role": "Sage and father of Parashurama",
+    "family": "",
+    "story": "Son of Richika and Satyavati, husband of Renuka. The story of the umbrella and sandals recounts how the Sun protected Renuka from heat.",
+    "legacy": "",
+    "refs": [
+      [
+        13,
+        "Vishvamitra, Richika and the complexity of ancestry",
+        "vishvamitra-ruchika"
+      ],
+      [
+        13,
+        "Renuka and the practical origin of sandals and an umbrella",
+        "renuka-sun"
+      ]
+    ],
+    "related": [
+      "richika",
+      "renuka",
+      "parashurama"
+    ]
+  },
+  {
+    "slug": "karala-janaka",
+    "name": "Karala Janaka",
+    "sanskrit": "करालजनक",
+    "aliases": "Karala Janaka",
+    "group": "tales",
+    "role": "Royal interlocutor of Vasishtha",
+    "family": "",
+    "story": "Asks about the perishable and imperishable and the nature of liberating knowledge in Mokshadharma.",
+    "legacy": "",
+    "refs": [
+      [
+        12,
+        "Vasishtha and Karala Janaka: the perishable and imperishable",
+        "vasishtha-karala"
+      ]
+    ],
+    "related": [
+      "vasishtha",
+      "janaka"
+    ]
+  },
+  {
+    "slug": "kartavirya-arjuna",
+    "name": "Kartavirya Arjuna",
+    "sanskrit": "कार्तवीर्यार्जुन",
+    "aliases": "Kartavirya Arjuna",
+    "group": "warriors",
+    "role": "Haihaya king associated with the thousand arms",
+    "family": "",
+    "story": "Receives boons from Dattatreya; Vayu challenges his assumption that royal power exceeds spiritual discipline. Distinct from the Pandava Arjuna.",
+    "legacy": "",
+    "refs": [
+      [
+        13,
+        "Kartavirya Arjuna and the limits of royal power",
+        "kartavirya-vayu"
+      ]
+    ],
+    "related": [
+      "dattatreya",
+      "vayu",
+      "jamadagni",
+      "parashurama"
+    ]
+  },
+  {
+    "slug": "likhita",
+    "name": "Likhita",
+    "sanskrit": "लिखित",
+    "aliases": "Likhita",
+    "group": "sages",
+    "role": "Brother of Shankha",
+    "family": "",
+    "story": "Takes fruit without permission and submits to King Sudyumna's judgement. His story raises the relation of personal forgiveness to royal duties.",
+    "legacy": "",
+    "refs": [
+      [
+        12,
+        "Two brothers, a stolen fruit and the king's duty",
+        "sankha-likhita"
+      ]
+    ],
+    "related": [
+      "sankha-sage",
+      "sudyumna"
+    ]
+  },
+  {
+    "slug": "lomasa-cat",
+    "name": "Lomasa (cat)",
+    "sanskrit": "लोमश",
+    "aliases": "Lomasa (cat)",
+    "group": "tales",
+    "role": "Cat in the Palita fable",
+    "family": "",
+    "story": "Trapped by a hunter, cooperates with Palita the mouse until each can escape. Distinct from the sage Lomasha.",
+    "legacy": "",
+    "refs": [
+      [
+        12,
+        "Palita the mouse and Lomasa the cat",
+        "palita-lomasa"
+      ]
+    ],
+    "related": [
+      "palita-mouse"
+    ]
+  },
+  {
+    "slug": "manki",
+    "name": "Manki",
+    "sanskrit": "मङ्कि",
+    "aliases": "Manki",
+    "group": "tales",
+    "role": "Seeker in the Manki Gita",
+    "family": "",
+    "story": "Loses his newly acquired pair of bullocks and reflects on the suffering created by the continual pursuit of possessions.",
+    "legacy": "",
+    "refs": [
+      [
+        12,
+        "Manki, Bodhya and the teachers found in ordinary life",
+        "manki"
+      ]
+    ],
+    "related": [
+      "bodhya",
+      "bhishma"
+    ]
+  },
+  {
+    "slug": "matanga",
+    "name": "Matanga",
+    "sanskrit": "मतङ्ग",
+    "aliases": "Matanga",
+    "group": "sages",
+    "role": "Ascetic who seeks a change of status",
+    "family": "",
+    "story": "Undertakes prolonged tapas and debates with Indra, who offers an alternative boon to the one originally requested.",
+    "legacy": "",
+    "refs": [
+      [
+        13,
+        "Matanga's austerities and Indra's answer",
+        "matanga"
+      ]
+    ],
+    "related": [
+      "indra",
+      "bhishma"
+    ]
+  },
+  {
+    "slug": "namuchi",
+    "name": "Namuchi",
+    "sanskrit": "नमुचि",
+    "aliases": "Namuchi",
+    "group": "tales",
+    "role": "Asura appearing in the dialogue with Indra",
+    "family": "",
+    "story": "Speaks with the lord of the gods about adversity and the changing fortunes of beings.",
+    "legacy": "",
+    "refs": [
+      [
+        12,
+        "Indra speaks to those defeated by time",
+        "bali-namuchi"
+      ]
+    ],
+    "related": [
+      "indra",
+      "bali"
+    ]
+  },
+  {
+    "slug": "nimi",
+    "name": "Nimi",
+    "sanskrit": "निमि",
+    "aliases": "Nimi",
+    "group": "sages",
+    "role": "Father in the account of ancestral offerings",
+    "family": "",
+    "story": "Mourning his son, performs an offering; Atri explains the ancestral tradition. Distinct from other kings and sages bearing the name Nimi.",
+    "legacy": "",
+    "refs": [
+      [
+        13,
+        "Nimi, Atri and the origin of the ancestral offering",
+        "nimi-shraddha"
+      ]
+    ],
+    "related": [
+      "atri"
+    ]
+  },
+  {
+    "slug": "nriga",
+    "name": "Nriga",
+    "sanskrit": "नृग",
+    "aliases": "Nriga",
+    "group": "tales",
+    "role": "King renowned for gifts of cows",
+    "family": "",
+    "story": "Accidentally gives away a cow belonging to another, is born as a large lizard in consequence, and is later released by Krishna.",
+    "legacy": "",
+    "refs": [
+      [
+        13,
+        "King Nriga and a cow he did not own",
+        "nriga"
+      ]
+    ],
+    "related": [
+      "krishna",
+      "bhishma"
+    ]
+  },
+  {
+    "slug": "palita-mouse",
+    "name": "Palita (mouse)",
+    "sanskrit": "पलित",
+    "aliases": "Palita (mouse)",
+    "group": "tales",
+    "role": "Mouse in the fable about alliances",
+    "family": "",
+    "story": "Negotiates a temporary alliance with the trapped cat Lomasa to protect both from danger while retaining prudence.",
+    "legacy": "",
+    "refs": [
+      [
+        12,
+        "Palita the mouse and Lomasa the cat",
+        "palita-lomasa"
+      ]
+    ],
+    "related": [
+      "lomasa-cat"
+    ]
+  },
+  {
+    "slug": "parashara",
+    "name": "Parashara",
+    "sanskrit": "पराशर",
+    "aliases": "Parashara",
+    "group": "sages",
+    "role": "Sage and father of Vyasa",
+    "family": "",
+    "story": "In the Parashara Gita instructs Janaka on the fruits of action, rightful livelihood, conduct and liberation.",
+    "legacy": "",
+    "refs": [
+      [
+        12,
+        "The Parashara Gita",
+        "parashara-gita"
+      ]
+    ],
+    "related": [
+      "vyasa",
+      "janaka",
+      "satyavati"
+    ]
+  },
+  {
+    "slug": "prahlada",
+    "name": "Prahlada",
+    "sanskrit": "प्रह्लाद",
+    "aliases": "Prahlada",
+    "group": "tales",
+    "role": "Daitya ruler and interlocutor of Indra",
+    "family": "",
+    "story": "The story of his shila shows the dependence of prosperity on character. He also questions an avadhuta in Mokshadharma.",
+    "legacy": "",
+    "refs": [
+      [
+        12,
+        "Prahlada and the meaning of character",
+        "prahlada-character"
+      ],
+      [
+        12,
+        "Manki, Bodhya and the teachers found in ordinary life",
+        "manki"
+      ]
+    ],
+    "related": [
+      "indra",
+      "bali"
+    ]
+  },
+  {
+    "slug": "pundarika",
+    "name": "Pundarika",
+    "sanskrit": "पुण्डरीक",
+    "aliases": "Pundarika",
+    "group": "sages",
+    "role": "Devotee instructed by Narada",
+    "family": "",
+    "story": "Receives teaching concerning the worship of Narayana in Anushasana Parva.",
+    "legacy": "",
+    "refs": [
+      [
+        13,
+        "Narada and Pundarika's worship of Narayana",
+        "pundarika"
+      ]
+    ],
+    "related": [
+      "narada",
+      "krishna"
+    ]
+  },
+  {
+    "slug": "renuka",
+    "name": "Renuka",
+    "sanskrit": "रेणुका",
+    "aliases": "Renuka",
+    "group": "family",
+    "role": "Wife of Jamadagni and mother of Parashurama",
+    "family": "",
+    "story": "Her suffering in the heat prompts the legend explaining the origination of umbrella and sandal gifts.",
+    "legacy": "",
+    "refs": [
+      [
+        13,
+        "Renuka and the practical origin of sandals and an umbrella",
+        "renuka-sun"
+      ]
+    ],
+    "related": [
+      "jamadagni",
+      "parashurama",
+      "surya"
+    ]
+  },
+  {
+    "slug": "richika",
+    "name": "Richika",
+    "sanskrit": "ऋचीक",
+    "aliases": "Richika",
+    "group": "sages",
+    "role": "Sage of the Bhrigu lineage",
+    "family": "",
+    "story": "Marries Gadhi's daughter Satyavati; the exchanged sacrificial preparations in their family connect the lines of Vishvamitra and Jamadagni.",
+    "legacy": "",
+    "refs": [
+      [
+        13,
+        "Vishvamitra, Richika and the complexity of ancestry",
+        "vishvamitra-ruchika"
+      ]
+    ],
+    "related": [
+      "gadhi",
+      "satyavati-richika",
+      "jamadagni"
+    ]
+  },
+  {
+    "slug": "satyavati-richika",
+    "name": "Satyavati (wife of Richika)",
+    "sanskrit": "सत्यवती",
+    "aliases": "Satyavati (wife of Richika)",
+    "group": "family",
+    "role": "Daughter of Gadhi and mother of Jamadagni",
+    "family": "",
+    "story": "The account of the exchanged consecrated preparations links her descendants with the different dispositions of sages and kings. Distinct from Satyavati of the Kuru dynasty.",
+    "legacy": "",
+    "refs": [
+      [
+        13,
+        "Vishvamitra, Richika and the complexity of ancestry",
+        "vishvamitra-ruchika"
+      ]
+    ],
+    "related": [
+      "richika",
+      "gadhi",
+      "vishvamitra",
+      "jamadagni"
+    ]
+  },
+  {
+    "slug": "sankha-sage",
+    "name": "Shankha (sage)",
+    "sanskrit": "शङ्ख",
+    "aliases": "Shankha (sage)",
+    "group": "sages",
+    "role": "Brother of Likhita",
+    "family": "",
+    "story": "Directs his brother to bring a case of taking fruit without permission before the king; subsequently restores him through austerity.",
+    "legacy": "",
+    "refs": [
+      [
+        12,
+        "Two brothers, a stolen fruit and the king's duty",
+        "sankha-likhita"
+      ]
+    ],
+    "related": [
+      "likhita",
+      "sudyumna"
+    ]
+  },
+  {
+    "slug": "senajit",
+    "name": "Senajit",
+    "sanskrit": "सेनजित्",
+    "aliases": "Senajit",
+    "group": "tales",
+    "role": "King counselled after the death of a son",
+    "family": "",
+    "story": "Receives instruction on transience and grief in the opening Mokshadharma passages.",
+    "legacy": "",
+    "refs": [
+      [
+        12,
+        "Senajit's grief and the urgency of life",
+        "senajit"
+      ]
+    ],
+    "related": [
+      "bhishma"
+    ]
+  },
+  {
+    "slug": "sudyumna",
+    "name": "Sudyumna",
+    "sanskrit": "सुद्युम्न",
+    "aliases": "Sudyumna",
+    "group": "tales",
+    "role": "King in the Shankha and Likhita narrative",
+    "family": "",
+    "story": "Receives Likhita's admission and is urged to perform the duties of judgement despite his wish to forgive.",
+    "legacy": "",
+    "refs": [
+      [
+        12,
+        "Two brothers, a stolen fruit and the king's duty",
+        "sankha-likhita"
+      ]
+    ],
+    "related": [
+      "sankha-sage",
+      "likhita"
+    ]
+  },
+  {
+    "slug": "utathya",
+    "name": "Utathya",
+    "sanskrit": "उतथ्य",
+    "aliases": "Utathya",
+    "group": "sages",
+    "role": "Sage cited by Vayu",
+    "family": "",
+    "story": "His spiritual power forms part of Vayu's teaching to Kartavirya Arjuna about the limits of temporal authority.",
+    "legacy": "",
+    "refs": [
+      [
+        13,
+        "Kartavirya Arjuna and the limits of royal power",
+        "kartavirya-vayu"
+      ]
+    ],
+    "related": [
+      "vayu",
+      "kartavirya-arjuna"
+    ]
+  },
+  {
+    "slug": "vayu",
+    "name": "Vayu",
+    "sanskrit": "वायु",
+    "aliases": "Vayu",
+    "group": "nagas",
+    "role": "Wind deity, divine father of Bhima",
+    "family": "",
+    "story": "Instructs Kartavirya Arjuna through stories of sages; also associated with the births and powers of Bhima and Hanuman.",
+    "legacy": "",
+    "refs": [
+      [
+        13,
+        "Kartavirya Arjuna and the limits of royal power",
+        "kartavirya-vayu"
+      ]
+    ],
+    "related": [
+      "bhima",
+      "hanuman",
+      "kartavirya-arjuna"
+    ]
+  },
+  {
+    "slug": "yajnavalkya",
+    "name": "Yajnavalkya",
+    "sanskrit": "याज्ञवल्क्य",
+    "aliases": "Yajnavalkya",
+    "group": "sages",
+    "role": "Teacher of the Janaka dialogues",
+    "family": "",
+    "story": "Discusses the principles of nature, the conscious self, the gunas and Yoga in the later Mokshadharma chapters.",
+    "legacy": "",
+    "refs": [
+      [
+        12,
+        "Yajnavalkya's enumeration of nature and the Self",
+        "yajnavalkya"
+      ]
+    ],
+    "related": [
+      "janaka",
+      "panchashikha",
+      "vasishtha"
+    ]
+  },
+  {
+    "slug": "srinjaya",
+    "name": "Srinjaya",
+    "sanskrit": "सृञ्जय",
+    "aliases": "Srinjaya",
+    "group": "tales",
+    "role": "King consoled by Narada",
+    "family": "",
+    "story": "The story of his extraordinary son Suvarnashthivin is used in the discourse on grief and the limits of royal fortune.",
+    "legacy": "",
+    "refs": [
+      [
+        12,
+        "Entering Hastinapura after the destruction",
+        "charvaka"
+      ]
+    ],
+    "related": [
+      "narada",
+      "suvarnashthivin"
+    ]
+  },
+  {
+    "slug": "suvarnashthivin",
+    "name": "Suvarnashthivin",
+    "sanskrit": "सुवर्णष्ठीविन्",
+    "aliases": "Suvarnashthivin",
+    "group": "tales",
+    "role": "Son of King Srinjaya",
+    "family": "",
+    "story": "His extraordinary birth, death and restoration are recounted as part of Narada's consolation of the king.",
+    "legacy": "",
+    "refs": [
+      [
+        12,
+        "Entering Hastinapura after the destruction",
+        "charvaka"
+      ]
+    ],
+    "related": [
+      "srinjaya",
+      "narada"
+    ]
+  },
+  {
+    "slug": "ashma",
+    "name": "Ashma",
+    "sanskrit": "अश्मा",
+    "aliases": "Ashma",
+    "group": "sages",
+    "role": "Counsellor of Janaka",
+    "family": "",
+    "story": "Instructs the king on the inevitability of change and the need to remain steady in adversity.",
+    "legacy": "",
+    "refs": [
+      [
+        12,
+        "Two brothers, a stolen fruit and the king's duty",
+        "sankha-likhita"
+      ]
+    ],
+    "related": [
+      "janaka",
+      "vyasa"
+    ]
+  },
+  {
+    "slug": "shampaka",
+    "name": "Shampaka",
+    "sanskrit": "शम्पाक",
+    "aliases": "Shampaka",
+    "group": "sages",
+    "role": "Brahmana cited in Mokshadharma",
+    "family": "",
+    "story": "Teaches about relinquishment and the peace found in freedom from possessiveness.",
+    "legacy": "",
+    "refs": [
+      [
+        12,
+        "Senajit's grief and the urgency of life",
+        "senajit"
+      ]
+    ],
+    "related": [
+      "bhishma"
+    ]
+  },
+  {
+    "slug": "pingala",
+    "name": "Pingala",
+    "sanskrit": "पिङ्गला",
+    "aliases": "Pingala",
+    "group": "tales",
+    "role": "Woman whose recognition of disappointed expectation is recalled by Bodhya",
+    "family": "",
+    "story": "Her release from expectation becomes a lesson in inward peace, with a related account in the Bhagavata Purana.",
+    "legacy": "",
+    "refs": [
+      [
+        12,
+        "Manki, Bodhya and the teachers found in ordinary life",
+        "manki"
+      ]
+    ],
+    "related": [
+      "bodhya"
+    ]
+  },
+  {
+    "slug": "kapila",
+    "name": "Kapila",
+    "sanskrit": "कपिल",
+    "aliases": "Kapila",
+    "group": "sages",
+    "role": "Sage associated with knowledge and renunciation",
+    "family": "",
+    "story": "Discusses sacrifice, scriptural authority, action and liberation with Syumarasmi in Mokshadharma.",
+    "legacy": "",
+    "refs": [
+      [
+        12,
+        "Satyavan, Kapila and the debate over injury and action",
+        "kapila-syumarasmi"
+      ]
+    ],
+    "related": [
+      "syumarasmi"
+    ]
+  },
+  {
+    "slug": "syumarasmi",
+    "name": "Syumarasmi",
+    "sanskrit": "स्यूमरश्मि",
+    "aliases": "Syumarasmi",
+    "group": "sages",
+    "role": "Interlocutor of Kapila",
+    "family": "",
+    "story": "Questions how the Veda can praise action and renunciation, seeking the answer to his doubts about the householder and the path of knowledge.",
+    "legacy": "",
+    "refs": [
+      [
+        12,
+        "Satyavan, Kapila and the debate over injury and action",
+        "kapila-syumarasmi"
+      ]
+    ],
+    "related": [
+      "kapila"
+    ]
   }
 ];
