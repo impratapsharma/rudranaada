@@ -19,7 +19,7 @@ export function generateStaticParams(){
 
 function read({hymn,edition=[]}:Params){
   const h=hymns.find(item=>item.slug===hymn);
-  const part=edition[0];
+  const part=edition.length ? edition[0] : undefined;
   if(!h||edition.length>1||(part!==undefined&&!isIndicScript(part)))notFound();
   const script:ReaderScript=part??'english';
   return {h,script,meta:readerMeta[script]};
