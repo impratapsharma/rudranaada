@@ -23,6 +23,7 @@ export default function sitemap():MetadataRoute.Sitemap{
     {path:'/festivals',priority:0.95,frequency:'weekly' as const},
     {path:'/mahabharata',priority:0.9,frequency:'weekly' as const},
     {path:'/mahabharata/educators',priority:0.85,frequency:'monthly' as const},
+    {path:'/mahabharata/family-tree',priority:0.9,frequency:'monthly' as const},
     {path:parvaDirectoryPath,priority:0.9,frequency:'monthly' as const},
     {path:characterPath,priority:0.9,frequency:'monthly' as const},
     {path:'/bhagavad-gita',priority:0.95,frequency:'monthly' as const},

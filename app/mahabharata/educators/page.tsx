@@ -259,7 +259,7 @@ export default function Page(){
     <h2>Family relationships and key terms</h2>
     <p>Readers unfamiliar with the epic can use this family reference while following the changing generations and alliances.</p>
     <dl className="educatorFamily">{family.map(([name,note])=><div key={name}><dt>{name}</dt><dd>{note}</dd></div>)}</dl>
-    <p><Link className="ink" href="/mahabharata/characters">Explore the character encyclopedia →</Link> · <Link className="ink" href="/mahabharata#family">Kuru family overview →</Link></p>
+    <p><Link className="ink" href="/mahabharata/characters">Explore the character encyclopedia →</Link> · <Link className="ink" href="/mahabharata/family-tree">Interactive Mahabharata family tree →</Link></p>
     <h3>Terms to introduce before reading</h3><dl className="educatorTerms">{terms.map(([term,note])=><div key={term}><dt>{term}</dt><dd>{note}</dd></div>)}</dl>
    </section>
    <section id="assessment">

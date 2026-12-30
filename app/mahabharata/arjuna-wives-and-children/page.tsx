@@ -21,6 +21,7 @@ export default function Page(){
   return <article className={'shell '+styles.guide}>
     <Breadcrumbs items={[{label:'Mahabharata',href:'/mahabharata'},{label:'Arjuna’s family',href:path}]}/>
     <h1>Arjuna’s four wives and their sons</h1>
+    <p><Link href="/mahabharata/family-tree#person=arjuna&branch=heirs">Explore Arjuna’s family in the interactive tree →</Link></p>
     <p className={styles.lead}>When the royal horse reaches Manipura, a young king comes out with gifts to welcome his father. Arjuna looks at him and asks why he has come without his weapons.</p>
     <p>That young king is Babruvahana, the son of Arjuna and Chitrangada. To see why he grew up so far from his father, it helps to follow the four marriages that took Arjuna from Panchala to the Ganga, Manipura and Dvaraka.</p>
     <nav className={styles.family} aria-label="Arjuna’s family tree">
