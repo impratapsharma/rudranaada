@@ -101,8 +101,11 @@ function siblings(names:string,label='Sibling'){
 family('Dasharatha','Kausalya','Rama')
 family('Dasharatha','Kaikeyi','Bharata')
 family('Dasharatha','Sumitra','Lakshmana Shatrughna')
-siblings('Rama Bharata Lakshmana Shatrughna')
-family('Janaka','','Sita Urmila')
+siblings('Lakshmana Shatrughna','Brother (same mother)')
+for(const a of ['Rama','Bharata'])for(const b of ['Lakshmana','Shatrughna'])pair(a,b,'Half-brother')
+pair('Rama','Bharata','Half-brother')
+pair('Sita','Janaka','Adoptive father','Daughter')
+family('Janaka','','Urmila')
 family('Kushadhvaja','','Mandavi Shrutakirti')
 siblings('Janaka Kushadhvaja')
 siblings('Sita Urmila')
@@ -131,3 +134,74 @@ siblings('Indrajit Aksha')
 siblings('Jatayu Sampati')
 family('Gautama','Ahalya','')
 family('Atri','Anasuya','')
+
+// Basic identities remain visible even when a reader enters through a single episode.
+export const roles:Record<string,string>={
+ Dasharatha:'King of Ayodhya and father of the four princes',
+ Kausalya:'Dasharatha’s queen and Rama’s mother',
+ Kaikeyi:'Dasharatha’s queen and Bharata’s mother',
+ Sumitra:'Dasharatha’s queen and mother of Lakshmana and Shatrughna',
+ Rama:'Prince of Ayodhya, husband of Sita and central figure of the epic',
+ Bharata:'Son of Kaikeyi, brother of Rama and husband of Mandavi',
+ Lakshmana:'Son of Sumitra, brother and companion of Rama, husband of Urmila',
+ Shatrughna:'Son of Sumitra, younger brother of Rama and husband of Shrutakirti',
+ Manthara:'Attendant to Queen Kaikeyi',
+ Sumantra:'Dasharatha’s minister and charioteer',
+ Vasishtha:'Royal priest and teacher of the Ikshvaku dynasty',
+ Guha:'Nishada king of Shringaverapura and friend of Rama',
+ Lava:'Son of Rama and Sita and pupil of Valmiki',
+ Kusha:'Son of Rama and Sita and pupil of Valmiki',
+ Janaka:'King of Mithila, who finds and raises Sita',
+ Sita:'Daughter of Janaka, wife of Rama and mother of Lava and Kusha',
+ Urmila:'Daughter of Janaka, sister of Sita and wife of Lakshmana',
+ Kushadhvaja:'Brother of Janaka and father of Mandavi and Shrutakirti',
+ Mandavi:'Daughter of Kushadhvaja, cousin of Sita and wife of Bharata',
+ Shrutakirti:'Daughter of Kushadhvaja, cousin of Sita and wife of Shatrughna',
+ Vali:'King of Kishkindha, brother of Sugriva and father of Angada',
+ Sugriva:'Vanara king and ally of Rama',
+ Ruma:'Wife of Sugriva',
+ Tara:'Wife of Vali and mother of Angada',
+ Angada:'Son of Vali and leader of the southern search party',
+ Hanuman:'Son of Anjana, blessed by Vayu, and devoted messenger of Rama',
+ Anjana:'Mother of Hanuman',
+ Kesari:'Vanara chief and Hanuman’s father in the family tradition',
+ Vayu:'Wind deity and divine father of Hanuman',
+ Jambavan:'Elder of the bear warriors and adviser to the southern search party',
+ Nala:'Son of Vishvakarma and builder of the bridge to Lanka',
+ Nila:'Vanara commander in Sugriva’s army',
+ Swayamprabha:'Ascetic who safeguards the wondrous cavern',
+ Ravana:'King of Lanka and son of Vishrava and Kaikasi',
+ Mandodari:'Queen of Lanka and wife of Ravana',
+ Indrajit:'Son of Ravana, also known as Meghanada',
+ Kumbhakarna:'Brother of Ravana and Vibhishana',
+ Vibhishana:'Brother of Ravana who seeks Rama’s protection and becomes king of Lanka',
+ Shurpanakha:'Sister of Ravana, Kumbhakarna and Vibhishana',
+ Vishrava:'Sage and father of Kubera and Ravana',
+ Kaikasi:'Mother of Ravana, Kumbhakarna, Vibhishana and Shurpanakha',
+ Kubera:'Lord of wealth and half-brother of Ravana',
+ Pulastya:'Sage and ancestor of Ravana’s family',
+ Trijata:'Rakshasi guard who comforts Sita in Lanka',
+ Aksha:'Son of Ravana who confronts Hanuman',
+ Prahasta:'Commander of Ravana’s forces',
+ Jatayu:'Son of Aruna, brother of Sampati and friend of Dasharatha',
+ Sampati:'Elder brother of Jatayu',
+ Maricha:'Rakshasa ordered to take the form of the golden deer',
+ Khara:'Rakshasa ruler at Janasthana',
+ Dushana:'Rakshasa commander associated with Khara',
+ Kabandha:'Cursed being who directs Rama and Lakshmana toward Sugriva',
+ Shabari:'Ascetic devotee who welcomes Rama near Pampa',
+ Mainaka:'Mountain who offers Hanuman rest during his journey',
+ Surasa:'Mother of serpents who tests Hanuman',
+ Simhika:'Sea-dwelling being who catches shadows',
+ Valmiki:'Sage traditionally credited with composing the Ramayana',
+ Narada:'Sage who recounts Rama’s deeds to Valmiki',
+ Vishvamitra:'Sage who guides the young Rama and Lakshmana',
+ Ahalya:'Wife of Gautama whose encounter with Rama is told in Bala Kanda',
+ Gautama:'Sage and husband of Ahalya',
+ Parashurama:'Bhargava warrior-sage who encounters Rama after the wedding',
+ Bharadvaja:'Sage whose hermitage receives Rama and later Bharata',
+ Anasuya:'Ascetic and wife of Atri',
+ Atri:'Sage whose hermitage receives the exiles',
+ Agastya:'Sage who guides Rama in the forest and recounts Ravana’s ancestry',
+ Bhagiratha:'Ancient king of Rama’s dynasty associated with the descent of Ganga'
+}

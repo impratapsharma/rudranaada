@@ -12,3 +12,19 @@
 .rpRead small{display:block;color:#76462d;font-size:.87rem;margin-bottom:5px}
 .rpRead .rpFocus{background:#f6eee1;border-radius:12px;padding:22px;margin:24px 0}
 @media print{body:has(.rpRead) :is(header,footer,nav,button,details){display:none!important}.rpRead section{break-inside:avoid;padding:8px 0}.rpRead p{font-size:11pt}.rpRead{padding:0}}
+.rpOverview .rpHouseholds{display:grid;gap:14px;margin-top:18px}
+.rpHousehold{min-width:0;border:1px solid #ddc9ad;border-radius:12px;background:#fbf5e9;padding:18px}
+.rpCouple{display:flex;justify-content:center;flex-wrap:wrap;align-items:center;gap:8px;min-width:0}
+.rpCouple>span{display:flex;align-items:center;gap:8px}
+.rpMarriage{color:#956644}
+.rpDescendants{position:relative;text-align:center;padding-top:24px;margin-top:6px}
+.rpDescendants:before{content:'';height:20px;width:1px;position:absolute;inset:0 auto auto 50%;background:#9e7754}
+.rpDescendants>small{font-weight:600;text-transform:uppercase;letter-spacing:.08em;font-size:.72rem;margin:0 0 10px}
+.rpDescendants>.rpControl{margin:4px}
+.rpOffspring{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.rpBranch{flex:1 1 145px;min-width:0;border-top:1px solid #c2a17b;padding:14px 8px 4px}
+.rpBranch>.rpCouple{justify-content:center}
+.rpBranch>small{margin:8px 0 0}
+.rpRead .rpHelp{font-size:.95rem;color:#76462d}
+@media(max-width:480px){.rpHousehold{padding:12px}.rpOffspring{display:grid;grid-template-columns:minmax(0,1fr)}.rpCouple{gap:6px}.rpCouple>span{gap:6px}.rpRead .rpFocus{padding:16px}.rpRead .rpControl{padding:9px 12px}}
+.rpRead .rpIdentity{font-size:1rem;font-weight:600;color:#76462d;margin-top:0}
