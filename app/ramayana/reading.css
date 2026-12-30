@@ -1,0 +1,14 @@
+.rpRead{max-width:800px;padding-block:48px 84px;overflow-wrap:anywhere}
+.rpRead h1{font-size:clamp(2.2rem,5vw,4.1rem);line-height:1.06;margin:24px 0}
+.rpRead h2{font-size:clamp(1.55rem,3vw,2.1rem);line-height:1.18;margin:8px 0 14px;scroll-margin-top:110px}
+.rpRead p{font-size:1.15rem;line-height:1.72;margin:1em 0}
+.rpRead section,.rpRead details{border-top:1px solid #dbcdb9;padding:25px 0;scroll-margin-top:100px}
+.rpRead summary{cursor:pointer;font-weight:600}
+.rpRow{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:16px 0}
+.rpRead :is(input,select),.rpControl{border:1px solid #baa58d;color:#532e21;background:#fffaf2;padding:10px 14px;border-radius:8px;font:inherit;min-height:46px;max-width:100%}
+.rpRead :is(input,select){flex:1 1 220px;min-width:0}
+.rpControl,.rpRead select{cursor:pointer}
+.rpControl:hover,.rpControl[aria-pressed=true]{background:#70331e;color:white}
+.rpRead small{display:block;color:#76462d;font-size:.87rem;margin-bottom:5px}
+.rpRead .rpFocus{background:#f6eee1;border-radius:12px;padding:22px;margin:24px 0}
+@media print{body:has(.rpRead) :is(header,footer,nav,button,details){display:none!important}.rpRead section{break-inside:avoid;padding:8px 0}.rpRead p{font-size:11pt}.rpRead{padding:0}}

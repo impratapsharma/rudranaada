@@ -5,7 +5,7 @@ import type {MetadataRoute} from 'next';
 import {fullSongs,deityHubs} from '@/lib/content';
 import {site} from '@/lib/site';
 import {festivalGuides} from '@/lib/festival-guides';
-import {kandaGuides,ramayanaUpdatedAt} from '@/lib/ramayana';
+import {kandaGuides} from '@/lib/ramayana';
 import {parvaDirectoryPath,parvaGuides,parvasUpdatedAt,parvaDate} from '@/lib/mahabharata-parvas';
 import {characterPath,charactersUpdatedAt} from '@/lib/mahabharata-characters';
 
@@ -27,6 +27,11 @@ export default function sitemap():MetadataRoute.Sitemap{
     {path:parvaDirectoryPath,priority:0.9,frequency:'monthly' as const},
     {path:characterPath,priority:0.9,frequency:'monthly' as const},
     {path:'/bhagavad-gita',priority:0.95,frequency:'monthly' as const},
+    {path:'/ramayana/characters',priority:0.85,frequency:'monthly' as const},
+    {path:'/ramayana/family-tree',priority:0.85,frequency:'monthly' as const},
+    {path:'/ramayana/four-marriages',priority:0.85,frequency:'monthly' as const},
+    {path:'/ramayana/war-in-lanka',priority:0.85,frequency:'monthly' as const},
+    {path:'/ramayana/educators',priority:0.85,frequency:'monthly' as const},
     {path:'/ramayana',priority:0.9,frequency:'weekly' as const},
     {path:'/deities',priority:0.9,frequency:'weekly' as const},
     {path:'/mantras',priority:0.9,frequency:'weekly' as const},
@@ -48,13 +53,13 @@ export default function sitemap():MetadataRoute.Sitemap{
     ...staticRoutes.map(route=>({
       url:site.url+route.path,
       changeFrequency:route.frequency,
-      ...(route.path==='/mahabharata/educators'?{lastModified:new Date('2026-12-30')}:route.path==='/ramayana'?{lastModified:new Date(ramayanaUpdatedAt)}:route.path===characterPath?{lastModified:new Date(charactersUpdatedAt)}:route.path===parvaDirectoryPath?{lastModified:new Date(parvasUpdatedAt)}:{}),
+      ...(route.path==='/mahabharata/educators'?{lastModified:new Date('2026-12-30')}:route.path.startsWith('/ramayana')?{lastModified:new Date('2026-12-30')}:route.path===characterPath?{lastModified:new Date(charactersUpdatedAt)}:route.path===parvaDirectoryPath?{lastModified:new Date(parvasUpdatedAt)}:{}),
       priority:route.priority
     })),
     ...parvaGuides.map(guide=>({url:site.url+parvaDirectoryPath+'/'+guide.slug,lastModified:new Date(parvaDate(guide)),changeFrequency:'monthly' as const,priority:0.9})),
     ...kandaGuides.map(guide=>({
       url:site.url+'/ramayana/'+guide.slug,
-      lastModified:new Date(ramayanaUpdatedAt),
+      lastModified:new Date('2026-12-30'),
       changeFrequency:'monthly' as const,
       priority:0.82
     })),
