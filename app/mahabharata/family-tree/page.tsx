@@ -20,7 +20,7 @@ export default function Page(){return <article className="ftPage shell">
  <header className="ftHero">
   <Breadcrumbs items={[{label:'Mahabharata',href:'/mahabharata'},{label:'Family tree',href:familyTreePath}]}/>
   <h1>Mahabharata Family Tree</h1>
-  <p className="ftDek">One family, many kingdoms. Follow the line of the Kurus from Shantanu and Bhishma to the Pandavas and Kauravas, and discover how Karna, Krishna and the next generation fit into the epic.</p>
+  <p className="ftDek">Trace the Kuru dynasty, the Pandavas and Kauravas, Karna’s birth, Krishna’s family and the descendants of Abhimanyu. Select any name to explore its relationships.</p>
   <p className="ftHeroLinks"><Link href="/mahabharata/characters">Character encyclopedia →</Link><Link href="/mahabharata/parvas">Read all 18 Parvas →</Link><a href="#family-reference">Text reference ↓</a></p>
  </header>
  <MahabharataFamilyTree profileLinks={profileLinks}/>

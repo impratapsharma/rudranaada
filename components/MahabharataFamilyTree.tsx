@@ -25,7 +25,7 @@ function PersonButton({id,selected,onSelect,short=false}:{id:string;selected:str
 }
 function FamilyCard({unit,selected,onSelect}:{unit:FamilyUnit;selected:string;onSelect:(id:string)=>void}){
  const involved=unit.parents.includes(selected)||unit.children.includes(selected);
- return <article className={'ftFamily'+(involved?' ftFamilyActive':'')} id={'family-'+unit.id}>
+ return <article className={'ftFamily'+(involved?' ftFamilyActive':'')+(unit.children.length>3||unit.parents.length>3?' ftFamilyWide':'')+' ftFamily-'+unit.kind} id={'family-'+unit.id}>
   <div className="ftFamilyHeader"><h3>{unit.title}</h3><span className={'ftKind ftKind-'+unit.kind}>{familyKindLabels[unit.kind]}</span></div>
   <div className="ftParents">{unit.parents.map(id=><PersonButton key={id} id={id} selected={selected} onSelect={onSelect} short/>)}</div>
   {unit.children.length>0&&<><div className={'ftStem ftStem-'+unit.kind} aria-hidden="true"/><div className={'ftChildren'+(unit.children.length===1?' ftSingle':'')} style={{'--children':unit.children.length} as React.CSSProperties}>{unit.children.map(id=><div className="ftChild" key={id}><PersonButton id={id} selected={selected} onSelect={onSelect} short/></div>)}</div></>}
