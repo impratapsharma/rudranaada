@@ -1,0 +1,74 @@
+.educatorPage{padding-bottom:64px}
+.educatorHeader{padding-top:26px}
+.educatorHero{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:clamp(24px,4vw,64px);padding:28px 0 34px}
+.educatorHero h1{font:500 clamp(2.6rem,5vw,4.6rem)/1.03 var(--serif);letter-spacing:-.045em;margin:0 0 18px;text-wrap:balance}
+.educatorDek{font:1.23rem/1.58 var(--serif);color:var(--muted);max-width:50ch}
+.educatorMeta{font-size:.86rem;font-weight:650;color:var(--muted)}
+.educatorHero figure{margin:0;min-width:0}
+.educatorHero figure img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:2px}
+.educatorHero figcaption{font-size:.78rem;color:var(--muted);margin-top:8px}
+.educatorActions{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:24px 0 0}
+.educatorPrimary,.educatorSecondary,.educatorPrint{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 15px;font:600 .88rem/1.4 system-ui,sans-serif;border:1px solid var(--ink);border-radius:3px}
+.educatorPrimary{background:var(--ink);color:#fff}
+.educatorPrimary:hover{color:#fff;background:#6c2923}
+.educatorSecondary,.educatorPrint{background:transparent;color:var(--ink)}
+.educatorPrint{border-color:var(--line)}
+.educatorSecondary:hover,.educatorPrint:hover{background:#f3e9d9}
+.educatorNav{display:flex;flex-wrap:wrap;gap:12px 24px;margin:0;border-block:1px solid var(--line);padding:13px 0}
+.educatorNav a{font-size:.92rem;color:var(--ink);font-weight:650}
+.educatorNav a:hover,.educatorBody a:hover{text-decoration:underline;text-underline-offset:3px}
+.educatorBody{max-width:960px;margin-inline:auto}
+.educatorBody>section{padding:42px 0;border-bottom:1px solid var(--line);scroll-margin-top:14px}
+.educatorBody>section:last-child{border:0}
+.educatorBody h2{font:500 clamp(1.9rem,3.2vw,2.65rem)/1.13 var(--serif);letter-spacing:-.028em;margin:0 0 18px}
+.educatorBody h3{font:500 1.48rem/1.25 var(--serif);letter-spacing:-.015em;margin:24px 0 10px}
+.educatorBody p,.educatorBody li,.educatorBody dd{font-size:1rem;line-height:1.7}
+.educatorBody p{margin:12px 0}
+.educatorBody a:not(.educatorPrimary){color:var(--ink)}
+.educatorPlanning{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:22px 0}
+.educatorPlanning>div{border-top:2px solid #c29a61;padding-top:5px}
+.educatorPlanning ul{padding-left:20px}
+.educatorNotice,.educatorCheck,.educatorCitation{background:#f5edde;border-left:3px solid #c29a61;padding:14px 18px}
+.educatorLessons{display:grid;gap:20px;margin-top:24px}
+.educatorLesson{border:1px solid var(--line);background:#fffdf8;padding:clamp(18px,3vw,32px);border-radius:3px}
+.educatorLessonHeader{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;font-size:.83rem;color:var(--muted)}
+.educatorLessonHeader span:first-child{font-weight:700;color:var(--ink)}
+.educatorLesson h3{margin:12px 0}
+.educatorLesson h4{font:650 .93rem/1.5 system-ui,sans-serif;margin:18px 0 8px}
+.educatorLessonGrid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.educatorReadings{list-style:none;padding:0;margin:0}
+.educatorReadings li{padding:8px 0;border-bottom:1px solid var(--line);line-height:1.5}
+.educatorReadings li a{font-weight:600}
+.educatorReadings small,.educatorBookGroups small{display:block;color:var(--muted);font-size:.83rem;line-height:1.45;margin-top:4px}
+.educatorLesson ol{padding-left:22px}
+.educatorLesson ol li+li{margin-top:6px}
+.educatorCheck{font-size:.92rem!important;margin-bottom:0!important}
+.educatorBookGroups{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.educatorBookGroups>div{border-top:2px solid #c29a61;padding:8px 18px 8px 0}
+.educatorBookGroups h3{margin:10px 0 4px}
+.educatorBookGroups ol{padding-left:30px}
+.educatorBookGroups li{padding:5px 0 10px}
+.educatorBookGroups li a{font-weight:650}
+.educatorFamily,.educatorTerms,.educatorRubric{margin:18px 0}
+.educatorFamily>div,.educatorTerms>div,.educatorRubric>div{display:grid;grid-template-columns:minmax(130px,.7fr) 1.3fr;gap:20px;border-bottom:1px solid var(--line);padding:11px 0}
+.educatorFamily dt,.educatorTerms dt,.educatorRubric dt{font-weight:650}
+.educatorFamily dd,.educatorTerms dd,.educatorRubric dd{margin:0;color:var(--muted)}
+.educatorSources{padding:0;list-style:none}.educatorSources li{border-bottom:1px solid var(--line);padding:13px 0}
+.educatorSources li a{font-weight:600}.educatorSources li p{margin:4px 0}
+.educatorEditorial{color:var(--muted);font-size:.9rem!important}
+.educatorCitation a{overflow-wrap:anywhere}
+@media(max-width:720px){.educatorHero,.educatorPlanning,.educatorLessonGrid,.educatorBookGroups{grid-template-columns:1fr;gap:18px}.educatorHero figure{max-width:600px}.educatorFamily>div,.educatorTerms>div,.educatorRubric>div{grid-template-columns:1fr;gap:3px}.educatorNav{gap:8px 18px}.educatorBody>section{padding-block:30px}}
+@media print{
+ @page{margin:16mm}
+ .siteHeader,.footer,.educatorActions,.educatorNav,.educatorHero figure,.educatorHeader .breadcrumbs,.educatorBody .educatorPrimary{display:none!important}
+ .educatorPage,.educatorBody{max-width:none;width:100%;padding:0;margin:0;color:#111;background:#fff}
+ .educatorHero{display:block;padding:0}.educatorHero h1{font-size:29pt;margin-bottom:10pt}.educatorDek{font-size:12pt}
+ .educatorBody>section{padding:16pt 0;scroll-margin:0}
+ .educatorBody h2{font-size:19pt;break-after:avoid}.educatorBody h3{font-size:15pt;break-after:avoid}.educatorLesson h4{break-after:avoid}
+ .educatorBody p,.educatorBody li,.educatorBody dd{font-size:10.5pt;line-height:1.45}
+ .educatorLesson{border:0;padding:6pt 0;background:#fff;break-before:page}
+ .educatorLessonGrid,.educatorPlanning,.educatorBookGroups{display:block}
+ .educatorNotice,.educatorCheck,.educatorCitation{background:#fff;border:1px solid #aaa;padding:8pt}
+ .educatorReadings li,.educatorFamily>div,.educatorTerms>div,.educatorRubric>div{break-inside:avoid}
+ .educatorPage a{color:#111!important;text-decoration:underline}
+}

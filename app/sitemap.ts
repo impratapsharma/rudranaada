@@ -22,6 +22,7 @@ export default function sitemap():MetadataRoute.Sitemap{
     {path:'',priority:1,frequency:'weekly' as const},
     {path:'/festivals',priority:0.95,frequency:'weekly' as const},
     {path:'/mahabharata',priority:0.9,frequency:'weekly' as const},
+    {path:'/mahabharata/educators',priority:0.85,frequency:'monthly' as const},
     {path:parvaDirectoryPath,priority:0.9,frequency:'monthly' as const},
     {path:characterPath,priority:0.9,frequency:'monthly' as const},
     {path:'/bhagavad-gita',priority:0.95,frequency:'monthly' as const},
@@ -46,7 +47,7 @@ export default function sitemap():MetadataRoute.Sitemap{
     ...staticRoutes.map(route=>({
       url:site.url+route.path,
       changeFrequency:route.frequency,
-      ...(route.path==='/ramayana'?{lastModified:new Date(ramayanaUpdatedAt)}:route.path===characterPath?{lastModified:new Date(charactersUpdatedAt)}:route.path===parvaDirectoryPath?{lastModified:new Date(parvasUpdatedAt)}:{}),
+      ...(route.path==='/mahabharata/educators'?{lastModified:new Date('2026-12-30')}:route.path==='/ramayana'?{lastModified:new Date(ramayanaUpdatedAt)}:route.path===characterPath?{lastModified:new Date(charactersUpdatedAt)}:route.path===parvaDirectoryPath?{lastModified:new Date(parvasUpdatedAt)}:{}),
       priority:route.priority
     })),
     ...parvaGuides.map(guide=>({url:site.url+parvaDirectoryPath+'/'+guide.slug,lastModified:new Date(parvaDate(guide)),changeFrequency:'monthly' as const,priority:0.9})),

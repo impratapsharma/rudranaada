@@ -50,7 +50,7 @@ export default function Page(){
         <div><h2>Before the first arrow</h2><p>Arjuna recognises his teacher Drona and his grandfather Bhishma in the army facing him. How can he fight the men who raised and trained him? His conversation with Krishna forms the Bhagavad Gita, part of the Bhishma Parva.</p>
         <Link className="ink" href="/bhagavad-gita">Read the 18 chapters of the Gita →</Link></div>
       </div>
-      <nav className="scriptLinks" aria-label="Mahabharata guide"><Link href="/mahabharata/characters">Character encyclopedia</Link><a href="#family">Kuru family</a><Link href={parvaDirectoryPath}>Read all 18 Parvas</Link><a href="#war">War chronology</a><a href="#songs">Songs</a></nav>
+      <nav className="scriptLinks" aria-label="Mahabharata guide"><Link href="/mahabharata/characters">Character encyclopedia</Link><a href="#family">Kuru family</a><Link href={parvaDirectoryPath}>Read all 18 Parvas</Link><Link href="/mahabharata/educators">Educator resources</Link><a href="#war">War chronology</a><a href="#songs">Songs</a></nav>
       <section id="family"><h2>The Kuru family <Link href="/mahabharata/characters">Explore all character profiles →</Link></h2>
         <div className="lineage"><div>Shantanu and Ganga’s son <b>Bhishma</b> gives up his claim to the throne.</div>
         <div>Shantanu and Satyavati’s son <b>Vichitravirya</b> becomes king after his brother Chitrangada.</div></div>

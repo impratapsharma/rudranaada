@@ -14,6 +14,7 @@ export function Footer(){return <footer className="footer">
         <Link href="/about">About</Link>
         <Link href="/articles">Stories</Link>
         <Link href="/mahabharata">Mahabharata</Link>
+        <Link href="/mahabharata/educators">Educator resources</Link>
         <Link href="/ramayana">Ramayana</Link>
         <Link href="/festivals">Festivals</Link>
         <Link href="/deities">Deities</Link>
