@@ -1,22 +1,667 @@
 {
- "slug":"uttara-kanda","number":7,"name":"Uttara Kanda","sanskrit":"उत्तरकाण्ड","title":"Uttara Kanda: Sita, Lava and Kusha, and the Ramayana’s Ending","description":"Read Uttara Kanda through Ravana’s earlier history, Hanuman’s childhood, Sita’s exile, Lava and Kusha and Rama’s departure, with source and edition notes.",
- "dek":"After the coronation, the sages visit Rama and tell him of Ravana’s rise. In the years that follow, two young singers arrive at Rama’s sacrifice with a poem about his own life.",
- "summary":"Uttara Kanda is the seventh book of the received Valmiki Ramayana. It recounts earlier histories of Ravana and Hanuman, then continues Rama’s reign through Sita’s exile, the birth and recitation of Lava and Kusha, Sita’s return to the Earth, and the departures of Lakshmana and Rama.",
- "chapterCount":111,"sourceKey":"uttara","editionNote":"Hari Prasad Shastri numbers the main chapters 1–111 and includes supplementary chapters 23b–23f, 37b–37f and 59b–59d. The Critical Edition uses different numbering.",
- "sections":[
-  {"id":"text-history","heading":"How to read the seventh book’s place in the epic","paragraphs":["Uttara Kanda belongs to the received seven-book Valmiki Ramayana and is included in the Baroda Critical Edition. Its place in devotional practice and in literary history should be explained without confusing the two. A text can be part of a received tradition while containing material composed at different periods.","The introduction to Robert P. Goldman and Sally J. Sutherland Goldman’s scholarly translation discusses evidence that substantial parts of Uttara Kanda are later than much of the central five books. Similar questions concern portions of Bala Kanda. The point is relative textual development, not a simple verdict that every line of an entire book is either original or false.","This guide therefore includes Uttara Kanda and identifies it whenever its events are being used to explain an earlier part of the narrative. The [Princeton translation’s introduction](https://www.jstor.org/stable/j.ctt1gsmwj0) offers a route into the scholarship; the chapter references for the narrative below follow Shastri, not that edition."]},
-  {"id":"ravana-origins","heading":"Why the book returns to Ravana’s past","reference":"1–16","paragraphs":["The sages visit Rama after his victory. Questions about the defeated warriors open a long account of their ancestry and earlier actions. Pulastya, Vishravas and the family of the rakshasas place Ravana within a history much older than the abduction of Sita.","The stories trace the growth of rakshasa power, conflicts with Vishnu, the births and austerities of Ravana and his brothers, and the acquisition of protections that shape their later conduct. Kubera’s relationship with Lanka and Ravana’s seizure of power and wealth explain features of the city first encountered during the war.","Ravana’s encounter with Shiva at Kailasa belongs to this earlier history. The account supplies a context for his name and for a combination that later devotional portraits often emphasize: remarkable power and religious aspiration existing alongside destructive conduct."]},
-  {"id":"ravana-conquests","heading":"Conquest, resistance and the consequences of coercion","reference":"17–34","paragraphs":["Ravana’s travels bring him into conflict with rulers, gods and powerful beings. The stories of Vedavati and Rambha confront his coercive treatment of women and the curses associated with it. These episodes complicate any attempt to turn learning or devotion into an excuse for his actions.","The sequence includes Anaranya, Yama, the sons of Varuna and the conflict in which Ravana’s son gains the name Indrajit. Other encounters show that Ravana’s power is not unlimited: Kartavirya Arjuna captures him, and Vali subjects him to a humiliating demonstration of strength.","The supplementary chapters placed after 23 in Shastri’s presentation add further encounters, including Bali, solar and lunar regions and the Maha-Purusha. Their lettered numbering should be retained when citing them. They should not be silently folded into a differently numbered edition."]},
-  {"id":"hanuman-childhood","heading":"Hanuman’s childhood explains an earlier silence","reference":"35–36","paragraphs":["Agastya tells Rama about Hanuman’s childhood. The account includes the attempt to reach the sun, Indra’s blow, Vayu’s withdrawal and the gifts by which the gods respond. Hanuman’s power is extraordinary before he ever joins the mission to find Sita.","The following chapter explains the curse of the ascetics after his youthful disruptions of their hermitages. The condition concerns his awareness of his strength and its renewal when his greatness is recalled. This is the background often combined with Jambavan’s speech in popular storytelling.","The speech itself is in [Kishkindha Kanda 66](/ramayana/kishkindha-kanda#jambavan). Keeping the locations separate allows the later explanation to illuminate the earlier scene without claiming that the earlier scene contains every detail. Our article [Why Did Hanuman Forget His Powers?](/articles/why-hanuman-forgot-his-powers-jambavan-ramayana) examines that connection more closely."]},
-  {"id":"sita-exile","heading":"Public suspicion enters the reunited household","reference":"37–49","paragraphs":["Rama honours and dismisses his allies, and the narrative gives a period of happiness with Sita. The interruption comes through reports of what people are saying about her time in Ravana’s captivity. Rama knows the divine affirmation already given in Yuddha Kanda, yet treats public reputation as a demand upon his kingship.","He instructs Lakshmana to leave the pregnant Sita near the hermitages. The journey begins without her knowing its true purpose. Lakshmana’s anguish does not prevent him from carrying out the order, and Sita must respond to a decision made in her absence.","Valmiki receives her and provides protection. The episode should be named plainly as abandonment or exile, rather than softened into a voluntary spiritual retreat. It is also different from the earlier fire ordeal: the latter took place after the war in Lanka; this separation occurs later, during Rama’s reign."]},
-  {"id":"kingship-stories","heading":"The stories between the great turning points","reference":"50–59","paragraphs":["The book pauses to interpret suffering through older narratives. Sumantra’s account to Lakshmana includes a history involving Bhrigu and Vishnu. Rama then recounts stories associated with rulers and sages, including Nriga, Nimi and Yayati.","These passages consider a ruler’s availability to petitioners, the force of a curse, succession and the consequences of desire. They are part of the book’s interest in kingship, not an unrelated collection placed between the exile of Sita and the appearance of her sons.","Shastri’s supplementary chapters after 59 include further material about royal justice. Because editions organize this material differently, the lettered references matter. Readers comparing versions should compare the event as well as the chapter number."]},
-  {"id":"shatrughna","heading":"Shatrughna’s campaign and the birth of Lava and Kusha","reference":"60–72","paragraphs":["Ascetics seek help against Lavana. Shatrughna undertakes the campaign, receiving instructions and the means to confront a dangerous opponent. His journey brings him to Valmiki’s hermitage, where the births of Sita’s twins are placed within the narrative.","The stories of Saudasa and Mandhata contribute histories of royal power and its limits. Shatrughna kills Lavana and establishes his rule in Madhu’s city. When he later returns to the hermitage, the recitation of Rama’s story is already part of its life.","This section gives Shatrughna a sustained role beyond being the brother who remains near Bharata. It also allows Lava and Kusha to grow within the world of the poem before their identity becomes central at Rama’s sacrifice."]},
-  {"id":"shambuka","heading":"Shambuka and the book’s difficult social claims","reference":"73–82","paragraphs":["A brahmin brings his dead son before the king, and the narrative connects the death with a perceived violation of the age’s social and religious order. Rama searches his kingdom, finds Shambuka performing austerities, asks about his status and purpose, and kills him. The child’s restoration is presented as confirming the action within the story’s framework.","That framework has been challenged by many readers and interpreters. Describing it does not require endorsing a hierarchy in which spiritual practice is restricted by birth. The killing and the role of varna in the explanation must remain explicit if the episode is discussed.","The surrounding chapters include Agastya’s stories of Shveta and Danda, again connecting royal conduct, wrongdoing and consequences. The Danda narrative addresses sexual violence and the destruction associated with his act. These passages contribute to the severity of the book’s account of rule."]},
-  {"id":"ashvamedha","heading":"Why the epic’s singers come before Rama","reference":"83–94","paragraphs":["Rama considers a royal sacrifice. Bharata argues against the Rajasuya, and the discussion turns toward the Ashvamedha. Narratives of Vritra and Ila help explain the rite’s significance within the book before preparations begin.","Valmiki brings Lava and Kusha to recite the Ramayana. The king becomes a listener to the story of his own life. This returns the narrative to the singing introduced in Bala Kanda and places poetry in a position to confront power with memory.","The twins’ performance gradually reveals their connection with Rama. The received account here should not be replaced without attribution by every familiar later story of the boys capturing a sacrificial horse and defeating the royal army. The recital is the crucial event in this sequence."]},
-  {"id":"sita-earth","heading":"Sita’s final declaration and return to the Earth","reference":"95–99","paragraphs":["Rama summons Sita, and Valmiki publicly affirms her integrity. She makes a final declaration of fidelity and calls upon the Earth to receive her. The Earth opens, and she departs from the human assembly.","This is not another return to the palace. Rama responds with grief and anger, and Brahma addresses him. The poem leaves the reader with the cost of a demand for proof repeated after proof had already been given.","The account of the queens’ deaths and Rama’s continued rule follows. Public continuity does not cancel private loss. A summary that moves directly from the twins’ recognition to a restored happy family would give the wrong ending to Sita’s story in this book."]},
-  {"id":"departures","heading":"Lakshmana and Rama reach the end of their earthly roles","reference":"100–111","paragraphs":["The later chapters arrange kingdoms for the next generation. A visit from Kala, Time or Death, then brings Rama’s own earthly mission toward its end. A condition of privacy creates another conflict of duties when Durvasa arrives and demands an audience.","Lakshmana breaks the condition to avert the threatened consequences for others. Rama must then separate from him in accordance with the binding terms. Lakshmana’s departure is followed by Rama’s decisions for his sons, allies and remaining kingdom.","Rama undertakes the final departure toward the Sarayu, accompanied by many who choose to follow him. The conclusion returns his identity to a divine setting and closes with praise of the Ramayana’s recitation. The seven-book journey has moved from a question about an exemplary person to the life of a story that will continue to be heard."]}
+ "slug": "uttara-kanda",
+ "number": 7,
+ "name": "Uttara Kanda",
+ "sanskrit": "उत्तरकाण्ड",
+ "title": "Uttara Kanda: Sita, Lava and Kusha, and the Ramayana’s Ending",
+ "description": "Read Uttara Kanda through Ravana’s earlier history, Hanuman’s childhood, Sita’s exile, Lava and Kusha and Rama’s departure, with source and edition notes.",
+ "dek": "After the coronation, the sages visit Rama and tell him of Ravana’s rise. In the years that follow, two young singers arrive at Rama’s sacrifice with a poem about his own life.",
+ "summary": "Uttara Kanda is the seventh book of the received Valmiki Ramayana. It recounts earlier histories of Ravana and Hanuman, then continues Rama’s reign through Sita’s exile, the birth and recitation of Lava and Kusha, Sita’s return to the Earth, and the departures of Lakshmana and Rama.",
+ "chapterCount": 111,
+ "sourceKey": "uttara",
+ "editionNote": "Hari Prasad Shastri numbers the main chapters 1–111 and includes supplementary chapters 23b–23f, 37b–37f and 59b–59d. The Critical Edition uses different numbering.",
+ "sections": [
+  {
+   "id": "text-history",
+   "heading": "The first question after the war",
+   "paragraphs": [
+    "Sages come to Ayodhya from the four quarters. Rama receives their congratulations with one reservation. Why, after the fall of so many formidable warriors, do they speak with particular amazement of the death of Indrajit? Was Ravana’s son really a greater danger than his father?",
+    "Agastya answers by going back several generations. Before we learn what happened to Rama’s children, we will learn where Ravana’s family came from, why an older brother gave up a city, how a boy earned a name in battle and why Hanuman once needed someone to remind him of his strength.",
+    "The coronation makes a natural ending for many performances. The seventh book of the received Sanskrit epic carries the story further. It also brings the two singers introduced at the beginning of [Bala Kanda](/ramayana/bala-kanda#poem-begins) into their father’s presence. The account below follows the main numbered chapters of Hari Prasad Shastri’s translation. The history of the book’s composition and the place it holds in a living tradition are separate questions.",
+    "The introduction to Robert P. Goldman and Sally J. Sutherland Goldman’s scholarly translation discusses evidence that substantial parts of Uttara Kanda are later than much of the central five books. Similar questions concern portions of Bala Kanda. The point is relative textual development, not a simple verdict that every line of an entire book is either original or false."
+   ],
+   "people": [
+    "Rama",
+    "Hanuman",
+    "Ravana",
+    "Indrajit",
+    "Agastya"
+   ]
+  },
+  {
+   "id": "ravana-origins",
+   "heading": "The first lord of Lanka in Vishrava’s house",
+   "paragraphs": [
+    "Pulastya, a son of Brahma, settled near the hermitage of Trinabindu. Disturbed by the company that gathered there, he declared that the girl who next came within his sight would conceive. Trinabindu’s daughter had heard nothing of the declaration. She went looking for her companions and came home frightened by the change in her body.",
+    "Her father took her to Pulastya. Their son Vishrava grew up devoted to learning and austerity. His own son Vaishravana, whom the epic also calls Kubera and Dhanada, won charge of wealth and a place among the guardians of the world. He received Pushpaka, the car in which the victors have just returned from Lanka.",
+    "He still needed somewhere to live. Vishrava recommended a magnificent city on Trikuta built by Vishvakarma. Its inhabitants had abandoned it for the regions below the earth. Rama interrupts the account. Who were these earlier rakshasas? He had understood that the family began with Pulastya."
+   ],
+   "reference": "1–3",
+   "people": [
+    "Vishrava",
+    "Pulastya",
+    "Rama",
+    "Kubera"
+   ]
+  },
+  {
+   "id": "sukesha",
+   "heading": "The city before Kubera",
+   "paragraphs": [
+    "Agastya tells him of an abandoned child, Sukesha, crying on a mountain. Shiva and Uma saw him as they passed. He was granted protection and grew at once to the age of his mother. His three sons Malyavan, Sumali and Mali obtained boons, sought a dwelling suited to their power and made Lanka their home.",
+    "Their households spread. The names of the women and their children matter because some of the warriors Rama has just fought descend from these marriages. The old man Malyavan, whose advice Ravana rejected when the army appeared across the water, belonged to a generation that had already watched Lanka come under attack.",
+    "Vishnu came on Garuda to defend the gods. Mali fell. Malyavan challenged Vishnu for striking men in retreat. The survivors withdrew with their families. For Kubera the empty city meant an answer to a practical question about housing. For Sumali it remained the home his children ought to recover."
+   ],
+   "reference": "4–8",
+   "people": [
+    "Sukesha",
+    "Rama",
+    "Ravana",
+    "Kubera",
+    "Agastya",
+    "Malyavan"
+   ]
+  },
+  {
+   "id": "kaikasi",
+   "heading": "What Kaikasi wants for her sons",
+   "paragraphs": [
+    "Sumali saw Kubera going in splendour to visit Vishrava. He urged his daughter Kaikasi to seek the same sage as husband. Vishrava saw her standing before him at a fierce hour of the day, tracing the earth with her toe. He foretold the nature of the children who would be born to her. At her entreaty he promised that the last son would be righteous.",
+    "Dashagriva, the ten-necked one, came first. After him came Kumbhakarna, Shurpanakha and Vibhishana. One day Kaikasi pointed out Kubera to her eldest and asked whether he could not become like his half-brother. Dashagriva promised to surpass him.",
+    "The brothers undertook austerities. Dashagriva offered his own heads one after another. When Brahma appeared, he asked for immortality and, denied that, protection against the beings he thought capable of killing him. Vibhishana asked that his mind remain fixed on dharma even in extremity. In Kumbhakarna’s case the gods intervened. Sarasvati entered his speech. To his own astonishment he had asked for a long sleep."
+   ],
+   "reference": "9–10",
+   "people": [
+    "Kaikasi",
+    "Sumali",
+    "Kumbhakarna",
+    "Vibhishana",
+    "Shurpanakha",
+    "Vishrava"
+   ]
+  },
+  {
+   "id": "pushpaka",
+   "heading": "A city surrendered and a chariot taken",
+   "paragraphs": [
+    "Sumali came out of hiding as soon as he heard of the boons. Why should Kubera live in the city of their ancestors? Dashagriva at first objected that Kubera was his elder. Prahasta supplied precedents for families in which the distribution of power had been settled by force. A demand went out to Lanka.",
+    "Kubera offered to share. On his father’s advice he eventually left for Kailasa. Dashagriva was installed. He married Mandodari, daughter of Maya, and a child was born whose first cry sounded like thunder. They called him Meghanada.",
+    "From Kailasa Kubera sent a messenger urging his brother to check his violence. The messenger was killed. Dashagriva marched against the yakshas, defeated Kubera and took Pushpaka. The younger brother now had both the city his grandfather coveted and the vehicle in which his mother had first seen the older son."
+   ],
+   "reference": "11–15",
+   "people": [
+    "Kubera",
+    "Mandodari",
+    "Prahasta",
+    "Sumali"
+   ]
+  },
+  {
+   "id": "kailasa",
+   "heading": "How Dashagriva became Ravana",
+   "paragraphs": [
+    "The car stopped near Kailasa. Nandi explained that Shiva was sporting on the mountain and no one could pass. Dashagriva made fun of Nandi’s appearance. Nandi foretold that beings resembling the vanaras he despised would help to destroy his house.",
+    "Dashagriva put his arms beneath the mountain and lifted. The inhabitants were shaken. Shiva pressed down with a toe and the arms were caught. The noise that came from the trapped king carried across the worlds. His ministers could think of only one person to whom he might appeal for release.",
+    "He praised Shiva for a long time. When at last Shiva freed him, the tremendous cry gave him the name Ravana. He also received the sword Chandrahasa. Years later, when Hanuman stood bound before his throne, Ravana’s first anxious thought was that [Nandi had come in person](/ramayana/sundara-kanda#bonds)."
+   ],
+   "reference": "16",
+   "people": [
+    "Hanuman",
+    "Ravana"
+   ]
+  },
+  {
+   "id": "ravana-conquests",
+   "heading": "Two people who speak of a future death",
+   "paragraphs": [
+    "In the Himalayas Ravana met Vedavati, an ascetic whose father had intended her for Vishnu. She had continued in that resolve after the violent loss of her parents. Ravana seized her by the hair. She cut off the hair he held. Before entering fire she declared that she would be born again for his destruction. Agastya connects her story with the daughter Janaka found in the earth.",
+    "At Marutta’s sacrifice the gods took animal forms to escape recognition. The king wanted to fight. His priest reminded him of the unfinished rite. Ravana’s men could claim another victory without a battle. The account pauses over the gifts the gods afterwards gave the birds and animals whose forms had sheltered them.",
+    "Anaranya of the Ikshvaku line refused to submit. Defeated and dying, he foretold that a son of Dasharatha born in his house would kill Ravana. Rama hears his own name spoken in a battle fought long before his birth."
+   ],
+   "reference": "17–19",
+   "people": [
+    "Anaranya",
+    "Vedavati",
+    "Dasharatha",
+    "Rama",
+    "Janaka",
+    "Ravana"
+   ]
+  },
+  {
+   "id": "yama",
+   "heading": "Brahma stops the sceptre of Death",
+   "paragraphs": [
+    "Narada suggested that there was little glory in killing human beings. Age and illness would do it soon enough. Why not challenge the god who claimed them all? Ravana turned towards Yama’s domain. Narada hurried ahead to see what would happen.",
+    "Ravana found the dead undergoing punishments and set many of them free. Yama’s attendants attacked. The struggle eventually brought out Yama himself with Death beside him. When he raised the danda that must kill its victim, Brahma intervened.",
+    "Brahma had made the weapon unfailing. He had also promised Ravana protection from an adversary of this kind. Whichever way the blow went, one of his words would be false. Yama withdrew from sight. Ravana counted that as victory and went on to challenge the powers beneath the waters."
+   ],
+   "reference": "20–23",
+   "people": [
+    "Ravana",
+    "Narada"
+   ]
+  },
+  {
+   "id": "rambha",
+   "heading": "The voices inside Pushpaka",
+   "paragraphs": [
+    "The car returning to Lanka was full of women taken from their households. They asked what had become of their husbands, parents and children. Their grief found a common expression in a prediction that a woman would bring their captor to ruin.",
+    "At home Shurpanakha met Ravana with a grievance of her own. In the course of his campaigns he had killed her husband Vidyujjihva. Ravana sent her to live under Khara’s protection in the country where Rama would eventually encounter her. Another family quarrel took him to Madhu, who had carried off their kinswoman Kumbhinasi. She pleaded for her husband’s life.",
+    "On Kailasa Ravana intercepted Rambha on her way to Nalakuvara, son of Kubera. She appealed to the kinship that should have protected her. Ravana assaulted her. Nalakuvara pronounced a curse against another such act. This is a different episode from the story of Punjikasthala which Ravana himself tells his council in [Yuddha Kanda](/ramayana/yuddha-kanda#vibhishana)."
+   ],
+   "reference": "24–26",
+   "people": [
+    "Rama",
+    "Ravana",
+    "Shurpanakha",
+    "Kubera",
+    "Khara",
+    "Rambha"
+   ]
+  },
+  {
+   "id": "meghanada",
+   "heading": "The day Meghanada took Indra captive",
+   "paragraphs": [
+    "In the fighting between the gods and Ravana’s forces the balance shifted when Indra surrounded Ravana. Meghanada concealed himself, struck at the king of the gods and carried him away alive. The father who set out to conquer heaven had to be rescued by his son.",
+    "Brahma came to Lanka to negotiate. The captor of Indra would be known as Indrajit. Like his father he asked for immortality. When Brahma refused, he asked for a chariot to arise from his sacrificial fire and for protection whenever he went into battle after completing the prescribed offerings. If he fought before completion he could be killed.",
+    "The answer to Rama’s opening question is here. Lakshmana had to reach an enemy who could disappear and overcome him before the completion of a rite. It took someone from inside the family to recognise what Indrajit was doing with the time he gained by [staging Sita’s death](/ramayana/yuddha-kanda#illusion)."
+   ],
+   "reference": "27–30",
+   "people": [
+    "Rama",
+    "Lakshmana",
+    "Sita",
+    "Ravana",
+    "Indrajit"
+   ]
+  },
+  {
+   "id": "narmada",
+   "heading": "Two enemies who let Ravana go",
+   "paragraphs": [
+    "Rama asks whether there was no one on earth who could stand up to Ravana. Agastya takes him to the Narmada. Ravana was worshipping Shiva on the bank when the river began flowing backwards and carried off the flowers of his offering. Upstream, Kartavirya Arjuna was playing in the water with his wives. His thousand arms had dammed the river.",
+    "The quarrel ended with Ravana a prisoner in Mahishmati. Pulastya went in person to ask for his grandson. Arjuna released him and the two parted as friends. The next adventure took Ravana to Kishkindha in search of Vali.",
+    "He tried to seize Vali from behind as the vanara performed his worship by the sea. Vali caught him under his arm and went on with his rounds of the oceans. Ravana’s followers could scarcely keep up. Back in Kishkindha the two made a pact before a fire. Years later Vali’s brother and the prince destined to kill Ravana would [walk round another fire](/ramayana/kishkindha-kanda#alliance)."
+   ],
+   "reference": "31–34",
+   "people": [
+    "Rama",
+    "Vali",
+    "Ravana",
+    "Pulastya",
+    "Agastya"
+   ]
+  },
+  {
+   "id": "hanuman-childhood",
+   "heading": "A child goes after the sun",
+   "paragraphs": [
+    "If Hanuman was so powerful, Rama asks, why did he leave Sugriva in fear of Vali? Agastya begins on a morning when Anjana went out to gather food. Her hungry son saw the red sun rising and sprang after what looked like an excellent fruit. Vayu followed, cooling the air around him.",
+    "Rahu had been on his way to seize the sun at the appointed eclipse. He complained to Indra that someone else had been given his portion. When the child turned his attention to Indra’s white elephant, Indra struck him with the thunderbolt. He fell on a mountain and injured his jaw. The account connects his name with that wound to the hanu.",
+    "Vayu took the boy into a cave and withdrew his activity from the world. Creatures could no longer breathe. Brahma revived the child and the gods bestowed protections. The growing boy then made life impossible for the ascetics, breaking utensils and scattering the things of worship. They pronounced a restraint upon his knowledge of his own strength. He would remember it when reminded. On a distant shore Jambavan had known exactly [what to tell him](/ramayana/kishkindha-kanda#jambavan)."
+   ],
+   "reference": "35–36",
+   "people": [
+    "Anjana",
+    "Kesari",
+    "Vayu",
+    "Rama",
+    "Vali",
+    "Sugriva"
+   ]
+  },
+  {
+   "id": "farewells",
+   "heading": "What Hanuman asks to keep",
+   "paragraphs": [
+    "The visitors disperse. Kings who had come with their forces are thanked. Gifts are sent to the allies. Rama embraces Angada and Hanuman. The work that assembled this remarkable company is over and the friends must now return to countries separated by forests and a sea.",
+    "Hanuman asks for something that cannot be carried away with the other presents. Let his devotion remain and let him live as long as the account of Rama is told. He imagines hearing it sung when he can no longer see his friend. Rama embraces him and grants the wish.",
+    "Pushpaka comes back at Kubera’s direction and is dismissed until needed. In the garden Sita and Rama have a season of private happiness. She is expecting a child. Asked what she desires, she says she would like to spend even one night among the ascetics on the bank of the Ganga. Rama promises she will go the next day."
+   ],
+   "reference": "37–42",
+   "people": [
+    "Rama",
+    "Sita",
+    "Angada",
+    "Hanuman",
+    "Kubera"
+   ]
+  },
+  {
+   "id": "sita-exile",
+   "heading": "What Bhadra has heard",
+   "paragraphs": [
+    "Among the friends who entertain him Rama asks what is being said about him in town and country. Bhadra begins with praise. Rama insists on hearing the disagreeable things too. The man who threw a bridge across the ocean, people say, has taken back a woman who lived in another man’s house. What example will husbands now have to follow?",
+    "Rama asks the others whether they too have heard this. They have. In this passage it is Bhadra reporting talk among the people. The single washerman and the quarrel within his household familiar from later performances do not appear in the scene.",
+    "Rama summons his brothers. He remembers the testimony of Agni and the gods. He says that he knows Sita is innocent. He also tells them what he fears from public disgrace. Lakshmana must take her across the river near Valmiki’s hermitage and leave her there. Her own request to visit the hermitages will explain the journey. He forbids his brothers to argue. Sita has no place in this conversation."
+   ],
+   "reference": "43–45",
+   "people": [
+    "Bhadra",
+    "Rama",
+    "Lakshmana",
+    "Sita",
+    "Valmiki"
+   ]
+  },
+  {
+   "id": "river",
+   "heading": "The second crossing with Lakshmana",
+   "paragraphs": [
+    "Sita gathers fine garments and ornaments for the wives of the ascetics. She notices that her eye is twitching and her heart is uneasy. She asks after the welfare of the royal household. After a night beside the Gomati they reach the Ganga. Lakshmana begins to weep.",
+    "She thinks he is missing Rama. How can a man who is never separated from his brother bear even a couple of days away? Let them go across, make their gifts and return quickly. Only on the far bank does Lakshmana tell her why she has come.",
+    "She falls to the ground. What will she tell the ascetics when they ask what offence brought her here? She sends greetings to her mothers-in-law and a message to Rama about his duty to his people. She also asks Lakshmana to look at her and see that she is pregnant. He has always been accustomed to looking at her feet. How is he to look at her now that Rama is absent?",
+    "He walks around her in reverence and goes back to the boat. She watches until the chariot on the other bank has gone from sight. At their [first crossing](/ramayana/ayodhya-kanda#guha) she had prayed for the three of them to come home together."
+   ],
+   "reference": "46–48",
+   "people": [
+    "Rama",
+    "Lakshmana",
+    "Sita"
+   ]
+  },
+  {
+   "id": "valmiki",
+   "heading": "A home offered without an examination",
+   "paragraphs": [
+    "Children of the hermitage hear weeping and run to Valmiki. A woman who looks like a goddess is alone by the river. The sage goes out to meet her with water of welcome. He addresses her by the names of her father and husband. She need not explain herself to him.",
+    "He entrusts her to the women of the hermitage. Back on the road Sumantra tries to console Lakshmana with an old conversation he heard at Vasishtha’s dwelling. Durvasa had told Dasharatha of the separations his son would endure. The charioteer had been instructed to keep what he heard to himself.",
+    "The account goes back to Bhrigu’s curse on Vishnu after the death of the sage’s wife. It offers a divine history for the grief now overtaking the household. Lakshmana still has to go in and tell his brother that he has obeyed. He asks Rama to return to the work of the court."
+   ],
+   "reference": "49–52",
+   "people": [
+    "Dasharatha",
+    "Rama",
+    "Lakshmana",
+    "Sumantra",
+    "Vasishtha",
+    "Valmiki"
+   ]
+  },
+  {
+   "id": "kingship-stories",
+   "heading": "The king no petitioner could reach",
+   "paragraphs": [
+    "Rama remembers that people waiting for judgement have gone unheard for days. He tells Lakshmana about Nriga, famous for giving away cattle in extraordinary numbers. One cow belonging to a brahmin strayed into the herds and was given to another man. Its owner went searching and recognised it. The two claimants came to the king.",
+    "Neither could get an audience. In anger they cursed the inaccessible ruler to live as a lizard. All the generosity for which Nriga was known had failed to secure one man a hearing about one cow. Rama orders Lakshmana to find out whether anyone is waiting at the gate.",
+    "A second story turns on a different failure to wait. Nimi wanted Vasishtha to conduct his sacrifice. The priest had already undertaken work for Indra. When he returned he found another officiating in his place. Curses passed in both directions. Nimi eventually chose to dwell in the eyes of living beings. The story makes the blink of an eyelid a reminder of a king without a body."
+   ],
+   "reference": "53–57",
+   "people": [
+    "Rama",
+    "Lakshmana",
+    "Vasishtha"
+   ]
+  },
+  {
+   "id": "yayati",
+   "heading": "A father asks for his son’s youth",
+   "paragraphs": [
+    "Yayati married Devayani, daughter of Shukra, and also had children by Sharmishtha. When Devayani discovered the extent of the second household she went to her father. Shukra condemned Yayati to old age. The king still had an appetite for the pleasures of youth.",
+    "He was permitted an exchange if one of his sons consented. Yadu refused. Puru took his father’s age upon himself. When the years of borrowed youth were over, Yayati restored it and gave Puru the succession.",
+    "Lakshmana has been hearing of fathers, sons and the consequences of an order since his return from the river. He must now give way in the narrative to the brother who has had the least opportunity to act on his own."
+   ],
+   "reference": "58–59",
+   "people": [
+    "Lakshmana"
+   ]
+  },
+  {
+   "id": "shatrughna",
+   "heading": "Shatrughna asks for the journey",
+   "paragraphs": [
+    "Ascetics from the Yamuna country arrive under the leadership of Chyavana. They tell Rama of Madhu, who once received from Shiva a spear that would destroy its target and return to the hand of its owner. His son Lavana has inherited the weapon without inheriting his father’s restraint.",
+    "Bharata offers to go. Shatrughna asks to be allowed this service. Bharata has already spent fourteen years living in hardship at Nandigrama. Rama agrees and, to Shatrughna’s embarrassment, proposes to install him as king of the territory. How can a younger brother be consecrated while his elders live? He has asked for a task and cannot now refuse its terms.",
+    "Rama gives him an arrow and the piece of information on which its use depends. Lavana leaves the spear at home when he goes hunting. Shatrughna must intercept him on his return and never let him get through the door."
+   ],
+   "reference": "60–64",
+   "people": [
+    "Rama",
+    "Bharata",
+    "Shatrughna",
+    "Lavana"
+   ]
+  },
+  {
+   "id": "twins",
+   "heading": "The night the twins are born",
+   "paragraphs": [
+    "Shatrughna stops at Valmiki’s hermitage. He asks about the remains of a sacrificial enclosure and hears the history of Saudasa, a king deceived by a rakshasa into offering forbidden food to Vasishtha. While the guest is hearing old stories another generation of his own family arrives.",
+    "Sita gives birth to twin boys at night. Valmiki prepares a protection for the infants using kusha grass. The two portions used in the rite give the account its explanation of their names, Kusha and Lava. Shatrughna hears of the birth and offers his congratulations. In the morning he must go on.",
+    "At the Yamuna he learns what happened to Mandhata, a king who set out to conquer even heaven. Challenged to finish the conquest of earth first, he went against Lavana. One cast of the spear destroyed him and his forces. Shatrughna has good reason to take the instruction about the doorway seriously."
+   ],
+   "reference": "65–67",
+   "people": [
+    "Shatrughna",
+    "Vasishtha",
+    "Lava",
+    "Kusha",
+    "Sita",
+    "Valmiki"
+   ]
+  },
+  {
+   "id": "lavana",
+   "heading": "The meal Lavana puts off",
+   "paragraphs": [
+    "Shatrughna waits outside the dwelling. Lavana comes home laden with the creatures he has killed for food. He asks to go in for his weapon. The prince refuses. A man who has found his enemy at a disadvantage does not politely give him the chance to destroy him.",
+    "Lavana fights with trees. One blow lays Shatrughna senseless. Believing the fight over, Lavana busies himself with his catch instead of fetching the spear. Shatrughna recovers and uses the arrow Rama gave him. The weapon of Shiva goes back to its giver.",
+    "A city grows under Shatrughna’s rule at Madhupuri. After twelve years he takes the road to see his brothers. At Valmiki’s hermitage he and his soldiers hear the story of Rama sung so vividly that they seem to be living through it again. The soldiers beg him to ask the sage how this is possible. Shatrughna will not question his host. He carries the experience away in silence."
+   ],
+   "reference": "68–72",
+   "people": [
+    "Lavana",
+    "Rama",
+    "Shatrughna",
+    "Valmiki"
+   ]
+  },
+  {
+   "id": "shambuka",
+   "heading": "A bereaved father sits at the palace door",
+   "paragraphs": [
+    "A brahmin brings the body of his young son to the gate. He holds the king responsible. In a rightly ordered kingdom, he believes, a child should never die before his father. Rama summons the sages. Narada explains the death through an account of the kinds of austerity permitted to different social groups in successive ages.",
+    "Rama orders the body preserved and travels in Pushpaka to search his realm. In the south he finds a man practising austerity suspended head down. He asks his purpose and his social origin. The ascetic identifies himself as Shambuka, a Shudra, and says that he seeks heaven in his present body. Rama cuts off his head.",
+    "The gods praise the act and report that the child has returned to life. The story gives the father a long hearing and Shambuka little more than the time to state his name and aspiration. It is precisely the connection the narrative makes between caste, access to spiritual practice and the restoration of the child that has made the passage so difficult for generations of readers."
+   ],
+   "reference": "73–76",
+   "people": [
+    "Shambuka",
+    "Rama",
+    "Narada"
+   ]
+  },
+  {
+   "id": "danda",
+   "heading": "How a kingdom became Dandaka",
+   "paragraphs": [
+    "Agastya offers Rama a remarkable ornament. It came to him from Shveta, a king whose long austerities won heaven but who had made no provision through gifts of food. His hunger continued even there. Agastya tells of encountering him beside a lake and of the gift that finally released him.",
+    "Rama wants to know why so fine a country had been deserted. Agastya goes back to Danda, a son of Ikshvaku installed between the Vindhya and Shaivala mountains. His father gave him the power to punish and warned him to use it justly. Danda made Shukra his priest.",
+    "Visiting the hermitage in Shukra’s absence, Danda assaulted the sage’s daughter Araja despite her pleas. Shukra returned, heard her account and pronounced a rain of dust over the kingdom. The land buried with its ruler came to be called Dandaka. Near the end of his journeys Rama learns the story behind the name of the forest in which he once promised to protect the defenceless."
+   ],
+   "reference": "77–82",
+   "people": [
+    "Rama",
+    "Agastya"
+   ]
+  },
+  {
+   "id": "ashvamedha",
+   "heading": "Bharata objects to a royal sacrifice",
+   "paragraphs": [
+    "Rama proposes a Rajasuya. Bharata asks him to consider what the undertaking will demand of kings now living peacefully under his protection. They have their own pride and forces. To require submission may destroy the very people whose welfare the king has secured. Rama accepts the objection.",
+    "Lakshmana proposes the Ashvamedha and tells the story of Indra and Vritra. Vritra’s austerities alarmed Indra. Vishnu furnished the power by which the thunderbolt could kill him. Victory left Indra burdened by the guilt of the killing. He withdrew and the world suffered in his absence.",
+    "The gods performed the horse sacrifice for his release. Where the first proposal raised the question of what a victorious king could still conquer, Lakshmana’s example concerns what a victor might need to be freed from."
+   ],
+   "reference": "83–86",
+   "people": [
+    "Rama",
+    "Bharata",
+    "Lakshmana"
+   ]
+  },
+  {
+   "id": "ila",
+   "heading": "The months of Ila",
+   "paragraphs": [
+    "Rama has another story about the sacrifice. Ila went hunting and entered a grove where Shiva and Uma were at play. The king and the whole company were transformed into women. Uma granted a partial remedy. Ila would live one month as a man and one as a woman, with no recollection in either state of the life lived in the other.",
+    "During a month as a woman Ila met Budha, son of the moon, beside a lake. When the next month came the king wanted to know what had happened to his attendants. Budha had to find a way to keep Ila near the hermitage through a succession of these bewildering awakenings.",
+    "A son, Pururavas, was born. The sages gathered to consider how the alternating condition might end. A horse sacrifice dedicated to Shiva restored the king. Only after telling the story does Rama give the orders that will bring his own sons to his assembly."
+   ],
+   "reference": "87–90",
+   "people": [
+    "Rama"
+   ]
+  },
+  {
+   "id": "singers",
+   "heading": "Twenty cantos a day",
+   "paragraphs": [
+    "The sacrificial ground is prepared at Naimisha beside the Gomati. Lakshmana accompanies the horse. Gifts, provisions, craftsmen and guests converge on the enclosure. Valmiki arrives with his pupils and gives two of them particular instructions. Sing in the streets, in the dwellings of the sages and wherever the king may hear. Sing twenty sargas a day. If asked who you are, say you are Valmiki’s pupils.",
+    "The boys sing. Listeners remark that if one could remove the bark garments and matted locks, the pair would look wonderfully like Rama. He orders a reward of eighteen thousand gold pieces. The singers decline. They live on fruit and roots. What would they do in the forest with money?",
+    "Rama asks who composed the work and how extensive it is. Day by day, in the intervals of the sacrifice, he listens to what follows. The audience we glimpsed in the opening book has finally become part of the plot. As Rama learns whose sons they are, he sends messengers to their teacher."
+   ],
+   "reference": "91–94",
+   "people": [
+    "Lava",
+    "Kusha",
+    "Rama",
+    "Lakshmana",
+    "Valmiki"
+   ]
+  },
+  {
+   "id": "sita-earth",
+   "heading": "Sita calls on her mother",
+   "paragraphs": [
+    "If Sita is willing, let her come before the assembly tomorrow and attest her purity. Valmiki receives the request. Word passes through the encampment. The next morning sages, kings, vanaras, rakshasas and townspeople gather. Valmiki walks in front. Sita follows him with her head lowered and her hands joined.",
+    "The sage identifies the boys as Rama’s sons. He stakes the fruit of his long austerities on the truth of what he says about their mother. Rama acknowledges the earlier testimony in Lanka and the fear of public censure that led him to send her away. He accepts the boys.",
+    "Sita speaks to the Earth. If in thought she has known no other than Rama, if in mind, speech and action she has been faithful to him, let the Earth give her a place. Three times the appeal returns to the same request. She does not ask for a place in the palace.",
+    "A throne supported by nagas rises. The Earth takes her daughter in her arms and seats her beside her. The throne descends amid falling flowers. In Mithila a man ploughing a field had lifted a child from the ground. Here, before the whole court, her mother receives her back."
+   ],
+   "reference": "95–97",
+   "people": [
+    "Rama",
+    "Sita",
+    "Valmiki"
+   ]
+  },
+  {
+   "id": "gold",
+   "heading": "The place beside the king",
+   "paragraphs": [
+    "Rama stands leaning on a staff. Grief turns to anger. He demands that the Earth restore Sita or receive him too. He recalls the time he crossed an ocean to recover her. Brahma intervenes and asks him to remember his larger identity and to hear what remains of the poem.",
+    "Rama goes on ruling. He takes no other wife. In the sacrifices that require the presence of the queen, a golden likeness of Sita occupies her place. The book allows years of prosperity to pass in a few sentences, returning to that repeated arrangement at the altar.",
+    "Kausalya dies, followed by Sumitra and Kaikeyi. The sons carry out the rites for the mothers who once travelled together to Chitrakuta to try to bring them home."
+   ],
+   "reference": "98–99",
+   "people": [
+    "Kausalya",
+    "Kaikeyi",
+    "Sumitra",
+    "Rama",
+    "Sita"
+   ]
+  },
+  {
+   "id": "departures",
+   "heading": "Kingdoms for the next generation",
+   "paragraphs": [
+    "A message from Yudhajit takes Bharata back towards the country of his mother’s family. He goes with his sons Taksha and Pushkala to the land of the gandharvas on either side of the Sindhu. After the fighting he establishes the two young men at Takshashila and Pushkalavati.",
+    "Rama turns to the sons of Lakshmana. Bharata helps identify suitable territories for Angada and Chandraketu. This Angada belongs to the younger generation in Ayodhya. The vanara prince of the same name is the son of Tara and Vali. The distinction will matter when Sugriva comes north again.",
+    "The brothers see the young rulers settled and return. One last visitor is coming to the palace. His business requires that Rama be alone."
+   ],
+   "reference": "100–102",
+   "people": [
+    "Taksha",
+    "Pushkala",
+    "Chandraketu",
+    "Rama",
+    "Bharata",
+    "Lakshmana"
+   ]
+  },
+  {
+   "id": "time",
+   "heading": "Lakshmana at the door",
+   "paragraphs": [
+    "Time comes in the dress of an ascetic with a message from Brahma. No one may see or hear the conversation. Whoever interrupts it must die. Rama agrees and places Lakshmana at the entrance. The message is that the term of his life on earth has been fulfilled. He may return when he chooses.",
+    "Outside, Durvasa arrives demanding immediate admission. Lakshmana offers to do whatever the sage needs. Durvasa threatens to curse the whole kingdom if kept waiting. Lakshmana weighs his own death against the destruction of everyone inside and goes in.",
+    "The business that could not wait is food. Durvasa has completed a long fast. Rama feeds him. Only when the guest has gone does the king face what his promise now requires. Lakshmana asks him to keep it. Vasishtha counsels separation, held equivalent to death for a person of honour.",
+    "Rama dismisses the brother who once refused to be left behind even for a journey of fourteen years. Lakshmana walks to the Sarayu, stills his senses and leaves the human world. There is no forest road along which Rama can follow him this time."
+   ],
+   "reference": "103–106",
+   "people": [
+    "Durvasa",
+    "Rama",
+    "Lakshmana",
+    "Vasishtha"
+   ]
+  },
+  {
+   "id": "sarayu",
+   "heading": "The people follow Rama again",
+   "paragraphs": [
+    "Rama proposes to install Bharata and go away. Bharata refuses the kingdom again. Let Kusha and Lava rule. Kusha receives southern Kosala and Lava the north. News goes to Shatrughna, who installs Subahu in Madhura and Shatrughatin in Vaidisha before hurrying to join his brothers.",
+    "Sugriva has installed Vali’s son Angada. He too has come to accompany Rama. Some friends are asked to stay. Vibhishana is to govern Lanka. Hanuman remembers the agreement that he will remain wherever the story is told. The parting conversation gives a future to the listener as well as to the characters.",
+    "Rama walks out with sacred grass in his hand. His brothers, the people of Ayodhya and the creatures of the city go with him. At the start of the exile he left before dawn so that sleeping citizens could not follow. This time he has agreed that they may come.",
+    "At the Sarayu Brahma welcomes him. Rama resumes his divine being and asks for a destination for the multitude that came with him. The account follows the companions back to their several origins. The final chapter turns from the river to the people who will recite and hear the Ramayana. The two boys whose voices opened the story have finished their work."
+   ],
+   "reference": "107–111",
+   "people": [
+    "Rama",
+    "Bharata",
+    "Shatrughna",
+    "Lava",
+    "Kusha",
+    "Vali"
+   ]
+  }
  ],
- "readingMap":[[1,8,"The older rakshasa world","Sages introduce genealogies and the conflicts preceding Ravana’s rise."],[9,16,"Ravana gains power","Births, austerities, Lanka, Kubera and the encounter at Kailasa."],[17,23,"The course of conquest","Vedavati, Anaranya, Yama and other encounters; Shastri inserts supplementary chapters 23b–23f after this range."],[24,30,"Coercion, curses and Indrajit","The treatment of women, Nalakuvara’s curse and the battles with the gods."],[31,34,"Limits to Ravana’s strength","Kartavirya Arjuna and Vali overcome or humble him."],[35,36,"Hanuman’s early life","The sun episode, divine gifts and the ascetics’ curse."],[37,42,"Allies depart; domestic life resumes","Honours and farewells lead to Rama and Sita’s life together; supplementary 37b–37f accompany this section in Shastri."],[43,49,"Sita is sent away","Rumour, Rama’s decision, Lakshmana’s journey and Valmiki’s protection."],[50,59,"Stories about rule and consequence","Bhrigu, Nriga, Nimi, Yayati and Puru; supplementary 59b–59d follow in Shastri."],[60,66,"Shatrughna’s undertaking","The campaign against Lavana begins; Sita gives birth at the hermitage."],[67,72,"Lavana and Madhu’s city","The campaign’s outcome, Shatrughna’s rule and his return visits."],[73,76,"The Shambuka episode","The child’s death, the search and the killing of the ascetic."],[77,82,"Agastya’s further stories","Shveta, Danda and the consequences attached to earlier conduct."],[83,90,"Choosing the royal sacrifice","The Rajasuya is set aside; the stories of Vritra and Ila accompany the turn to Ashvamedha."],[91,94,"The poem is performed","Preparations for the sacrifice and the twins’ recitation."],[95,99,"Sita’s final appearance","Valmiki’s testimony, Sita’s declaration, her return to the Earth and the aftermath."],[100,102,"The next generation","Kingdoms are assigned to the younger princes."],[103,106,"Time and Lakshmana","A private audience, Durvasa’s arrival and the consequences of interrupting it."],[107,111,"Rama’s last journey","Final arrangements, the departure toward the Sarayu and praise of the poem."]],
- "questions":[{"question":"Is Uttara Kanda part of the Valmiki Ramayana?","answer":"It is part of the received seven-book text and is included in the Critical Edition. Scholarship also discusses its later development relative to much of the central narrative. Those statements address different questions and can both be true."},{"question":"Is Sita’s exile the same event as the fire ordeal?","answer":"No. The fire ordeal occurs in Yuddha Kanda after Ravana’s defeat. Sita’s later exile occurs in Uttara Kanda after Rama has returned to rule Ayodhya."},{"question":"Why do some Uttara Kanda chapter numbers differ?","answer":"Editions contain different arrangements and supplementary material. This guide uses Shastri’s main numbering through 111 and explicitly notes his lettered supplementary chapters."}],
- "related":[["Why Hanuman forgot his powers","/articles/why-hanuman-forgot-his-powers-jambavan-ramayana"],["The earlier fire ordeal in Yuddha Kanda","/ramayana/yuddha-kanda#sita-fire"],["How the poem begins in Bala Kanda","/ramayana/bala-kanda#poem-begins"]]
+ "readingMap": [
+  [
+   1,
+   8,
+   "The older rakshasa world",
+   "Sages introduce genealogies and the conflicts preceding Ravana’s rise."
+  ],
+  [
+   9,
+   16,
+   "Ravana gains power",
+   "Births, austerities, Lanka, Kubera and the encounter at Kailasa."
+  ],
+  [
+   17,
+   23,
+   "The course of conquest",
+   "Vedavati, Anaranya, Yama and other encounters; Shastri inserts supplementary chapters 23b–23f after this range."
+  ],
+  [
+   24,
+   30,
+   "Coercion, curses and Indrajit",
+   "The treatment of women, Nalakuvara’s curse and the battles with the gods."
+  ],
+  [
+   31,
+   34,
+   "Limits to Ravana’s strength",
+   "Kartavirya Arjuna and Vali overcome or humble him."
+  ],
+  [
+   35,
+   36,
+   "Hanuman’s early life",
+   "The sun episode, divine gifts and the ascetics’ curse."
+  ],
+  [
+   37,
+   42,
+   "Allies depart; domestic life resumes",
+   "Honours and farewells lead to Rama and Sita’s life together; supplementary 37b–37f accompany this section in Shastri."
+  ],
+  [
+   43,
+   49,
+   "Sita is sent away",
+   "Rumour, Rama’s decision, Lakshmana’s journey and Valmiki’s protection."
+  ],
+  [
+   50,
+   59,
+   "Stories about rule and consequence",
+   "Bhrigu, Nriga, Nimi, Yayati and Puru; supplementary 59b–59d follow in Shastri."
+  ],
+  [
+   60,
+   66,
+   "Shatrughna’s undertaking",
+   "The campaign against Lavana begins; Sita gives birth at the hermitage."
+  ],
+  [
+   67,
+   72,
+   "Lavana and Madhu’s city",
+   "The campaign’s outcome, Shatrughna’s rule and his return visits."
+  ],
+  [
+   73,
+   76,
+   "The Shambuka episode",
+   "The child’s death, the search and the killing of the ascetic."
+  ],
+  [
+   77,
+   82,
+   "Agastya’s further stories",
+   "Shveta, Danda and the consequences attached to earlier conduct."
+  ],
+  [
+   83,
+   90,
+   "Choosing the royal sacrifice",
+   "The Rajasuya is set aside; the stories of Vritra and Ila accompany the turn to Ashvamedha."
+  ],
+  [
+   91,
+   94,
+   "The poem is performed",
+   "Preparations for the sacrifice and the twins’ recitation."
+  ],
+  [
+   95,
+   99,
+   "Sita’s final appearance",
+   "Valmiki’s testimony, Sita’s declaration, her return to the Earth and the aftermath."
+  ],
+  [
+   100,
+   102,
+   "The next generation",
+   "Kingdoms are assigned to the younger princes."
+  ],
+  [
+   103,
+   106,
+   "Time and Lakshmana",
+   "A private audience, Durvasa’s arrival and the consequences of interrupting it."
+  ],
+  [
+   107,
+   111,
+   "Rama’s last journey",
+   "Final arrangements, the departure toward the Sarayu and praise of the poem."
+  ]
+ ],
+ "questions": [
+  {
+   "question": "Is Uttara Kanda part of the Valmiki Ramayana?",
+   "answer": "It is part of the received seven-book text and is included in the Critical Edition. Scholarship also discusses its later development relative to much of the central narrative. Those statements address different questions and can both be true."
+  },
+  {
+   "question": "Is Sita’s exile the same event as the fire ordeal?",
+   "answer": "No. The fire ordeal occurs in Yuddha Kanda after Ravana’s defeat. Sita’s later exile occurs in Uttara Kanda after Rama has returned to rule Ayodhya."
+  },
+  {
+   "question": "Why do some Uttara Kanda chapter numbers differ?",
+   "answer": "Editions contain different arrangements and supplementary material. This guide uses Shastri’s main numbering through 111 and explicitly notes his lettered supplementary chapters."
+  }
+ ],
+ "related": [
+  [
+   "Why Hanuman forgot his powers",
+   "/articles/why-hanuman-forgot-his-powers-jambavan-ramayana"
+  ],
+  [
+   "The earlier fire ordeal in Yuddha Kanda",
+   "/ramayana/yuddha-kanda#sita-fire"
+  ],
+  [
+   "How the poem begins in Bala Kanda",
+   "/ramayana/bala-kanda#poem-begins"
+  ]
+ ]
 }

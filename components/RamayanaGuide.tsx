@@ -1,5 +1,6 @@
 import {EditionNotes} from '@/components/EditionNotes';
 import Link from 'next/link';
+import {pictures,verseByScene} from '@/lib/ramayana-passages';
 import {GuideText} from '@/components/GuideText';
 import {kandaGuides,ramayanaSources,type GuideSection,type GuideLink,type KandaGuide} from '@/lib/ramayana';
 
@@ -12,7 +13,10 @@ export function GuideContents({items}:{items:{id:string;heading:string}[]}){
 export function GuideSections({sections}:{sections:GuideSection[]}){
   return <div className="guideProse">{sections.map(section=><section id={section.id} key={section.id}>
     <h2>{section.heading}</h2>
+    {section.people&&pictures[section.id]&&<figure className="epicPlate"><img src={'/images/edition/'+pictures[section.id][0]+'.webp'} alt={pictures[section.id][1]} loading="lazy" width="1536" height="1024"/><figcaption>{pictures[section.id][1]}</figcaption></figure>}
     {section.paragraphs.map((paragraph,index)=><p key={index}><GuideText text={paragraph}/></p>)}
+    {section.people&&verseByScene[section.id]&&<blockquote className="epicVerse"><p lang="sa">{verseByScene[section.id][0]}</p><p>{verseByScene[section.id][1]}</p><cite>{verseByScene[section.id][2]}</cite><p>{verseByScene[section.id][3]}</p></blockquote>}
+    {section.people&&section.people.length>0&&<div className="epicNames"><span>Characters</span>{section.people.map(name=><Link key={name} href={'/ramayana/characters#'+name.toLowerCase()}>{name}</Link>)}</div>}
   </section>)}</div>;
 }
 
@@ -43,7 +47,7 @@ export function KandaReadingMap({guide}:{guide:KandaGuide}){
     <h2>Sargas of {guide.name}</h2>
     <div className="guideTableScroll" role="region" aria-label={guide.name+' chapter ranges'} tabIndex={0}>
       <table><caption>{guide.chapterCount} main numbered sargas{guide.number===7?' and supplementary chapters':''}</caption><thead><tr><th scope="col">Sargas</th><th scope="col">What happens</th></tr></thead>
-      <tbody>{guide.readingMap.map(row=><tr key={row.from}><th scope="row">{row.from===row.to?row.from:`${row.from}–${row.to}`}</th><td><strong>{row.title}</strong><p>{row.summary}</p></td></tr>)}</tbody></table>
+      <tbody>{guide.readingMap.map(row=><tr key={row.from}><th scope="row">{row.from===row.to?row.from:`${row.from}–${row.to}`}</th><td><strong><a href={'#'+guide.sections.find(s=>{const range=s.reference?.split('–').map(Number);return range&&range[0]<=row.from&&row.from<=(range[1]??range[0])})?.id}>{row.title}</a></strong><p>{row.summary}</p></td></tr>)}</tbody></table>
     </div>
   </section>;
 }

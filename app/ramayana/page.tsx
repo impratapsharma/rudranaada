@@ -13,11 +13,12 @@ import {site} from '@/lib/site';
 export const metadata:Metadata={
   title:'Valmiki Ramayana: Story, Seven Kandas & Characters',description:guide.description,
   alternates:{canonical:'/ramayana',types:{'text/markdown':'/markdown/ramayana'}},robots:{index:true,follow:true},
-  openGraph:{title:guide.title,description:guide.description,type:'article',url:site.url+'/ramayana',modifiedTime:'2026-12-30'},
+  openGraph:{title:guide.title,description:guide.description,type:'article',url:site.url+'/ramayana',modifiedTime:'2026-12-31'},
   twitter:{card:'summary_large_image',title:guide.title,description:guide.description}
 };
 
 const contents=[
+  {id:'voices',heading:'One story, heard twice'},
   {id:'seven-kandas',heading:'The seven Kandas'},
   ...guide.sections.slice(0,2).map(({id,heading})=>({id,heading})),
   {id:'story-beginnings',heading:'The story in sequence'},
@@ -31,7 +32,7 @@ export default function Page(){
   const releases=fullSongs.filter(song=>['ramayana-orchestral','ram-naam'].includes(song.slug));
   return <article className="ramayanaGuide">
     <JsonLd data={{'@context':'https://schema.org','@type':'Article',headline:guide.title,description:guide.description,
-      mainEntityOfPage:site.url+'/ramayana',dateModified:'2026-12-30',inLanguage:'en-IN',
+      mainEntityOfPage:site.url+'/ramayana',dateModified:'2026-12-31',inLanguage:'en-IN',
       author:{'@type':'Organization',name:site.name,url:site.url},publisher:{'@id':site.url+'/#organization'},
       citation:Object.values(ramayanaSources).map(source=>source.href)}}/>
     <header className="guideHero shell">
@@ -42,12 +43,20 @@ export default function Page(){
       </div>
       <Explore/>
       <nav className="journey" aria-label="Places in story order">{[['Ayodhya','ayodhya'],['Chitrakuta','ayodhya'],['Panchavati','aranya'],['Kishkindha','kishkindha'],['Lanka','sundara'],['Return to Ayodhya','yuddha']].map(([name,path])=><Link href={'/ramayana/'+path+'-kanda'} key={name}>{name}</Link>)}</nav>
-      <div className="guideMeta"><span>By RudraNāda</span><span>Updated <time dateTime="2026-12-30">30 December 2026</time></span><span>{readingMinutes(guide)} min read</span></div>
+      <div className="guideMeta"><span>By RudraNāda</span><span>Updated <time dateTime="2026-12-31">31 December 2026</time></span><span>{readingMinutes(guide)} min read</span></div>
 
     </header>
     <div className="shell guideLayout">
       <aside className="guideSidebar"><GuideContents items={contents}/></aside>
       <div className="guideBody">
+        <section id="voices"><h2>One story, heard twice</h2>
+          <p>At Mithila, Janaka tells two visitors how he found a little girl in a furrow. He is explaining why an enormous bow lies in a chest in his palace. Years later, in a forest hermitage, Anasuya asks the girl herself about her wedding. Sita remembers how worried her father was as she grew up.</p>
+          <p><Link href="/ramayana/bala-kanda#marriage">Janaka at Mithila</Link> · <Link href="/ramayana/ayodhya-kanda#anasuya">Sita with Anasuya</Link></p>
+          <p>At the edge of the sea an old bird hears the name of his brother from a company of hungry strangers. Only then do we learn how Jatayu survived a flight too near the sun and why the brother who saved him can no longer fly.</p>
+          <p><Link href="/ramayana/aranya-kanda#jatayu">Jatayu stops the chariot</Link> · <Link href="/ramayana/kishkindha-kanda#wings">Sampati remembers the flight</Link></p>
+          <p>In Lanka Hanuman must make a woman in a tree’s shadow believe a stranger. Back on the mainland he has to bring that conversation to life for the man who sent him. Between the two tellings, a ring travels south and a jewel comes north.</p>
+          <p><Link href="/ramayana/sundara-kanda#trust">What Sita hears</Link> · <Link href="/ramayana/sundara-kanda#jewel">What Rama asks to hear again</Link></p>
+        </section>
         <section id="seven-kandas"><h2>The seven Kandas of the Ramayana</h2><KandaDirectory/></section>
         <GuideSections sections={guide.sections.slice(0,9)}/>
         <section id="characters"><h2>The main characters and their relationships</h2>

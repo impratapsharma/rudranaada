@@ -1,20 +1,429 @@
 {
- "slug":"aranya-kanda","number":3,"name":"Aranya Kanda","sanskrit":"अरण्यकाण्ड","title":"Aranya Kanda: Forest Life, Sita’s Abduction and the Search","description":"Explore Aranya Kanda from Dandaka and Panchavati to the golden deer, Sita’s abduction, Jatayu, Kabandha and Shabari, with chapter references.",
- "dek":"On the banks of the Godavari, Lakshmana builds a home for the three exiles. One day Sita sees a golden deer among the trees.",
- "summary":"Aranya Kanda is the forest book of the Valmiki Ramayana. Rama, Sita and Lakshmana visit hermitages and settle at Panchavati. Conflict with Shurpanakha and Khara leads toward Ravana’s plot, the golden deer and Sita’s abduction. Rama’s search then brings him to Jatayu, Kabandha, Shabari and the threshold of Kishkindha.",
- "chapterCount":75,"sourceKey":"aranya","editionNote":"Sarga numbers follow Desiraju Hanumanta Rao’s edition.",
- "sections":[
-  {"id":"dandaka","heading":"Entering a forest already full of lives","reference":"1–8","paragraphs":["Dandaka is not an empty wilderness waiting for the princes to arrive. It contains hermitages, routes, communities, dangers and long-standing conflicts. Ascetics welcome Rama and ask for protection. The responsibilities associated with being a prince continue even after he has left his kingdom.","The encounter with Viradha introduces a recurring pattern: a terrifying being has a history that is not visible from his present form. Rama and Lakshmana overcome him, and the resolution of his curse changes an enemy into a source of knowledge. Visits to Sharabhanga and Sutikshna draw the travellers more deeply into the forest’s ascetic life.","The book gives time to hospitality and conversation. Its later violence breaks into an inhabited and meaningful world, not merely a backdrop for heroic adventure."]},
-  {"id":"sitas-question","heading":"Sita asks what carrying weapons can do to a person","reference":"9–10","paragraphs":["Sita raises a concern about Rama’s promise to fight on behalf of the ascetics. She distinguishes the duties of forest life from the habits of armed rule and warns about violence that is not grounded in a present enmity. Her story of an ascetic entrusted with a weapon explores how possession itself can change conduct.","Rama replies that he has promised protection and cannot abandon those who depend on him. Their exchange presents two serious claims: the danger that force becomes a habit, and the obligation to protect vulnerable people after giving one’s word.","Sita’s argument is an essential part of Aranya Kanda. A reading that grants moral reflection only to Rama misses one of the book’s most direct discussions of how duty can become difficult."]},
-  {"id":"panchavati","heading":"Agastya, Jatayu and a home at Panchavati","reference":"11–16","paragraphs":["The travellers visit further hermitages, and the narrative includes the histories of Mandakarni and Agastya. Agastya receives them, provides weapons and directs them toward Panchavati. The journey combines practical guidance with stories about the places and people encountered.","Jatayu introduces himself through his friendship with Dasharatha and offers to help protect Sita. Lakshmana builds a dwelling. Descriptions of landscape and season give the household a brief experience of settled life within exile.","Jatayu’s introduction is easy to overlook if one reads only his battle with Ravana. It establishes why the old bird acts: he is connected to this family before the crisis arrives."]},
-  {"id":"shurpanakha","heading":"Shurpanakha and the escalation of violence","reference":"17–30","paragraphs":["Shurpanakha approaches Rama and then Lakshmana. The exchange turns hostile, and when she threatens Sita, Lakshmana mutilates her. Her appeal to Khara brings armed retaliation. Rama defeats the first attackers and then the larger force led by Khara and Dushana.","The sequence includes warnings, battlefield preparations and individual combats, culminating in Khara’s death. It transforms a local encounter into a disaster for the rakshasas of Janasthana and brings Rama to Ravana’s attention.","The event should not be reduced to a joke about an unwanted proposal. The text’s sequence includes humiliation, a threat to Sita, mutilation, retaliation and mass killing. Each step changes what follows."]},
-  {"id":"maricha","heading":"Why Maricha fears Ravana’s plan","reference":"31–44","paragraphs":["News reaches Ravana, and Shurpanakha describes Sita. Ravana seeks Maricha’s help in separating Rama from her. Maricha knows Rama’s power from an earlier encounter and warns Ravana against the undertaking. His advice is unwelcome because it opposes what the king has already decided to desire.","Maricha finally takes the form of a remarkable golden deer. Sita asks Rama to obtain it, while Lakshmana suspects deception. Rama follows the animal far from the dwelling. When struck, Maricha imitates Rama’s voice and calls out in distress.","The trap works through affection and fear. Rama’s absence is not enough; Ravana also needs Lakshmana to leave. The false cry turns concern for Rama into pressure on the remaining protector."]},
-  {"id":"abduction","heading":"Sita’s abduction and Jatayu’s resistance","reference":"45–56","paragraphs":["Sita urges Lakshmana to go after Rama. He believes Rama is not in danger, but her distress and accusations force a painful departure. Ravana then approaches in disguise, presents himself as a guest and eventually reveals his identity and intention. Sita rejects him.","Ravana seizes her. Jatayu challenges him and fights despite the difference in their strength. His resistance damages Ravana’s means of travel but leaves him mortally wounded. Sita continues to denounce her captor and drops ornaments that will later help connect the searchers with witnesses.","In Lanka, wealth and threats do not win her consent. Captivity is not a marriage, and the narrator does not give Ravana’s desire authority over Sita’s refusal. Her speech remains a form of resistance even when her freedom of movement has been taken away.","The familiar protective Lakshmana Rekha is not drawn in this account of Lakshmana’s departure. It belongs to other retellings and should be labelled when discussed."]},
-  {"id":"grief","heading":"Rama searches, grieves and nearly loses restraint","reference":"57–68","paragraphs":["Rama meets Lakshmana and fears what his absence from the dwelling may mean. Finding Sita gone, he searches the surrounding landscape and addresses trees, animals and places as though they might answer him. The repetition of his questions makes the absence felt rather than merely reported.","Clues gradually replace uncertainty: scattered ornaments, broken equipment and evidence of a struggle. Grief becomes anger, and Lakshmana tries to steady Rama before his reaction expands beyond the person responsible. The brother who earlier needed restraint now helps provide it.","They find Jatayu dying. He identifies Ravana and the direction in which Sita was taken. Rama honours him with funeral rites. Jatayu has failed to prevent the abduction, but his action is not treated as worthless because it failed. The care he receives acknowledges his loyalty and sacrifice."]},
-  {"id":"kabandha","heading":"Kabandha gives the search a new direction","reference":"69–73","paragraphs":["Kabandha captures the brothers with his extraordinary arms. After they overcome him and carry out the rites he requests, his released form directs them to Sugriva. An alliance with another dispossessed figure becomes the next practical step in the search.","The episode changes the scale of the story. Rama cannot find Sita simply by walking farther through the forest. He needs information, allies and a network that reaches beyond his own experience. Kabandha’s directions prepare the political and geographical world of Kishkindha Kanda."]},
-  {"id":"shabari","heading":"Shabari’s long wait reaches its end","reference":"74–75","paragraphs":["At the hermitage associated with Matanga, Shabari receives Rama and Lakshmana. Rama asks about her practice, discipline and service to her teachers. Her waiting is presented as the fulfilment of their instruction, and his arrival allows her to bring that chapter of her life to completion.","She offers hospitality and shows the brothers the sacred surroundings. The popular scene in which she tastes each berry before giving it to Rama is not narrated in this sarga. Her devotion does not depend on importing that later detail: the text already gives her a life of service, expectancy and spiritual achievement.","The brothers reach Pampa. Rama’s grief continues, but the search is about to acquire companions. [Kishkindha Kanda](/ramayana/kishkindha-kanda) begins at this threshold, with Hanuman’s first approach still ahead."]}
+ "slug": "aranya-kanda",
+ "number": 3,
+ "name": "Aranya Kanda",
+ "sanskrit": "अरण्यकाण्ड",
+ "title": "Aranya Kanda: Forest Life, Sita’s Abduction and the Search",
+ "description": "Explore Aranya Kanda from Dandaka and Panchavati to the golden deer, Sita’s abduction, Jatayu, Kabandha and Shabari, with chapter references.",
+ "dek": "On the banks of the Godavari, Lakshmana builds a home for the three exiles. One day Sita sees a golden deer among the trees.",
+ "summary": "Aranya Kanda is the forest book of the Valmiki Ramayana. Rama, Sita and Lakshmana visit hermitages and settle at Panchavati. Conflict with Shurpanakha and Khara leads toward Ravana’s plot, the golden deer and Sita’s abduction. Rama’s search then brings him to Jatayu, Kabandha, Shabari and the threshold of Kishkindha.",
+ "chapterCount": 75,
+ "sourceKey": "aranya",
+ "editionNote": "Sarga numbers follow Desiraju Hanumanta Rao’s edition.",
+ "sections": [
+  {
+   "id": "dandaka",
+   "heading": "Who rules in the forest?",
+   "paragraphs": [
+    "The first people the travellers meet in Dandaka live in a clearing bright with sacrificial fires. There are ladles, water jars, bark garments drying, heaps of fruit and deer moving about without fear. The residents press close to see the strangers. They have been expecting something from Rama that he thought he left behind in Ayodhya.",
+    "A king, they tell him, has authority over them wherever he lives. They have put down the means of punishing an aggressor. Their anger is under discipline. In a place where each householder has agreed to this restraint, who will answer for what happens when an armed man comes among them? They give the travellers fruit and roots and lay their claim before the eldest prince."
+   ],
+   "reference": "1",
+   "people": [
+    "Sutikshna",
+    "Rama"
+   ]
+  },
+  {
+   "id": "viradha",
+   "heading": "The captive who asks to be buried",
+   "paragraphs": [
+    "The next day they meet Viradha carrying the bodies of animals on a spear. He seizes Sita and demands to know what two men dressed as ascetics are doing with bows and a woman. At the sight of Sita in his arms Rama thinks bitterly of Kaikeyi. Lakshmana can hardly bear to hear him give way while there is still something to shoot at.",
+    "Their arrows go through Viradha. He shakes them out of his body and carries off both brothers on his shoulders. For a while they let him take them deeper along the path they meant to travel. Then they hear Sita behind them. She begs him to take her instead of the men on whom she depends.",
+    "They break his arms. No weapon will kill him, so Rama has Lakshmana dig a pit. Recognition comes to the fallen creature. He was the gandharva Tumburu, sent down under a curse. He tells them where to find Sharabhanga and asks them to complete his burial. The man who barred their way supplies their next direction."
+   ],
+   "reference": "2–4",
+   "people": [
+    "Viradha",
+    "Kaikeyi",
+    "Rama",
+    "Lakshmana",
+    "Sita",
+    "Sharabhanga"
+   ]
+  },
+  {
+   "id": "sharabhanga",
+   "heading": "A chariot waits above the ground",
+   "paragraphs": [
+    "Near Sharabhanga’s dwelling Rama sees a chariot drawn by green horses. Its wheels do not touch the earth. He points out the youthful attendants to Lakshmana and goes forward alone. The visitor is Indra. He leaves before Rama can speak to him.",
+    "Sharabhanga explains that he has put off going to Brahma’s world because he wanted to see Rama first. He offers him the worlds won by his austerities. Rama would like something more modest, a place to live in the forest. Sharabhanga directs him to Sutikshna. Then the old ascetic enters his fire. The three visitors watch a young man rise from it.",
+    "Other ascetics now come forward. They show Rama the remains of people killed beside rivers, on mountains and around the hermitages. He promises to defend them. Sutikshna offers the party a dwelling where herds of wild creatures come and go. Rama fears what might happen if he shoots at them. He asks to visit the other settlements first."
+   ],
+   "reference": "5–8",
+   "people": [
+    "Sharabhanga",
+    "Rama",
+    "Lakshmana",
+    "Sutikshna"
+   ]
+  },
+  {
+   "id": "sitas-question",
+   "heading": "Sita’s story of the sword",
+   "paragraphs": [
+    "As they set out, Sita considers three ways in which desire can lead a person into wrongdoing. Two she sets aside at once. She has never heard Rama lie and knows his fidelity. The third worries her precisely because she has seen him take up his bow to keep a promise.",
+    "There was once an ascetic, she tells him, to whom Indra came dressed as a soldier. Would the holy man look after a sword? The ascetic accepted it as a trust. He could hardly leave it unguarded when he went to fetch fruit, so he took it with him. In time he carried it everywhere. His whole manner of life changed through the care he took of someone else’s weapon.",
+    "Sita asks what cause they personally have to quarrel with the rakshasas of the forest. The work of a warrior can wait for their return to Ayodhya. Rama has a different memory of the meeting they have just left. Men capable of destroying their enemies by a curse had asked him to act so that they could keep their vows. How could he break his own to them? He thanks her for the affection that prompted the warning. They walk on together, carrying the weapons."
+   ],
+   "reference": "9–10",
+   "people": [
+    "Rama",
+    "Sita"
+   ]
+  },
+  {
+   "id": "panchapsaras",
+   "heading": "Music comes from an empty lake",
+   "paragraphs": [
+    "One evening the travellers hear singing and the sound of instruments from a lake. No musicians are visible. Dharmabhrit, a sage travelling with them, tells Rama about Mandakarni, who stood in the water living on air until the gods began wondering whose place he meant to take.",
+    "Five apsaras came to interrupt his austerity. They are now his wives. The sound rises from the dwelling he made for them beneath the water. The lake is called Panchapsaras. For a moment the three people above the surface have been able to hear an entire household going about its pleasures below.",
+    "Years pass here in a few lines. They spend months at one hermitage, a year at another, sometimes only a short season. By the time they return to Sutikshna roughly ten years have gone by. Rama has long wanted to visit Agastya but has hesitated to ask. Sutikshna has been wanting to suggest the very same journey."
+   ],
+   "reference": "11",
+   "people": [
+    "Rama",
+    "Agastya",
+    "Sutikshna"
+   ]
+  },
+  {
+   "id": "agastya",
+   "heading": "Why Vatapi cannot answer",
+   "paragraphs": [
+    "On the road Rama tells Lakshmana about two brothers who made a practice of inviting brahmins to dinner. Ilvala would prepare a meal from a ram. The ram was his brother Vatapi. Once the guests had eaten, Ilvala called him out. Vatapi tore his way back to his brother through the bodies of the diners.",
+    "When Agastya was the guest, Ilvala called as usual. Agastya explained that his brother had already been digested. Now they are walking through a part of the south where people can receive an invitation to eat without wondering whether they will survive it.",
+    "Agastya receives them with the courtesies of the hermitage. For Rama he has a bow associated with Vishnu, an arrow of Brahma, two quivers and a sword. He has noticed what Sita has endured on the road and asks Rama to give her pleasure in their next dwelling. There is a place called Panchavati near the Godavari with water, fruit and deer. He gives them directions."
+   ],
+   "reference": "11–13",
+   "people": [
+    "Agastya",
+    "Ilvala",
+    "Vatapi",
+    "Rama",
+    "Lakshmana",
+    "Sita"
+   ]
+  },
+  {
+   "id": "panchavati",
+   "heading": "A friend of their father and a house by the river",
+   "paragraphs": [
+    "A vast bird on the way looks dangerous enough for the brothers to ask who he is. Jatayu replies by naming a friendship. He knew Dasharatha. Asked about his family, he traces the descent of living creatures through the daughters of Daksha until he comes to Aruna and the two brothers Sampati and Jatayu.",
+    "He is old, he says, but he can keep an eye on Sita when the princes have to leave the dwelling. It is the sort of offer an old friend of a dead father might make to his sons. They embrace him and continue together.",
+    "Rama asks Lakshmana to choose a site. Lakshmana insists he would rather be told where to build. Rama looks for level ground with flowers, fuel, water and a view that Sita will enjoy. Lakshmana works earth, bamboo, branches and grass into a house, bathes and brings back lotuses for the rites. Rama draws him close. With a brother who anticipates his needs like this, he says, he scarcely feels the loss of their father."
+   ],
+   "reference": "14–15",
+   "people": [
+    "Dasharatha",
+    "Rama",
+    "Lakshmana",
+    "Sita",
+    "Jatayu",
+    "Sampati"
+   ]
+  },
+  {
+   "id": "winter",
+   "heading": "The cold water Bharata must be touching",
+   "paragraphs": [
+    "On the way to their morning bath Lakshmana points out the signs of winter. The sun gives little warmth. Mist lies on the land. An elephant draws back its trunk at the touch of water. Birds stand unhappily on the bank.",
+    "Lakshmana thinks of someone else making his way to a river in the dark. Bharata, accustomed to every comfort of a palace, will be getting into the cold Sarayu about now. How can such a man have been born to Kaikeyi? Rama interrupts. He will listen gladly to anything Lakshmana has to say in praise of Bharata. He will not hear their mother abused.",
+    "The three enter the Godavari and offer water. This is the last untroubled morning the poem gives the household at Panchavati."
+   ],
+   "reference": "16",
+   "people": [
+    "Kaikeyi",
+    "Rama",
+    "Bharata",
+    "Lakshmana"
+   ]
+  },
+  {
+   "id": "shurpanakha",
+   "heading": "A proposal passed between brothers",
+   "paragraphs": [
+    "Shurpanakha sees Rama sitting outside the hut and asks him the question Viradha asked. Why is a man with matted locks carrying weapons and living here with a woman? Rama gives her their names and asks for hers. She names her powerful brothers, declares herself free to go where she likes and proposes that he choose her.",
+    "Rama says he already has a wife. Why endure a rival when Lakshmana is available? Lakshmana, taking up the joke, asks why she would choose to become the servant of a servant. She goes back to Rama. If Sita is the obstacle she will devour her.",
+    "When she rushes at Sita, Rama catches her and rebukes Lakshmana for letting the joke go so far. At his direction Lakshmana cuts off her nose and ears. Shurpanakha runs bleeding to Khara. In retelling the scene it is easy to remember only her threat or only her mutilation. Both happen in front of the same little house."
+   ],
+   "reference": "17–18",
+   "people": [
+    "Shurpanakha",
+    "Rama",
+    "Lakshmana",
+    "Sita",
+    "Khara",
+    "Viradha"
+   ]
+  },
+  {
+   "id": "janasthana",
+   "heading": "The second time Shurpanakha returns",
+   "paragraphs": [
+    "Khara sends fourteen fighters with his sister. She points out the hut. Rama asks them to withdraw if they value their lives and kills them when they attack. Shurpanakha returns to Khara a second time. If he cannot defend the territory, she tells him, he had better leave it.",
+    "Dushana musters the army. On the march a rain of blood falls, the horses stumble and a bird settles on the standard. Khara dismisses each warning. At Panchavati Rama sees indications of a different kind. He tells Lakshmana to take Sita to a cave in the hills and to stay with her regardless of what he hears.",
+    "The poem gives the force at Janasthana as fourteen thousand. Out of the mass of weapons falling on Rama it brings individual opponents into view. Dushana loses his arms as he comes on with his iron club. Trishiras asks Khara for the privilege of going first. When he falls the survivors try to shelter behind Khara himself.",
+    "Khara breaks Rama’s bow. Rama takes up the one Agastya gave him. By the time Khara tears up a tree to use as a weapon he has lost his chariot and mace. He dies within the space of an afternoon. Sita comes out to meet Rama and embraces him again and again."
+   ],
+   "reference": "19–30",
+   "people": [
+    "Khara",
+    "Dushana",
+    "Rama",
+    "Lakshmana",
+    "Sita",
+    "Shurpanakha"
+   ]
+  },
+  {
+   "id": "akampana",
+   "heading": "Two reports reach Lanka",
+   "paragraphs": [
+    "Akampana brings the news of Janasthana. He asks for safety before he will name the man responsible. Ravana wants to go after Rama. Akampana suggests an attack on the one thing he thinks the victor cannot live without. Take Sita away and grief will do the work of an army.",
+    "In this sequence Ravana makes a first approach to Maricha and turns back on his advice. Then Shurpanakha herself appears in the assembly. How can a king be so occupied with his pleasures that he has heard nothing of the destruction of his own forces? Her account of the strangers ends with a description of Sita.",
+    "Ravana travels again to the coast. This time the poem lets us follow him past groves and settlements to the lonely place where Maricha has made a life of restraint. He has a particular animal in mind for Maricha to become."
+   ],
+   "reference": "31–36",
+   "people": [
+    "Akampana",
+    "Rama",
+    "Sita",
+    "Ravana",
+    "Shurpanakha",
+    "Maricha"
+   ]
+  },
+  {
+   "id": "maricha",
+   "heading": "The man who has met Rama before",
+   "paragraphs": [
+    "Maricha remembers going to spoil a sacrifice. Dasharatha’s son was scarcely old enough to be sent away from home. One arrow carried Maricha out to sea. On a later encounter, ranging the forest in the form of a deer with two companions, he recognised the bowman in time to flee. His companions did not.",
+    "Now he sees Rama in trees. Even words beginning with the sound of Rama’s name can frighten him. Ravana has come all this way to ask a man who has spent years avoiding that bow to run deliberately within its range.",
+    "Maricha asks the king to think of the houses in Lanka, the wives who will lose husbands, the city that will burn. Ravana replies that he asked for assistance and has received a lecture. If Maricha refuses, he will die here. Maricha gets into the chariot. He knows which of the two men he would rather die by."
+   ],
+   "reference": "37–41",
+   "people": [
+    "Maricha",
+    "Dasharatha",
+    "Rama",
+    "Ravana"
+   ]
+  },
+  {
+   "id": "deer",
+   "heading": "Sita wants to take something home",
+   "paragraphs": [
+    "Sita is gathering flowers when the deer comes close to the hermitage. Gold, silver, sapphire and the colours of flowers seem to move over its body. Real deer come up to smell it and run away. Lakshmana has a name for an animal like that. Maricha has deceived hunting kings before.",
+    "Sita would like it alive. How astonished the mothers and Bharata will be to see it when they go home. If it cannot be caught, she would like its skin to sit on. Rama too is taken with the animal. If Lakshmana is right, he reasons, that is another good reason to hunt it. He leaves his brother in charge of Sita and reminds him that Jatayu is nearby.",
+    "The deer allows the hunter just close enough. It vanishes among trees and shows itself far off. Once the two are well away from the house, Rama shoots. Maricha recovers his own enormous shape. With his last breath he calls Sita and Lakshmana in Rama’s voice."
+   ],
+   "reference": "42–44",
+   "people": [
+    "Rama",
+    "Bharata",
+    "Lakshmana",
+    "Sita",
+    "Jatayu",
+    "Maricha"
+   ]
+  },
+  {
+   "id": "abduction",
+   "heading": "The sound that empties the hut",
+   "paragraphs": [
+    "Lakshmana knows his brother’s strength. He also knows what a rakshasa can do with a voice. Sita hears a man in mortal danger and sees another man standing still. The longer Lakshmana holds to his orders the more sinister his refusal appears to her. She accuses him of wanting her for himself or acting for Bharata.",
+    "Lakshmana appeals to the forest beings to protect her and leaves, looking back repeatedly. In this account he draws no line at the door. The celebrated Lakshmana Rekha comes from other traditions of the story.",
+    "A mendicant approaches with a staff, umbrella and water vessel. Sita offers a seat, water and food. He praises her beauty with an insistence strange in an ascetic. She gives him the history of the family and asks about his own lineage. He is Ravana, lord of Lanka, and he wants her to come with him.",
+    "Sita answers with images of impossible ambition. He might as well try to take the sun and moon in his hands. He throws off the disguise, seizes her and carries her to his chariot. Sita calls out to the river, the trees and the creatures who will still be here when Rama returns."
+   ],
+   "reference": "45–49",
+   "people": [
+    "Ravana",
+    "Rama",
+    "Bharata",
+    "Lakshmana",
+    "Sita"
+   ]
+  },
+  {
+   "id": "jatayu",
+   "heading": "A bird asks a king to put down his burden",
+   "paragraphs": [
+    "Jatayu hears Sita calling. She asks him to tell Rama what he has seen. She does not ask the old bird to risk a fight with an armed king. Jatayu begins by trying to talk Ravana into stopping. A ruler ought to protect the wives of others. A man should lift only a burden he can carry without being crushed by it.",
+    "Ravana has youth, armour and a chariot. Jatayu names his own age and then places himself in the way. He tears at the bow, wrecks the vehicle and kills the draught animals. For an instant Ravana has to stand on the ground like any other man carrying someone who struggles to get free. Then his sword cuts through the bird’s wings.",
+    "As Ravana takes to the air again, Sita sees five vanaras on a mountain. She wraps ornaments in a piece of her upper cloth and lets the bundle fall. The men who will search for her have never met these witnesses. For the moment this is the only message she can send them.",
+    "In Lanka Ravana shows her the scale of his wealth and household. She puts a blade of grass between them and answers him. He places her under guard in the Ashoka grove."
+   ],
+   "reference": "50–56",
+   "people": [
+    "Rama",
+    "Sita",
+    "Ravana",
+    "Jatayu"
+   ]
+  },
+  {
+   "id": "grief",
+   "heading": "Rama asks the trees",
+   "paragraphs": [
+    "On his way back Rama hears jackals. Then he sees the one person he expected to find at the hut coming towards him instead. Lakshmana explains what Sita said. Rama reproaches him for allowing anger at her words to make him leave. They hurry on. The house is empty.",
+    "Rama tries to arrange the absence into something ordinary. She has gone for flowers. She is at the river. Perhaps she is laughing behind a tree and will come out if he begs her to stop the game. He addresses one tree after another, seeing in a trunk or a flower some likeness to the person he is asking it to find.",
+    "He asks Lakshmana to imagine the return to Mithila. What will he say when Janaka asks after his daughter? For a time he wants his brother to go back to Ayodhya alone. The man who found an answer to everyone who begged him to stay in the city can scarcely take another step away from the hut."
+   ],
+   "reference": "57–63",
+   "people": [
+    "Rama",
+    "Lakshmana",
+    "Janaka",
+    "Sita"
+   ]
+  },
+  {
+   "id": "tracks",
+   "heading": "What the ground can tell them",
+   "paragraphs": [
+    "The deer look south and move off in that direction. Rama finds the flowers he gave Sita. They see small footprints and the much larger tracks of someone following her. Then there are pieces of a broken bow, a shattered chariot and blood. Rama threatens to overturn the order of the world if the gods do not give Sita back.",
+    "Lakshmana asks him to look closely. There is the track of one vehicle. Why punish the whole creation for what may be one man’s crime? A little farther on they come upon an enormous bird covered in blood. Rama raises his bow, believing he has found the creature that ate Sita.",
+    "Jatayu manages to speak. He identifies Ravana and tells them about the fight. Rama drops the bow and holds him. Now he has lost a father a second time. The brothers gather wood, cremate the bird and go down to the Godavari to offer water. The son who could not perform his father’s funeral in Ayodhya performs one here for his father’s friend."
+   ],
+   "reference": "64–68",
+   "people": [
+    "Jatayu",
+    "Rama",
+    "Lakshmana",
+    "Sita",
+    "Ravana"
+   ]
+  },
+  {
+   "id": "kabandha",
+   "heading": "The directions come after the funeral",
+   "paragraphs": [
+    "After another encounter, with Ayomukhi near a cavern, the brothers walk into a pair of arms that extend an extraordinary distance on either side of a vast body. There is an eye in the chest and a mouth in the belly. Lakshmana urges Rama to let him be taken if that will allow the search to continue. Instead each cuts through the arm holding him.",
+    "The creature asks their names. A blow from Indra drove his head and legs into his torso. The mouth and long arms allowed him to feed. He has waited for the princes who could release him. They want directions to Lanka. Kabandha cannot give them the knowledge they need in his present condition. Will they first gather wood?",
+    "From the burning body emerges a radiant figure. He has advice about an alliance. Look for a king who has also lost his wife and his place in the world. Sugriva lives near Pampa, afraid of his brother. Pledge friendship before a fire. The brothers receive a description of the road, the trees along it and the woman still waiting near its end."
+   ],
+   "reference": "69–73",
+   "people": [
+    "Kabandha",
+    "Rama",
+    "Lakshmana",
+    "Sugriva"
+   ]
+  },
+  {
+   "id": "shabari",
+   "heading": "The last resident of Matanga’s hermitage",
+   "paragraphs": [
+    "Shabari comes out to meet the brothers, touches their feet and offers water. Rama asks about her observances, her service to her teachers and the fruit of her long discipline. Today, she says, all of it has borne fruit. The teachers who went on ahead had told her that Rama would come. She has gathered forest produce for him.",
+    "She wants to show him their old home. Here are the altars where the elders worshipped. Here is the water they called to them when they grew too frail for long pilgrimages. Their wet garments have still not dried. The flowers they offered have not faded. The place preserves the last actions of the people she loved.",
+    "With Rama’s leave she enters the fire and goes to join them. The brothers bathe and continue to Pampa. The woods are in flower. The first thing all this beauty will do is make Rama miss Sita more acutely. On the mountain above the lake, [someone has already seen them coming](/ramayana/kishkindha-kanda#meeting-hanuman)."
+   ],
+   "reference": "74–75",
+   "people": [
+    "Shabari",
+    "Rama",
+    "Sita"
+   ]
+  }
  ],
- "readingMap":[[1,8,"The communities of Dandaka","Arrival, Viradha, Sharabhanga and Sutikshna."],[9,10,"A debate about weapons and duty","Sita questions the use of force; Rama explains his promise of protection."],[11,16,"Toward Panchavati","Hermitage histories, Agastya, Jatayu and the establishment of a dwelling."],[17,21,"Shurpanakha and the first retaliation","The encounter, mutilation and appeals to Khara."],[22,30,"The battle at Janasthana","Khara’s forces attack and Rama defeats their leaders."],[31,41,"Ravana and Maricha","Reports of Rama’s strength and repeated warnings against the abduction plan."],[42,45,"The deception of the deer","Rama is drawn away and the false cry brings about Lakshmana’s departure."],[46,56,"Sita is taken to Lanka","Ravana’s disguise, Jatayu’s resistance, the dropped ornaments and Sita’s refusal."],[57,66,"The empty dwelling","Rama’s search, grief, anger and Lakshmana’s attempts to steady him."],[67,68,"Jatayu’s last testimony","The wounded defender identifies Ravana and receives funeral honours."],[69,73,"Kabandha’s directions","An encounter with a cursed being points the brothers toward Sugriva."],[74,75,"Shabari and Pampa","Hospitality, fulfilled expectation and the approach to the next book."]],
- "questions":[{"question":"Where does Ravana abduct Sita?","answer":"The abduction begins at the forest dwelling near Panchavati after Rama and Lakshmana have been drawn away. Ravana then carries Sita toward Lanka."},{"question":"Is the Lakshmana Rekha in this Valmiki account?","answer":"No protective line is drawn in the departure scene followed here. Familiar versions that include it need to be identified as other retellings."},{"question":"Does Valmiki describe Shabari tasting berries?","answer":"Aranya Kanda 74 describes Shabari’s hospitality, spiritual practice and meeting with Rama. It does not narrate the familiar berry-tasting scene."}],
- "related":[["Hanuman: the ally Rama has yet to meet","/deities/hanuman"],["Guru Bodha: teacher, practice and understanding","/articles/guru-bodha-what-does-a-guru-give"]]
+ "readingMap": [
+  [
+   1,
+   8,
+   "The communities of Dandaka",
+   "Arrival, Viradha, Sharabhanga and Sutikshna."
+  ],
+  [
+   9,
+   10,
+   "A debate about weapons and duty",
+   "Sita questions the use of force; Rama explains his promise of protection."
+  ],
+  [
+   11,
+   16,
+   "Toward Panchavati",
+   "Hermitage histories, Agastya, Jatayu and the establishment of a dwelling."
+  ],
+  [
+   17,
+   21,
+   "Shurpanakha and the first retaliation",
+   "The encounter, mutilation and appeals to Khara."
+  ],
+  [
+   22,
+   30,
+   "The battle at Janasthana",
+   "Khara’s forces attack and Rama defeats their leaders."
+  ],
+  [
+   31,
+   41,
+   "Ravana and Maricha",
+   "Reports of Rama’s strength and repeated warnings against the abduction plan."
+  ],
+  [
+   42,
+   45,
+   "The deception of the deer",
+   "Rama is drawn away and the false cry brings about Lakshmana’s departure."
+  ],
+  [
+   46,
+   56,
+   "Sita is taken to Lanka",
+   "Ravana’s disguise, Jatayu’s resistance, the dropped ornaments and Sita’s refusal."
+  ],
+  [
+   57,
+   66,
+   "The empty dwelling",
+   "Rama’s search, grief, anger and Lakshmana’s attempts to steady him."
+  ],
+  [
+   67,
+   68,
+   "Jatayu’s last testimony",
+   "The wounded defender identifies Ravana and receives funeral honours."
+  ],
+  [
+   69,
+   73,
+   "Kabandha’s directions",
+   "An encounter with a cursed being points the brothers toward Sugriva."
+  ],
+  [
+   74,
+   75,
+   "Shabari and Pampa",
+   "Hospitality, fulfilled expectation and the approach to the next book."
+  ]
+ ],
+ "questions": [
+  {
+   "question": "Where does Ravana abduct Sita?",
+   "answer": "The abduction begins at the forest dwelling near Panchavati after Rama and Lakshmana have been drawn away. Ravana then carries Sita toward Lanka."
+  },
+  {
+   "question": "Is the Lakshmana Rekha in this Valmiki account?",
+   "answer": "No protective line is drawn in the departure scene followed here. Familiar versions that include it need to be identified as other retellings."
+  },
+  {
+   "question": "Does Valmiki describe Shabari tasting berries?",
+   "answer": "Aranya Kanda 74 describes Shabari’s hospitality, spiritual practice and meeting with Rama. It does not narrate the familiar berry-tasting scene."
+  }
+ ],
+ "related": [
+  [
+   "Hanuman: the ally Rama has yet to meet",
+   "/deities/hanuman"
+  ],
+  [
+   "Guru Bodha: teacher, practice and understanding",
+   "/articles/guru-bodha-what-does-a-guru-give"
+  ]
+ ]
 }

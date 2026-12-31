@@ -1,20 +1,465 @@
 {
- "slug":"kishkindha-kanda","number":4,"name":"Kishkindha Kanda","sanskrit":"किष्किन्धाकाण्ड","title":"Kishkindha Kanda: Hanuman, Sugriva, Vali and the Search for Sita","description":"Read Kishkindha Kanda through Rama’s meeting with Hanuman, the Sugriva–Vali conflict, the search parties, Sampati and Jambavan’s reminder, with sources.",
- "dek":"Sugriva is hiding from his brother Vali when two armed strangers appear near Rishyamuka. He sends Hanuman to find out who they are.",
- "summary":"Kishkindha Kanda brings Rama into alliance with Sugriva through Hanuman. It includes Vali’s death, Sugriva’s restoration, the dispatch of search parties and the southern party’s discovery that Sita is in Lanka. The book ends with Hanuman preparing to cross the ocean after Jambavan recalls his capabilities.",
- "chapterCount":67,"sourceKey":"kishkindha","editionNote":"Jambavan encourages Hanuman in sarga 66. The crossing itself opens Sundara Kanda.",
- "sections":[
-  {"id":"meeting-hanuman","heading":"Hanuman first approaches as a careful speaker","reference":"1–4","paragraphs":["At Pampa, the beauty of the landscape intensifies Rama’s longing for Sita. Nearby, Sugriva sees two armed strangers and fears they may have been sent by Vali. Hanuman approaches them in an assumed ascetic form to discover who they are and why they have come.","His first achievement is speech. He observes the brothers, asks questions and presents himself without forcing a confrontation. Rama remarks on the quality of his expression. Before Hanuman becomes famous for a leap or a burning city, the narrative establishes his learning and ability to judge an encounter.","Lakshmana explains their situation. Trust begins through the exchange of accurate information, making Hanuman the bridge between people who would otherwise have reasons to fear one another. Our [Hanuman page](/deities/hanuman) follows this combination of intelligence, strength and service."]},
-  {"id":"alliance","heading":"Rama and Sugriva make a reciprocal promise","reference":"5–12","paragraphs":["Rama and Sugriva establish friendship with a fire as witness. Sugriva can help search for Sita; Rama can help him recover what Vali has taken. The ornaments dropped by Sita give the alliance an immediate emotional reality. Rama handles an object connected with her while still not knowing where she is.","Sugriva explains the feud with his brother. A pursuit into a cave, a long wait and a mistaken conclusion about Vali’s death led to Sugriva’s return and installation. Vali interpreted the events as betrayal, expelled him and took his wife Ruma.","Sugriva needs assurance that Rama can overcome Vali. Demonstrations of strength address that doubt. The alliance is therefore both personal and practical: each party must have confidence that the other can fulfil the promise being made."]},
-  {"id":"vali","heading":"Vali’s death remains a disputed act inside the story","reference":"12–18","paragraphs":["Sugriva challenges Vali. In the first combat Rama cannot safely distinguish the brothers and does not shoot; Sugriva returns injured and angry. A distinguishing garland makes a second attempt possible. Tara warns Vali about the changed circumstances, but he goes out to fight.","Rama strikes Vali while the brothers are engaged. Dying, Vali questions the justice of Rama’s intervention and the manner of the attack. Rama answers through arguments about royal authority, punishment and Vali’s conduct toward Sugriva and Ruma.","A careful guide must preserve the objection as well as the answer. The text lets a wounded opponent speak at length. Repeating only Rama’s justification, or only Vali’s accusation, removes the actual structure of the encounter."]},
-  {"id":"tara-angada","heading":"Tara and Angada live with the consequences","reference":"19–26","paragraphs":["Tara comes to Vali and laments. Hanuman tries to console her, and Vali gives final instructions concerning Sugriva and Angada. Sugriva’s recovery of power is accompanied by grief and guilt rather than uninterrupted triumph.","The funeral rites give the narrative time to acknowledge the person who has died. Tara worries about Angada’s future in the changed household. Sugriva is installed, and Angada is given the position of heir.","Tara’s role is more than that of a bereaved wife. She has already offered political judgment before the fight, and her ability to interpret people and danger will again matter when Lakshmana arrives in anger."]},
-  {"id":"waiting","heading":"The rains pass while Rama waits","reference":"27–39","paragraphs":["The rainy season interrupts the search. Rama remains outside the royal city, and descriptions of weather make waiting part of the book’s emotional life. Sugriva enjoys his restored position while Rama remains separated from Sita.","As the season changes, delay becomes a breach of expectation. Hanuman urges Sugriva to act; Rama sends Lakshmana, whose anger threatens to damage the alliance. Tara intervenes and helps make a conversation possible. Sugriva apologizes and gathers the vanara forces.","Friendship here requires maintenance after the first promise. Winning a kingdom does not complete Sugriva’s obligation to the friend whose own loss remains unresolved."]},
-  {"id":"search-parties","heading":"The search becomes a task for an entire network","reference":"40–49","paragraphs":["Sugriva sends parties in four directions. The geographical instructions range across rivers, mountains, regions and extraordinary places. They belong to the epic’s narrative world and should not be treated as a modern survey map with every location securely identified.","The southern party includes Angada, Jambavan and Hanuman. Rama gives Hanuman his ring as a sign that can establish his identity if he finds Sita. This small object will matter as much as physical strength when a frightened captive must decide whether to trust a stranger.","The other parties return without success. The southern search continues through exhaustion and uncertainty. Angada encourages the companions, but the allotted time and the fear of failure press upon them."]},
-  {"id":"cave","heading":"Svayamprabha and the danger of giving up","reference":"50–55","paragraphs":["The searchers enter an extraordinary cave and encounter Svayamprabha. Her assistance allows them to leave a place they cannot escape by ordinary means. Survival again depends on receiving help rather than merely overpowering an obstacle.","Once outside, the party confronts the expiry of its deadline. Angada fears the consequences of returning unsuccessfully and considers refusing to return. Hanuman challenges the alternatives before them. The vanaras finally prepare to fast to death.","This is the lowest point of the search. They have travelled, exerted themselves and survived, yet have no usable answer for Rama. The next piece of information arrives when their own account of loss is overheard."]},
-  {"id":"sampati","heading":"Sampati turns Jatayu’s death into a connection","reference":"56–63","paragraphs":["Sampati hears the searchers speak of Jatayu and learns that his brother has died defending Sita. Their exchange joins the forest narrative to the ocean shore. An act of resistance that seemed to end in failure becomes part of the chain through which Sita can be found.","Sampati identifies Lanka as the place where she is held. He also recounts his own history, including the flight with Jatayu that cost him his wings. The account connects his present knowledge with earlier suffering and a long period of waiting.","The party now has a destination. That solves one problem and exposes another: Lanka lies across an ocean, and knowing where Sita is does not establish who can reach her."]},
-  {"id":"jambavan","heading":"Jambavan reminds Hanuman of his strength","reference":"64–67","paragraphs":["At the shore, the vanaras measure what they can attempt. Some can leap part of the distance; Angada is uncertain about the return journey. Jambavan acknowledges the limits of his own age and turns to Hanuman, who has remained quiet.","In sarga 66 he recalls Hanuman’s birth, childhood and extraordinary capacities. Hanuman responds with renewed confidence and prepares for the crossing. The book ends with that preparation; the leap itself opens Sundara Kanda.","The full childhood curse is narrated in Uttara Kanda 36, not in the same chapter as this speech. Our article [Why Did Hanuman Forget His Powers?](/articles/why-hanuman-forgot-his-powers-jambavan-ramayana) explains the relationship between the two passages. The reminder gives Hanuman no new muscles or weapons. It brings existing capacity into relation with the task that now needs it."]}
+ "slug": "kishkindha-kanda",
+ "number": 4,
+ "name": "Kishkindha Kanda",
+ "sanskrit": "किष्किन्धाकाण्ड",
+ "title": "Kishkindha Kanda: Hanuman, Sugriva, Vali and the Search for Sita",
+ "description": "Read Kishkindha Kanda through Rama’s meeting with Hanuman, the Sugriva–Vali conflict, the search parties, Sampati and Jambavan’s reminder, with sources.",
+ "dek": "Sugriva is hiding from his brother Vali when two armed strangers appear near Rishyamuka. He sends Hanuman to find out who they are.",
+ "summary": "Kishkindha Kanda brings Rama into alliance with Sugriva through Hanuman. It includes Vali’s death, Sugriva’s restoration, the dispatch of search parties and the southern party’s discovery that Sita is in Lanka. The book ends with Hanuman preparing to cross the ocean after Jambavan recalls his capabilities.",
+ "chapterCount": 67,
+ "sourceKey": "kishkindha",
+ "editionNote": "Jambavan encourages Hanuman in sarga 66. The crossing itself opens Sundara Kanda.",
+ "sections": [
+  {
+   "id": "meeting-hanuman",
+   "heading": "Two views of the same lake",
+   "paragraphs": [
+    "Rama can scarcely bear the spring at Pampa. Wind shakes loose the flowers and carries them from one tree to another. A peacock dances with his mate. Rama keeps pointing things out to Lakshmana, then imagining the delight with which Sita would have seen them. In a different spring he would have been content to spend the rest of his life here.",
+    "Lakshmana lets him speak and then brings him back to the one thing they can do for her. They must set about finding her. Even if her captor has gone to the very depths of the earth, there is somewhere to begin.",
+    "From the heights of Rishyamuka a second exile is watching. Sugriva sees two men in the dress of forest ascetics carrying weapons fit for an army. His first thought is that Vali has found a way to kill him without coming up the mountain himself. He and his companions scramble from peak to peak. Hanuman points out that fear is doing their enemies’ work for them. Sugriva sends him down to find out what these strangers want."
+   ],
+   "reference": "1–2",
+   "people": [
+    "Rama",
+    "Lakshmana",
+    "Sita",
+    "Vali",
+    "Sugriva",
+    "Hanuman"
+   ]
+  },
+  {
+   "id": "speech",
+   "heading": "What Rama hears in Hanuman’s voice",
+   "paragraphs": [
+    "Hanuman goes in the guise of a mendicant. He praises the visitors’ bearing, asks about the hair coiled on their heads and the great bows on their shoulders, observes that they could protect the whole earth and wonders why they are walking here. The two men listen without answering. Eventually he volunteers his own name, his ability to change form and the name of the master who sent him.",
+    "Before replying Rama turns to Lakshmana. Has he noticed the way this man speaks? In all those sentences there has been no fault of grammar. No distracting movement of eyebrow, eye or forehead. The voice comes from the chest and passes through the throat at just the right pitch. Even an enemy with a sword raised might be won over by such a messenger.",
+    "Lakshmana gives the answer. The sons of Dasharatha have come looking for Sugriva. For a moment it is difficult for him to say aloud that the man to whom others used to come for protection now seeks somebody else’s help. Hanuman is delighted. He puts aside his borrowed appearance and carries the brothers up to Sugriva."
+   ],
+   "reference": "3–4",
+   "people": [
+    "Hanuman",
+    "Dasharatha",
+    "Rama",
+    "Lakshmana",
+    "Sugriva"
+   ]
+  },
+  {
+   "id": "alliance",
+   "heading": "A fire between friends",
+   "paragraphs": [
+    "Sugriva offers his hand. Rama takes it and draws him into an embrace. Hanuman rubs two pieces of wood together, kindles a fire and honours it with flowers. Rama and Sugriva walk around it. There are neither ministers nor armies here to enforce what the two men promise each other.",
+    "Sugriva has seen something he thinks may concern his new friend. Five of them were sitting on the mountain when a woman passed overhead struggling in the grasp of a rakshasa. She called two names. Seeing the vanaras she dropped a bundle. He goes into a cave to fetch what they have kept.",
+    "Rama takes the cloth and ornaments and sinks down. He asks Lakshmana to look. In the familiar exchange Lakshmana can identify the anklets from bowing daily at Sita’s feet. Rama wants a direction, a country, a name. Sugriva cannot yet supply the whole answer. He can promise to search. For now he has to persuade Rama to get up.",
+    "The conversation turns to the reason Sugriva lives here with a handful of friends while his brother occupies Kishkindha. Rama offers to kill Vali. Sugriva wants him to hear what sort of opponent he has undertaken to fight."
+   ],
+   "reference": "5–8",
+   "people": [
+    "Sugriva",
+    "Rama",
+    "Lakshmana",
+    "Sita",
+    "Vali",
+    "Hanuman"
+   ]
+  },
+  {
+   "id": "mayavi",
+   "heading": "The stone at the cave mouth",
+   "paragraphs": [
+    "One night Mayavi came to the gates and challenged Vali. The women of the household and Sugriva tried to hold the king back. He went out and Sugriva followed. In the moonlight the brothers saw their challenger disappear into a hole in the ground overgrown with grass.",
+    "Vali made Sugriva swear to stay at the entrance. For more than a year, in Sugriva’s account, he kept watch. At last blood mixed with foam came out of the hole. He heard the voices of the rakshasas and could no longer hear his brother. He rolled a great stone across the opening, offered water for Vali and went home.",
+    "The ministers learnt what had happened and installed him. Then Vali returned. From inside the cave the story had looked quite different. After killing his enemy he had called for the brother who promised to be there. He had to force his own way out. On reaching the city he found the missing sentry on his throne.",
+    "Sugriva says he bowed, held the umbrella over his brother and offered to give everything back. Vali would hear none of it. He drove him away and took his wife Ruma. The stone intended to keep an enemy underground had become the most convincing evidence against the man who moved it."
+   ],
+   "reference": "9–10",
+   "people": [
+    "Vali",
+    "Mayavi",
+    "Sugriva",
+    "Ruma"
+   ]
+  },
+  {
+   "id": "dundubhi",
+   "heading": "A buffalo’s bones and seven trees",
+   "paragraphs": [
+    "Sugriva points out an enormous skeleton. Dundubhi, a warrior in buffalo form, once went looking for someone strong enough to fight him. The ocean referred him to the mountain Himavan. The mountain recommended Vali. At Kishkindha the buffalo finally got the fight he wanted.",
+    "Vali seized him by the horns, killed him and flung the body away. Drops of blood fell on Matanga’s hermitage. The sage laid a curse on the offender. If Vali entered the protected ground he would die. This is why there is one mountain on which Sugriva can sleep.",
+    "Rama flicks the bones away with his toe. Sugriva is impressed but points out a difficulty in comparing the feats. The body was wet and heavy when Vali threw it. Rama is rested and the bones are dry. Could he try an arrow against one of these sala trees?",
+    "The arrow passes through seven trees, the hill and the earth before returning to its quiver. Sugriva bows. He is ready now to go down and call his brother out."
+   ],
+   "reference": "11–12",
+   "people": [
+    "Dundubhi",
+    "Matanga",
+    "Rama",
+    "Vali",
+    "Sugriva"
+   ]
+  },
+  {
+   "id": "vali",
+   "heading": "Why the first challenge fails",
+   "paragraphs": [
+    "At the sound of Sugriva’s roar Vali rushes out. The two strike each other with their fists. Sugriva keeps waiting for the arrow. At last he has to break away, bleeding, and run for the one boundary his brother cannot cross.",
+    "Rama finds him on Rishyamuka. Why offer help at all, Sugriva asks, if he meant to stand by and watch? Rama describes what he saw. The brothers have the same build, movement, ornaments and voices. A mistake would have killed the man who came to him for protection.",
+    "Lakshmana pulls up a flowering gajapushpi creeper and puts it round Sugriva’s neck. On the second approach they pass the grove of the Seven Sages. The companions stop to honour the place. Then Sugriva, still bearing the marks of his first attempt, goes forward wearing flowers and shouts again."
+   ],
+   "reference": "12–14",
+   "people": [
+    "Rama",
+    "Lakshmana",
+    "Vali",
+    "Sugriva"
+   ]
+  },
+  {
+   "id": "tara-warning",
+   "heading": "Tara hears the difference",
+   "paragraphs": [
+    "Tara puts her arms round Vali to stop him. A beaten man runs away. He does not come back almost immediately with that much confidence in his voice unless something has changed. Wait until morning, she asks. There is time to find out.",
+    "Angada has brought her intelligence from the forest. Two sons of Dasharatha have arrived and Sugriva has made friends with them. Tara proposes a settlement while Vali can still make one. Give Sugriva the place of heir, restore the friendship of the brothers and make an ally of Rama.",
+    "Vali cannot endure the challenge sounding outside his own house. Besides, what has a righteous man like Rama against him? He asks her to go back. As the brothers fight, the flowers give Rama the distinction he needs. His arrow enters Vali’s chest. The gold necklace given by Indra still shines on the fallen king."
+   ],
+   "reference": "15–16",
+   "people": [
+    "Tara",
+    "Dasharatha",
+    "Rama",
+    "Vali",
+    "Sugriva",
+    "Angada"
+   ]
+  },
+  {
+   "id": "vali-questions",
+   "heading": "The questions Vali puts to Rama",
+   "paragraphs": [
+    "Vali has heard of Rama’s reputation. He was counting on it when he disregarded Tara’s warning. What quarrel did they have? He has taken no land of Rama’s, injured none of his people. If the prince came hunting, what use does he have for a vanara’s skin, meat or bones?",
+    "Then he offers a particularly painful alternative history of the expedition. Had Rama approached him openly about Sita, Vali could have brought Ravana to him bound and recovered her wherever she was hidden. Why choose a fugitive as an ally when the king himself could have done the work?",
+    "Rama answers first as a prince acting under Bharata’s sovereignty. The king’s duty of punishment extends to the forest. An elder brother stands in a father’s place. By taking Ruma while Sugriva lived, Vali had violated the protection owed to a younger brother’s wife. Rama also names his pledge to Sugriva.",
+    "On the separate question of concealment he appeals to the conventions of the hunt. Readers have long felt the difficulty of hearing Vali addressed first as a ruler accountable for the most intimate duties of kinship and then as a creature who may be shot from cover. Vali’s last concern is more immediate. What will become of his son?"
+   ],
+   "reference": "17–18",
+   "people": [
+    "Ruma",
+    "Rama",
+    "Bharata",
+    "Sita",
+    "Vali",
+    "Sugriva"
+   ]
+  },
+  {
+   "id": "tara-angada",
+   "heading": "A necklace changes hands",
+   "paragraphs": [
+    "The vanaras running from the field urge Tara to turn back and save Angada. There is still time to secure the gates and place the boy on the throne. Tara goes on to the place where her husband lies. She asks why a man who loved a fine bed is embracing the earth so closely.",
+    "Hanuman reminds her of the child and of the funeral that must be arranged. She answers that an uncle now has the power to settle Angada’s future. Before Vali dies he calls Sugriva near. Their lives, he says, seem to have been so arranged that they could never enjoy happiness together.",
+    "He asks Sugriva to look after Angada, to trust Tara’s judgement and to keep his word to Rama. He gives him the golden necklace. To Angada he offers more guarded advice. Learn when to come near the new king and when to keep away. Avoid his enemies. Even excessive affection can be dangerous. These are the last lessons the heir receives from his father."
+   ],
+   "reference": "19–22",
+   "people": [
+    "Rama",
+    "Vali",
+    "Sugriva",
+    "Tara",
+    "Angada",
+    "Hanuman"
+   ]
+  },
+  {
+   "id": "funeral",
+   "heading": "The road down to the water",
+   "paragraphs": [
+    "Nila draws out the arrow. Tara wipes the dust and blood from Vali’s body. Sugriva looks at the cost of the kingdom he wanted so badly and tells Rama he would prefer to enter the fire. His companions can still carry out the search.",
+    "Rama turns the company towards the work of burial rites. Timber, sandalwood, cloth and a litter must be found. The procession goes down to the river. Angada places his father on the pyre, lights it and walks around it. The rivals’ households go into the water together.",
+    "Hanuman invites Rama into Kishkindha for the installation. Rama’s father’s order still keeps him from entering a city. Sugriva will have to go in without him. He is consecrated and Angada becomes heir. The brothers will spend the rains in a cave on Prasravana."
+   ],
+   "reference": "23–26",
+   "people": [
+    "Rama",
+    "Vali",
+    "Sugriva",
+    "Tara",
+    "Angada",
+    "Hanuman"
+   ]
+  },
+  {
+   "id": "waiting",
+   "heading": "Four months in a cave",
+   "paragraphs": [
+    "Rama chooses a cave whose entrance faces away from the worst weather. Below it is a stream. The sounds of celebration in Kishkindha carry up to the hillside. He can describe every advantage of their lodging to Lakshmana but when night comes he cannot sleep.",
+    "The sky has carried water drawn up from the sea for months and now gives birth to rain. A dark cloud with a streak of lightning running through it brings back the sight Rama has had to construct from other people’s accounts, Sita struggling against Ravana. Rivers lose their banks. Paths disappear. Whatever his impatience, no search party can make progress in this country.",
+    "Hanuman is the first in the court to raise the approaching end of the respite. A friend who has to ask for repayment has already been kept waiting too long. Sugriva tells Nila to summon the vanaras. Nothing of this order reaches the men in the cave."
+   ],
+   "reference": "27–29",
+   "people": [
+    "Rama",
+    "Lakshmana",
+    "Sita",
+    "Sugriva",
+    "Hanuman",
+    "Nila"
+   ]
+  },
+  {
+   "id": "lakshmana-gates",
+   "heading": "The sound of a bow inside Kishkindha",
+   "paragraphs": [
+    "Autumn has cleared the sky. Rama sees the white birds and open roads and thinks of the promise. He sends Lakshmana to remind Sugriva that the road Vali took is still open. Then he sees his brother’s anger and calls him back to qualify the message. Speak firmly, but remember that the man is a friend.",
+    "At the entrance to Kishkindha armed vanaras scatter. Angada goes in ahead to warn the king. Lakshmana passes houses he has never seen, hears music and then the sound of women’s ornaments. The twang of his bow interrupts the music.",
+    "Sugriva asks Tara to go out to him. She knows both the loss of a husband and the relief of a long exile ended. She acknowledges the lapse, asks what sage has always been proof against pleasure and explains the scale of the force already being assembled. The man who came prepared to fight lowers his eyes before her. She takes him inside."
+   ],
+   "reference": "30–35",
+   "people": [
+    "Rama",
+    "Lakshmana",
+    "Vali",
+    "Sugriva",
+    "Tara",
+    "Angada"
+   ]
+  },
+  {
+   "id": "assembly",
+   "heading": "The army Sugriva can give",
+   "paragraphs": [
+    "Sugriva puts aside his garland and admits his debt. What can he add to the strength of someone who could kill Vali with one arrow? Lakshmana’s temper has cooled enough for him to apologise for his own words. There is still time to bring news to the man waiting outside the city.",
+    "Messengers go out again. From mountains, coasts, caves and fruit forests the vanara hosts come in such numbers that dust obscures the sky. The poem slows to name chiefs and the distant places from which they have brought their followers. Sugriva brings the force to Rama and places it at his disposal.",
+    "Rama gives the first decision back to him. They need to establish whether Sita lives and where Ravana has taken her. Sugriva knows the country and his own commanders. He must decide where each should go."
+   ],
+   "reference": "36–39",
+   "people": [
+    "Rama",
+    "Lakshmana",
+    "Sita",
+    "Vali",
+    "Sugriva",
+    "Ravana"
+   ]
+  },
+  {
+   "id": "search-parties",
+   "heading": "Four departures and one deadline",
+   "paragraphs": [
+    "Vinata takes the east, towards rivers, islands and the mountain of sunrise. The southern party under Angada must work through the Vindhyas, the river country farther down the peninsula and the coast. Sugriva names Lanka across the sea. It is one possibility among many that must be checked.",
+    "Sushena, Tara’s father, takes the west. Shatabali is sent north towards the Himalayas and the countries beyond. Each route begins in a landscape a traveller might recognise and runs out towards the limits of the inhabited world, where light, time and the bodies of the inhabitants no longer behave as they do at home.",
+    "The parties have a month. For the southern search Sugriva keeps returning to one member of Angada’s company. He tells Hanuman that neither water nor air nor the earth beneath his feet can keep him from going where he needs to go. Rama hears the confidence in his voice."
+   ],
+   "reference": "40–43",
+   "people": [
+    "Shatabali",
+    "Rama",
+    "Sugriva",
+    "Tara",
+    "Angada",
+    "Hanuman"
+   ]
+  },
+  {
+   "id": "ring",
+   "heading": "The ring and the fugitive’s map",
+   "paragraphs": [
+    "Rama gives Hanuman a ring bearing his name. A woman who has never seen a vanara messenger will need a reason to believe one. Hanuman takes it, touches it to his head and goes out with the others. For all their numbers, only one member of the expedition carries this particular means of introduction.",
+    "Rama has a question for Sugriva. How does he know so much about every quarter of the earth? Sugriva takes him back to the day Vali came after him. He knows those mountains, seas and countries because he ran through them looking for somewhere his brother could not follow. Hanuman finally remembered Matanga’s curse.",
+    "The eastern, northern and western companies come home. They have searched to the limits specified and found nothing. From the one company carrying the ring there is no word."
+   ],
+   "reference": "44–47",
+   "people": [
+    "Rama",
+    "Vali",
+    "Sugriva",
+    "Hanuman",
+    "Matanga"
+   ]
+  },
+  {
+   "id": "cave",
+   "heading": "Birds come out with wet wings",
+   "paragraphs": [
+    "Angada’s company works through a ruined forest where the sage Kandu once lost a child. Hunger and thirst wear the searchers down. Then they notice water birds emerging from a dark opening. The feathers are wet. There must be water somewhere inside.",
+    "They go in holding on to one another. Beyond a long passage of darkness they find golden trees, fine dwellings, lotus pools and exquisite food. A woman in ascetic dress sits alone in this abundance. Hanuman asks whose house they have entered before anyone touches the provisions.",
+    "Swayamprabha tells him that Maya built the place and that she guards it for her friend Hema. She feeds them. When Hanuman explains the deadline, she tells him the difficulty. People who enter do not ordinarily leave alive. Close your eyes, she says. They cover their faces. When they open them again the mountain is behind them and the ocean in front."
+   ],
+   "reference": "48–52",
+   "people": [
+    "Swayamprabha",
+    "Angada",
+    "Hanuman"
+   ]
+  },
+  {
+   "id": "angada-fast",
+   "heading": "The prince refuses to go home",
+   "paragraphs": [
+    "The flowering trees outside tell them how much time has passed. Angada reminds the company that it was Rama who secured his appointment as heir. What reason has Sugriva to spare a nephew who has now given him grounds for punishment? He would rather fast to death here.",
+    "One proposal is to go back into the cave and live beyond the king’s reach. Hanuman begins dismantling it. How long will men with wives and children choose to stay underground? What makes them think the cave could withstand Lakshmana’s weapons? He urges Angada to return and appeals to Sugriva’s affection for Tara.",
+    "Angada remembers the stone at his father’s cave and his uncle’s conduct after Vali died. He spreads grass on the shore. The others settle beside him. Going over the chain of deaths that brought them here, they speak the name of Jatayu. Someone on the cliff above them is listening."
+   ],
+   "reference": "53–55",
+   "people": [
+    "Angada",
+    "Rama",
+    "Lakshmana",
+    "Vali",
+    "Sugriva",
+    "Tara"
+   ]
+  },
+  {
+   "id": "sampati",
+   "heading": "The bird who expected a meal",
+   "paragraphs": [
+    "Sampati can no longer fly. An entire company proposing to die beneath his perch looks like a providential supply of food. The vanaras hear him and think of the difference between this bird and the one who gave his life trying to save a stranger.",
+    "At the sound of his brother’s name Sampati asks to be carried down. The searchers are wary. Angada finally reasons that they have little left to lose. He tells the old bird how Jatayu died and how Rama burnt his body. Sampati asks them to take him to the sea to offer water.",
+    "He has information for them. His sight still carries an immense distance. Across a hundred yojanas of sea lies Lanka. His son Suparshva too had once returned late without food, having seen a dark figure carrying a woman through the sky. The searchers have heard about the abduction from the ground. Now they hear what it looked like to a bird in flight."
+   ],
+   "reference": "56–59",
+   "people": [
+    "Sampati",
+    "Suparshva",
+    "Rama",
+    "Angada",
+    "Jatayu"
+   ]
+  },
+  {
+   "id": "wings",
+   "heading": "Why Sampati stayed on the mountain",
+   "paragraphs": [
+    "As young birds the brothers had competed to see how far they could follow the sun. At the height of the flight the rivers looked like threads. Jatayu began to fail in the heat. Sampati spread his own wings over him. The younger bird fell away to safety. The elder fell on the Vindhya with his feathers burnt.",
+    "When he could crawl again he went to the sage Nishakara, who had known both brothers in their exuberant youth. Sampati wanted to die. The sage told him to remain where he was. One day the servants of a prince would come looking for a woman. His sight would be of service to them.",
+    "As he finishes his account new feathers grow. He rises to try his wings. The vanaras have a destination at last, and now that the one creature who could fly away has done so, they have to decide how to cover the distance themselves."
+   ],
+   "reference": "60–63",
+   "people": [
+    "Nishakara",
+    "Jatayu",
+    "Sampati"
+   ]
+  },
+  {
+   "id": "jambavan",
+   "heading": "Who has strength enough to come back?",
+   "paragraphs": [
+    "One by one the vanaras name the distances they can leap. Jambavan recalls the great strides of his youth but that time has passed. Angada believes he can reach the other shore. He cannot guarantee the return. Jambavan will not risk the leader on whom the whole party depends.",
+    "He turns to Hanuman, who has sat apart through the reckoning. He remembers Anjana and the wind god, the child who went up after the sun as if it were a fruit, the blow from Indra and the boons that followed. The story told in fuller form in [Uttara Kanda](/ramayana/uttara-kanda#hanuman-childhood) becomes here an elder’s appeal to a silent companion.",
+    "Hanuman grows as he listens. He can reach Lanka. He can circle mountains and overtake the wind. He asks the others to wait for him and climbs Mahendra. There must be firm ground under his feet for the first thrust of the leap. The mountain begins to give way before he has even left it."
+   ],
+   "reference": "64–67",
+   "people": [
+    "Jambavan",
+    "Angada",
+    "Hanuman",
+    "Anjana"
+   ]
+  }
  ],
- "readingMap":[[1,4,"The approach at Pampa","Rama’s grief, Sugriva’s caution and Hanuman’s first conversation."],[5,12,"An alliance between exiles","The friendship, Sita’s ornaments, the brothers’ feud and demonstrations of strength."],[13,18,"The confrontation with Vali","Renewed challenges, Tara’s warning, Rama’s arrow and the ethical argument."],[19,26,"Mourning and succession","Tara, Angada, Vali’s last instructions, funeral rites and Sugriva’s installation."],[27,30,"The passing seasons","Rama waits as rain gives way to autumn."],[31,39,"A promise must be honoured","Lakshmana’s anger, Tara’s intervention, Sugriva’s apology and the gathering of forces."],[40,44,"Directions and a token","Searches are assigned; Rama entrusts his ring to Hanuman."],[45,49,"Searching without success","The parties travel and the southern search continues."],[50,52,"The hidden cave","Svayamprabha assists the trapped searchers."],[53,55,"The prospect of failure","Angada’s fears and the decision to fast."],[56,63,"Sampati’s knowledge","News of Jatayu brings a witness who identifies Sita’s destination."],[64,67,"The ocean and Hanuman","The party assesses the crossing; Jambavan recalls Hanuman’s capacities."]],
- "questions":[{"question":"Is Jambavan’s speech in Sundara Kanda?","answer":"The encouragement is in Kishkindha Kanda 66, with Hanuman’s response and preparations in 67. The actual crossing opens Sundara Kanda."},{"question":"Who tells the search party that Sita is in Lanka?","answer":"Sampati, Jatayu’s brother, provides that crucial information after hearing about Jatayu’s death."},{"question":"Why does Rama help Sugriva?","answer":"They form a reciprocal alliance. Rama helps address Sugriva’s dispossession, and Sugriva undertakes to help find Sita."}],
- "related":[["Why Hanuman forgot his powers","/articles/why-hanuman-forgot-his-powers-jambavan-ramayana"],["Hanuman: strength and service","/deities/hanuman"],["Hanuman’s childhood in Uttara Kanda","/ramayana/uttara-kanda#hanuman-childhood"]]
+ "readingMap": [
+  [
+   1,
+   4,
+   "The approach at Pampa",
+   "Rama’s grief, Sugriva’s caution and Hanuman’s first conversation."
+  ],
+  [
+   5,
+   12,
+   "An alliance between exiles",
+   "The friendship, Sita’s ornaments, the brothers’ feud and demonstrations of strength."
+  ],
+  [
+   13,
+   18,
+   "The confrontation with Vali",
+   "Renewed challenges, Tara’s warning, Rama’s arrow and the ethical argument."
+  ],
+  [
+   19,
+   26,
+   "Mourning and succession",
+   "Tara, Angada, Vali’s last instructions, funeral rites and Sugriva’s installation."
+  ],
+  [
+   27,
+   30,
+   "The passing seasons",
+   "Rama waits as rain gives way to autumn."
+  ],
+  [
+   31,
+   39,
+   "A promise must be honoured",
+   "Lakshmana’s anger, Tara’s intervention, Sugriva’s apology and the gathering of forces."
+  ],
+  [
+   40,
+   44,
+   "Directions and a token",
+   "Searches are assigned; Rama entrusts his ring to Hanuman."
+  ],
+  [
+   45,
+   49,
+   "Searching without success",
+   "The parties travel and the southern search continues."
+  ],
+  [
+   50,
+   52,
+   "The hidden cave",
+   "Svayamprabha assists the trapped searchers."
+  ],
+  [
+   53,
+   55,
+   "The prospect of failure",
+   "Angada’s fears and the decision to fast."
+  ],
+  [
+   56,
+   63,
+   "Sampati’s knowledge",
+   "News of Jatayu brings a witness who identifies Sita’s destination."
+  ],
+  [
+   64,
+   67,
+   "The ocean and Hanuman",
+   "The party assesses the crossing; Jambavan recalls Hanuman’s capacities."
+  ]
+ ],
+ "questions": [
+  {
+   "question": "Is Jambavan’s speech in Sundara Kanda?",
+   "answer": "The encouragement is in Kishkindha Kanda 66, with Hanuman’s response and preparations in 67. The actual crossing opens Sundara Kanda."
+  },
+  {
+   "question": "Who tells the search party that Sita is in Lanka?",
+   "answer": "Sampati, Jatayu’s brother, provides that crucial information after hearing about Jatayu’s death."
+  },
+  {
+   "question": "Why does Rama help Sugriva?",
+   "answer": "They form a reciprocal alliance. Rama helps address Sugriva’s dispossession, and Sugriva undertakes to help find Sita."
+  }
+ ],
+ "related": [
+  [
+   "Why Hanuman forgot his powers",
+   "/articles/why-hanuman-forgot-his-powers-jambavan-ramayana"
+  ],
+  [
+   "Hanuman: strength and service",
+   "/deities/hanuman"
+  ],
+  [
+   "Hanuman’s childhood in Uttara Kanda",
+   "/ramayana/uttara-kanda#hanuman-childhood"
+  ]
+ ]
 }

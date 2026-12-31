@@ -9,10 +9,12 @@ import overview from '@/data/ramayana/overview.json';
 
 export const ramayanaUpdatedAt = '2026-09-24';
 export const ramayanaOverview = overview;
-export type GuideSection = {id:string;heading:string;reference?:string;paragraphs:string[]};
+export type GuideSection = {id:string;heading:string;reference?:string;people?:string[];paragraphs:string[]};
 export type GuideLink = {label:string;href:string};
 export type Source = {label:string;href:string;note:string};
 export const ramayanaSources: Record<string,Source> = {
+  gitaPress:{label:'Gita Press, Gorakhpur · Śrīmad Vālmīki-Rāmāyaṇa',href:'https://ebooks.iskcondesiretree.com/pdf/Valmiki_Ramayan/Valmiki_Ramayana_Gita_Press.pdf',note:'Sanskrit and English, Bala Kanda, canto 16, verses 27–29, for the apportionment of the payasa.'},
+  uttaraVerse:{label:'Uttara Kanda · Hanuman’s request',href:'https://indike.org/pramana/in.lit.ramayana.valmiki%2Acrit.7.39',note:'Critical Edition 7.39 for the Sanskrit verse. The story headings follow Shastri.'},
   bala:{label:'Bala Kanda · Sanskrit and translation by Desiraju Hanumanta Rao',href:'https://www.valmikiramayan.net/utf8/baala/baala_contents.htm',note:'77 sargas.'},
   ayodhya:{label:'Ayodhya Kanda · Sanskrit and translation by K. M. K. Murthy',href:'https://www.valmikiramayan.net/utf8/ayodhya/ayodhya_contents.htm',note:'119-sarga reading sequence.'},
   aranya:{label:'Aranya Kanda · Sanskrit and translation by Desiraju Hanumanta Rao',href:'https://www.valmikiramayan.net/utf8/aranya/aranya_contents.htm',note:'75-sarga reading sequence.'},

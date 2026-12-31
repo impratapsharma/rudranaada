@@ -3,8 +3,12 @@ import {useState,type ReactNode} from 'react'
 const households:{label:string;caption:string;families:{parents:string[];children:{name:string;spouse?:string;children?:string[];note?:string}[]}[]}[]=[
  {label:'Ayodhya',caption:'Dasharatha’s household and the four marriages',families:[
   {parents:['Dasharatha','Kausalya'],children:[{name:'Rama',spouse:'Sita',children:['Lava','Kusha']}]},
-  {parents:['Dasharatha','Kaikeyi'],children:[{name:'Bharata',spouse:'Mandavi'}]},
-  {parents:['Dasharatha','Sumitra'],children:[{name:'Lakshmana',spouse:'Urmila'},{name:'Shatrughna',spouse:'Shrutakirti'}]},
+  {parents:['Dasharatha','Kaikeyi'],children:[{name:'Bharata',spouse:'Mandavi',children:['Taksha','Pushkala']}]},
+  {parents:['Dasharatha','Sumitra'],children:[{name:'Lakshmana',spouse:'Urmila',children:['Angada of Ayodhya','Chandraketu']},{name:'Shatrughna',spouse:'Shrutakirti',children:['Subahu of Madhura','Shatrughatin']}]},
+ ]},
+ {label:'Before Rama',caption:'The descent of Ganga through five generations of Sagara’s house',families:[
+  {parents:['Sagara'],children:[{name:'Asamanja',children:['Anshuman']}]},
+  {parents:['Anshuman'],children:[{name:'Dilipa',children:['Bhagiratha']}]},
  ]},
  {label:'Mithila',caption:'Two brothers and their daughters, who marry the four princes',families:[
   {parents:['Janaka'],children:[{name:'Sita',spouse:'Rama',children:['Lava','Kusha']},{name:'Urmila',spouse:'Lakshmana'}]},
@@ -16,9 +20,15 @@ const households:{label:string;caption:string;families:{parents:string[];childre
   {parents:['Kesari','Anjana'],children:[{name:'Hanuman',note:'Vayu is his divine father.'}]},
  ]},
  {label:'Lanka',caption:'Vishrava is the father of Kubera and of Ravana’s branch of the family.',families:[
+  {parents:['Sukesha'],children:[{name:'Malyavan'},{name:'Sumali',children:['Kaikasi']}]},
   {parents:['Pulastya'],children:[{name:'Vishrava'}]},
   {parents:['Vishrava'],children:[{name:'Kubera',note:'Half-brother of Ravana'}]},
-  {parents:['Vishrava','Kaikasi'],children:[{name:'Ravana',spouse:'Mandodari',children:['Indrajit']},{name:'Kumbhakarna'},{name:'Vibhishana'},{name:'Shurpanakha'}]},
+  {parents:['Vishrava','Kaikasi'],children:[{name:'Ravana',spouse:'Mandodari',children:['Indrajit']},{name:'Kumbhakarna',children:['Kumbha','Nikumbha']},{name:'Vibhishana'},{name:'Shurpanakha'}]},
+ ]},
+ {label:'Forest families',caption:'The two birds, the teachers at Mithila and the visitor from Anga',families:[
+  {parents:['Sampati'],children:[{name:'Suparshva',note:'Jatayu is his uncle.'}]},
+  {parents:['Gautama','Ahalya'],children:[{name:'Shatananda'}]},
+  {parents:['Vibhandaka'],children:[{name:'Rishyasringa',spouse:'Shanta'}]},
  ]},
 ]
 export function FamilyOverview({choose}:{choose:(name:string)=>ReactNode}){

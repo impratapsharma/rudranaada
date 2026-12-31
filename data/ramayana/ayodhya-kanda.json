@@ -1,20 +1,504 @@
 {
- "slug":"ayodhya-kanda","number":2,"name":"Ayodhya Kanda","sanskrit":"अयोध्याकाण्ड","title":"Ayodhya Kanda: Rama’s Exile and Bharata’s Choice","description":"A detailed Ayodhya Kanda guide covering Kaikeyi’s demands, Rama’s exile, Dasharatha’s death, Bharata’s appeal and the sandals, with sarga references.",
- "dek":"Ayodhya prepares for Rama’s coronation. That night, Kaikeyi asks Dasharatha to honour two promises he made to her years ago.",
- "summary":"Ayodhya Kanda follows the collapse of Rama’s planned installation, his departure with Sita and Lakshmana, Dasharatha’s death and Bharata’s effort to bring him home. Rama keeps the exile, while Bharata governs on his behalf with Rama’s sandals as the sign of his authority.",
- "chapterCount":119,"sourceKey":"ayodhya","editionNote":"Sarga numbers follow K. M. K. Murthy’s edition.",
- "sections":[
-  {"id":"coronation","heading":"A coronation that seems to unite everyone","reference":"1–6","paragraphs":["Dasharatha sees Rama as a suitable heir and seeks the support of the assembled leaders. Rama’s qualities are presented through his conduct toward other people: his learning, self-control, attentiveness and ability to protect the kingdom. The succession appears to join the king’s wish with public approval.","Preparations fill Ayodhya. Rama and Sita undertake the disciplines associated with the ceremony. The speed of the arrangements, the king’s anxieties and the absence of Bharata create a situation that is outwardly joyful but vulnerable to a sudden change.","Beginning with celebration gives the exile its force. Rama is not wandering because he has failed to win a kingdom; he is asked to relinquish a position that is already within reach."]},
-  {"id":"kaikeyi","heading":"Manthara, Kaikeyi and the two demands","reference":"7–18","paragraphs":["Manthara persuades Kaikeyi to see Rama’s installation as a danger to Bharata and to her own position. Kaikeyi’s reaction changes during their exchange. Her earlier affection for Rama should remain visible when reading the severity of the decision she eventually makes.","Kaikeyi invokes two boons Dasharatha has promised her. She demands Bharata’s installation and fourteen years of forest exile for Rama. Dasharatha is devastated but cannot easily escape the pledge by which she binds him. Several chapters dwell on the argument and the suffering of the king rather than rushing directly to Rama’s departure.","The received narrative here does not require a divine possession of Manthara to explain events. Accounts that give the gods a different role must be attributed to their own traditions. The immediate action turns on persuasion, fear, a royal promise and the use of that promise."]},
-  {"id":"family-choice","heading":"Rama accepts exile; Sita and Lakshmana insist on joining","reference":"19–31","paragraphs":["Rama accepts the demand as an obligation connected with his father’s word. This does not mean everyone agrees with him. Kausalya grieves and Lakshmana is angry at the injustice. Rama has to explain his decision in the presence of people whose love takes the form of resistance.","Sita is initially told to remain in Ayodhya. She argues for accompanying her husband and refuses to let his description of forest hardships decide the matter for her. Their exchange gives her a clear voice in the decision to leave. She is not an object silently carried from palace to forest.","Lakshmana also insists on accompanying them. His role will combine protection, practical labour, affection and difficult obedience. The three travellers leave for the same destination, but each arrives at that decision through a different relationship to duty."]},
-  {"id":"departure","heading":"What leaving Ayodhya costs","reference":"32–56","paragraphs":["Rama distributes wealth before departing. The palace scenes include the changing of clothes, leave-taking, appeals to Kaikeyi and the grief of the queens. Sita’s encounter with bark garments makes the change in circumstance physically visible.","The people follow the departing chariot. Rama eventually leaves them behind as they sleep, preventing their loyalty from drawing the city into the exile with him. The journey crosses rivers and passes through the territory of Guha, whose hospitality gives the travellers a new form of shelter outside the royal household.","Guha and Lakshmana keep watch; Sumantra must eventually return. At Bharadwaja’s hermitage the travellers receive directions to Chitrakuta, where they establish a dwelling. The forest contains hospitality, beauty and the possibility of a life together, even while Ayodhya remains in grief."]},
-  {"id":"dasharatha","heading":"Dasharatha remembers an earlier act of violence","reference":"57–67","paragraphs":["Sumantra returns with news and messages. Comfort does not erase the king’s anguish. Dasharatha recalls a hunting incident in which he killed a young ascetic after mistaking the sound of water for an animal. He had to carry the news to the young man’s blind parents.","The father’s curse connects Dasharatha’s present suffering with the loss he once caused another household. The narrative makes him face not only separation from his own son but the memory of another parent’s bereavement. His death leaves the kingdom without a ruler while the intended heir is absent.","The ministers and sages turn to the problem of succession. Public order cannot be suspended indefinitely because a family is grieving. Bharata and Shatrughna must be summoned home."]},
-  {"id":"bharata","heading":"Bharata refuses the benefit obtained in his name","reference":"68–82","paragraphs":["Bharata returns from his maternal relatives without having engineered the plot. The atmosphere of Ayodhya is his first warning. Learning of his father’s death and Rama’s exile, he rejects Kaikeyi’s expectation that he will welcome the throne.","His anger does not end the consequences of what she has done. He must establish his innocence before Kausalya, participate in mourning and respond to those who want him to rule. Shatrughna’s treatment of Manthara also brings the question of retaliation into the household.","Bharata decides to bring Rama back. His conduct gives the book a second example of refusing royal advantage: Rama will not seize power by setting aside his father’s word, and Bharata will not accept power won through his brother’s removal."]},
-  {"id":"chitrakuta","heading":"The meeting at Chitrakuta","reference":"83–104","paragraphs":["Bharata sets out with the queens, attendants and a large following. Their approach causes suspicion. Guha needs to understand Bharata’s intentions, and Lakshmana initially reads the approaching force as a threat. The reader knows that a crowd can express grief and loyalty as well as aggression.","The meeting reunites the brothers without resolving the succession. Rama learns of Dasharatha’s death and mourns him. The family’s reunion takes place around a loss that cannot be reversed even if the political dispute were settled.","Rama’s questions to Bharata about administration, especially in sarga 100, extend the conversation beyond family affection. Ministers, justice, security, resources and the care of subjects belong to the responsibilities of kingship. A good intention is not sufficient preparation to govern."]},
-  {"id":"sandals","heading":"Why Rama does not return, and why the sandals matter","reference":"105–115","paragraphs":["Bharata argues that Rama should rule. Other voices enter the debate, including Jabali and Vasishta. Jabali challenges the reasoning that binds Rama to the exile, while Vasishta brings lineage and obligation into the discussion. The book preserves a dispute about the reasons for action, not just an announcement of the hero’s decision.","Rama maintains that the promised exile must be completed. Bharata receives his sandals and carries them back as the sign of Rama’s authority. He establishes himself at Nandigrama and takes responsibility for the kingdom without treating Rama’s absence as a permanent transfer of the throne.","The sandals are therefore connected with a concrete political arrangement and an emotional vow. Their later devotional importance grows from the story of a brother who accepts responsibility while refusing possession."]},
-  {"id":"anasuya","heading":"The book continues beyond Bharata’s departure","reference":"116–119","paragraphs":["Ayodhya Kanda does not end at the famous meeting of the brothers. Rama leaves Chitrakuta as the conditions around the hermitages change. The travellers visit Atri and Anasuya, and Sita speaks with Anasuya about marriage and her own past.","Anasuya’s instruction reflects the ideals voiced within that ancient narrative setting. Sita’s account adds her own remembered experience to the discussion. The closing movement carries the family farther from Ayodhya and prepares the sustained forest narrative of Aranya Kanda.","For the eventual homecoming, continue to [Yuddha Kanda](/ramayana/yuddha-kanda). Its reunion with Bharata completes a promise that remains painfully open here."]}
+ "slug": "ayodhya-kanda",
+ "number": 2,
+ "name": "Ayodhya Kanda",
+ "sanskrit": "अयोध्याकाण्ड",
+ "title": "Ayodhya Kanda: Rama’s Exile and Bharata’s Choice",
+ "description": "A detailed Ayodhya Kanda guide covering Kaikeyi’s demands, Rama’s exile, Dasharatha’s death, Bharata’s appeal and the sandals, with sarga references.",
+ "dek": "Ayodhya prepares for Rama’s coronation. That night, Kaikeyi asks Dasharatha to honour two promises he made to her years ago.",
+ "summary": "Ayodhya Kanda follows the collapse of Rama’s planned installation, his departure with Sita and Lakshmana, Dasharatha’s death and Bharata’s effort to bring him home. Rama keeps the exile, while Bharata governs on his behalf with Rama’s sandals as the sign of his authority.",
+ "chapterCount": 119,
+ "sourceKey": "ayodhya",
+ "editionNote": "Sarga numbers follow K. M. K. Murthy’s edition.",
+ "sections": [
+  {
+   "id": "coronation",
+   "heading": "Why the king is in such a hurry",
+   "paragraphs": [
+    "Dasharatha puts his proposal to the assembly. He has grown old under the white umbrella. He would like his eldest son to take his place. The shout of approval is so immediate that he asks, with some amusement, what he has done wrong. Why are they so anxious to see another man govern them?",
+    "The answers give us a prince seldom seen in the adventures of the first book. Rama comes back from a campaign and asks after the townspeople’s children. He remembers an old service and lets a hundred injuries go. He knows when a family is celebrating and when someone in it has died. The people can describe being governed by him because in small ways they already have been.",
+    "In private the king is less composed. His dreams trouble him. The stars threaten danger. Tomorrow is auspicious and Bharata is away. Dasharatha trusts his second son, he says, but a man’s mind can change. He sends Rama home to fast with Sita. The two lie down on a bed of sacred grass while the city stays awake preparing the streets."
+   ],
+   "reference": "1–6",
+   "people": [
+    "Vasishtha",
+    "Dasharatha",
+    "Rama",
+    "Bharata",
+    "Sita"
+   ]
+  },
+  {
+   "id": "kaikeyi",
+   "heading": "The view from the palace roof",
+   "paragraphs": [
+    "Manthara goes up to a terrace and sees watered roads, flags and people giving things away. Why, she asks a nurse, is Kausalya suddenly so lavish? The answer sends her straight to Kaikeyi’s chamber. Kaikeyi is delighted. She gives the bearer of the news an ornament and offers her a second reward.",
+    "Manthara throws the gift aside. She asks the queen to imagine the day after the ceremony, when every household in the palace must take its instructions from Rama’s mother. What will become of Bharata when Rama has sons? Kaikeyi answers that Rama treats her as he treats Kausalya. Manthara keeps taking the conversation forward another generation.",
+    "At last Kaikeyi asks how Bharata can be installed instead. Manthara knows about a debt the king incurred in a battle long ago. She tells Kaikeyi what to wear, where to lie down and how long to refuse the riches her anxious husband will offer her."
+   ],
+   "reference": "7–9",
+   "people": [
+    "Manthara",
+    "Kausalya",
+    "Kaikeyi",
+    "Rama",
+    "Bharata"
+   ]
+  },
+  {
+   "id": "boons",
+   "heading": "An oath taken in Rama’s name",
+   "paragraphs": [
+    "Dasharatha enters expecting to be welcome. He wants to tell Kaikeyi the good news himself. Finding her on the ground in the chamber of anger, he offers to cure a sickness, punish an offender, enrich a poor man, impoverish a rich one. She asks only that he promise to do what she wishes. He swears by the person dearest to him, Rama.",
+    "Once, wounded and helpless in a battle, he had been brought to safety by Kaikeyi. He had granted two boons which she reserved for another day. Today she wants the preparations already made used to install Bharata. Rama must spend fourteen years in the forest wearing bark and matted hair.",
+    "The king passes the night trying every argument he knows, from the cruelty of the demand to the absurdity of supposing Bharata would consent. Outside, the morning singers begin their appointed work. He orders them to stop. The people waiting with water from sacred rivers have no way of knowing what the night has cost them."
+   ],
+   "reference": "10–14",
+   "people": [
+    "Kaikeyi",
+    "Dasharatha",
+    "Rama",
+    "Bharata"
+   ]
+  },
+  {
+   "id": "summons",
+   "heading": "Sumantra makes two journeys",
+   "paragraphs": [
+    "Vasishtha has the things needed for the installation and wants the king informed. Sumantra goes in to announce that everything is ready. Kaikeyi explains the king’s exhaustion as the consequence of a night spent in joyful anticipation. Will the charioteer please fetch Rama?",
+    "At Rama’s residence Sita is beside him. He thinks Kaikeyi must be urging his father to attend to some last detail of the ceremony. He leaves Sita with a request to pray for him. On the way the crowd is so thick that people climb to the roofs to see him pass.",
+    "Inside, Dasharatha can get out his son’s name and little else. Rama begins guessing. Has he offended his father? Are his brothers well? Is some illness being kept from him? Kaikeyi says the king has good reason to believe Rama will dislike what he hears. Before she gives him the terms, she asks him to agree to them."
+   ],
+   "reference": "15–18",
+   "people": [
+    "Dasharatha",
+    "Kaikeyi",
+    "Rama",
+    "Sumantra",
+    "Vasishtha",
+    "Sita"
+   ]
+  },
+  {
+   "id": "family-choice",
+   "heading": "Kausalya has already made the offerings",
+   "paragraphs": [
+    "Rama’s first concern is why his father did not ask him directly. He would have given Bharata the kingdom at a word. He asks that swift messengers be sent for his brother. As he leaves he walks respectfully around the assembled vessels of consecration. The attendants carrying royal insignia must stay behind.",
+    "Kausalya has been fasting and worshipping for her son. She offers him a seat and something to eat. He will need a different seat now, he tells her, and a diet of roots and fruits. As he lifts her from the floor after she falls, dust from the ground clings to her body.",
+    "Lakshmana proposes resistance. Let the men who mean to stop the coronation try to get past him. Kausalya has another objection. If a father can command obedience, what of a mother who commands her son to stay? Rama recalls older sons who accepted terrible commands. She finally asks to go with him. He reminds her of the man she would leave behind. In the end she gathers herself to pronounce a long blessing over the very journey she wanted to prevent."
+   ],
+   "reference": "19–25",
+   "people": [
+    "Kausalya",
+    "Rama",
+    "Bharata",
+    "Lakshmana"
+   ]
+  },
+  {
+   "id": "sita-chooses",
+   "heading": "Sita argues her way into the forest",
+   "paragraphs": [
+    "Sita sees him arrive without the white umbrella, the procession, the bards or the men bearing the fly-whisks. Her questions inventory the missing ceremony. Rama tells her what has happened and begins instructing her in the life she must lead in Ayodhya, down to the care with which she should speak of him in Bharata’s presence.",
+    "She lets him finish. A father and a son, she replies, each receive the fruits of their own actions. A wife shares the lot of her husband. If he has been sent to the forest, the order has reached her too. She will walk in front and tread down the thorns.",
+    "Rama describes the forest at night, the insects, rivers, hunger and the need to live by strict observances. Sita has an answer for each. Grass will feel like fine cloth. Dust on her body will be sandal paste. As a girl she had heard a prediction that she would live in a forest and had long wanted to see one. Finally her patience gives way and she questions the judgement of the father who chose him for her. When Rama takes her in his arms the practical work of giving away their belongings can begin."
+   ],
+   "reference": "26–30",
+   "people": [
+    "Rama",
+    "Bharata",
+    "Sita"
+   ]
+  },
+  {
+   "id": "trijata",
+   "heading": "How far an old man can throw",
+   "paragraphs": [
+    "Lakshmana has been listening. He offers to walk ahead with a spade and a basket, finding food and preparing a place to sleep. Rama asks who will look after their mothers. Lakshmana trusts Bharata to do it. His first errand is to fetch the bows, armour and inexhaustible quivers kept at their teacher’s house.",
+    "Among the last people to come for a share of the departing prince’s wealth is Trijata, an impoverished brahmin who digs for his living. His wife has persuaded him to put down his implements and go. Rama, in a rare playful mood, offers as many cattle as the old man can encompass with a throw of his staff.",
+    "Trijata tightens his cloth and swings. The staff flies across the Sarayu into a distant herd. Rama embraces him and explains that he had only wanted to see his strength. He orders the cattle between them and the staff driven to the old man’s hermitage."
+   ],
+   "reference": "31–32",
+   "people": [
+    "Rama",
+    "Bharata",
+    "Lakshmana",
+    "Trijata"
+   ]
+  },
+  {
+   "id": "bark",
+   "heading": "Who knows how to put on bark?",
+   "paragraphs": [
+    "People watching the three walk to the palace can see Sita in the open street. A woman so carefully sheltered is going to travel on foot. They talk of taking their households with them, leaving empty courtyards for Kaikeyi and making a city wherever Rama stops.",
+    "Dasharatha wants an army, treasure and provisions to accompany his son. Kaikeyi protests that Bharata will inherit a country drained of its wealth. Rama settles the question by asking for the few implements of forest life. Kaikeyi brings garments of bark. The brothers change at once.",
+    "Sita holds up the unfamiliar material. How do the forest women tie this? She attempts to fasten one piece at her neck. Rama comes over and ties the bark over her silk. At the sight of it Vasishtha loses patience. No boon stipulated that Sita should go. She could sit on the throne in Rama’s place. Sita keeps preparing to leave."
+   ],
+   "reference": "33–39",
+   "people": [
+    "Dasharatha",
+    "Kaikeyi",
+    "Rama",
+    "Bharata",
+    "Vasishtha",
+    "Sita"
+   ]
+  },
+  {
+   "id": "departure",
+   "heading": "Two orders for the driver",
+   "paragraphs": [
+    "As Sumantra takes up the reins, Sumitra gives Lakshmana his bearings. Rama is to be his father, Sita his mother and the forest his Ayodhya. Behind the departing chariot the old king begins to run. Sumantra hears Dasharatha calling him to stop and Rama calling him to drive on.",
+    "If the king questions him later, Rama says, let him say he could not hear in the uproar. The chariot accelerates. Dasharatha watches until he can no longer see it, then watches the dust. When even that has settled he asks to be taken to Kausalya’s rooms.",
+    "Some of the oldest citizens keep pace on foot. They appeal directly to the horses to turn round. Rama gets down and walks with them. At the Tamasa, on their first evening away, the party makes beds of leaves. Around them the people who mean to bring him back finally fall asleep."
+   ],
+   "reference": "40–46",
+   "people": [
+    "Sumitra",
+    "Sumantra",
+    "Dasharatha",
+    "Kausalya",
+    "Rama",
+    "Lakshmana"
+   ]
+  },
+  {
+   "id": "tamasa",
+   "heading": "Tracks leading the wrong way",
+   "paragraphs": [
+    "Before dawn Rama looks at the citizens sleeping under trees. They have left families and houses unguarded. If they wake to find him here they will follow him again. He asks Sumantra to prepare the chariot. The party crosses the Tamasa and arranges for tracks to lead north before the journey continues.",
+    "When the citizens wake they search the ground and try to follow the marks of the wheels. Eventually they have to take the road home. In the city the people who stayed behind have questions for them. How did they ever let sleep overcome them? What possible comfort can they offer after returning alone?",
+    "Beyond the cultivated country Rama listens to people in the villages discussing what has happened. As he leaves Kosala he turns to take leave of Ayodhya. He hopes to see it again after paying his father’s debt."
+   ],
+   "reference": "47–49",
+   "people": [
+    "Rama",
+    "Sumantra"
+   ]
+  },
+  {
+   "id": "guha",
+   "heading": "The last passenger left on the bank",
+   "paragraphs": [
+    "At Shringaverapura Guha comes on foot to meet his friend. He has brought food, beds and fodder. Rama embraces him and accepts the fodder. The horses belong to his father, who is particularly fond of them. He himself will sleep on the ground.",
+    "Guha offers to stand watch. Lakshmana stays up beside him. How could he lie comfortably when the two people he serves are lying there? The men spend the night talking about the people back in Ayodhya. In the morning Sumantra begs to cross with them. The idea of driving the empty chariot through the same crowds is more than he can bear.",
+    "Rama needs the chariot to go back. Only the sight of it empty will convince Kaikeyi that the exile has begun. Guha supplies the sap of a banyan tree with which the brothers mat their hair. The boat puts out. In midstream Sita addresses Ganga, promising offerings on their safe return. On the far shore Lakshmana goes first, Sita between the brothers and Rama behind. The order of travel has changed."
+   ],
+   "reference": "50–52",
+   "people": [
+    "Guha",
+    "Kaikeyi",
+    "Rama",
+    "Lakshmana",
+    "Sumantra",
+    "Sita"
+   ]
+  },
+  {
+   "id": "yamuna",
+   "heading": "A raft for the second crossing",
+   "paragraphs": [
+    "Beyond the Ganga Rama has a moment of doubt about leaving the women of the palace unprotected. He suggests Lakshmana go back. Lakshmana asks what sort of life he could have without the two of them. In the morning they follow signs of settlement towards the meeting of the rivers and Bharadvaja’s hermitage.",
+    "Bharadvaja offers them a home. Rama thinks it too near the country where people know him. The sage recommends Chitrakuta and tells them where to cross the Yamuna. There is no royal ferry waiting here. They lash wood together, cover it with grass and make a seat for Sita out of branches.",
+    "On the farther bank she walks around a great banyan and prays. She asks the names of unfamiliar trees. Lakshmana brings her flowers. At Chitrakuta he cuts timber and thatches a dwelling. Before settling in, Rama has rites performed for the safety of the house. For the first time since leaving the palace they have a door of their own."
+   ],
+   "reference": "53–56",
+   "people": [
+    "Rama",
+    "Lakshmana",
+    "Sita",
+    "Bharadvaja"
+   ]
+  },
+  {
+   "id": "dasharatha",
+   "heading": "What Sumantra can tell a mother",
+   "paragraphs": [
+    "Sumantra enters Ayodhya with the reins in his hands and his face covered as people crowd about him. At the palace he must reproduce the parting messages. Rama sent greetings and requests on behalf of their parents. Lakshmana had much sharper things to say. Sita could scarcely speak for weeping.",
+    "Kausalya wants to know where her son will sleep, how the girl brought up in comfort will walk those roads. Sumantra remembers Sita asking questions along the way, enjoying the changing country in the company of the brothers. He offers what comfort he can from things he actually saw.",
+    "When Kausalya turns on Dasharatha, he folds his hands and begs for mercy. The sight of him asking her forgiveness breaks her anger. During the night he remembers another couple who once waited for a son to come back carrying water."
+   ],
+   "reference": "57–62",
+   "people": [
+    "Dasharatha",
+    "Kausalya",
+    "Rama",
+    "Lakshmana",
+    "Sumantra",
+    "Sita"
+   ]
+  },
+  {
+   "id": "sound",
+   "heading": "The sound of a jar filling",
+   "paragraphs": [
+    "As a young man Dasharatha could shoot by sound alone. One rainy night he went out to the river to wait for game. He heard what he took to be an elephant drinking. After the arrow struck he heard a human voice asking who had shot him and what harm he had ever done.",
+    "A young ascetic lay beside an overturned jar. His parents were blind and depended on him. He gave the hunter directions to where they waited and asked him to draw out the arrow. Dasharatha hesitated, knowing what would follow. The young man tried even then to relieve one of the fears he could see in his killer’s face. When the arrow came out he died.",
+    "Dasharatha filled the vessel and went to the parents. Hearing footsteps, the father wondered why his son had been so long. Had either parent said something hurtful? The prince had to say who he was before he could tell them what he had done. They asked him to lead them to the body.",
+    "The father foretold a death in grief for a son. Years later Dasharatha, speaking to Kausalya, can no longer see her and asks her to touch him. By morning the attendants whose duty it is to wake the king cannot rouse him."
+   ],
+   "reference": "63–64",
+   "people": [
+    "Dasharatha",
+    "Kausalya"
+   ]
+  },
+  {
+   "id": "dream",
+   "heading": "News the messengers must conceal",
+   "paragraphs": [
+    "With both pairs of princes away, the ministers preserve the king’s body in oil. Vasishtha sends mounted messengers to the Kekaya court. They are to give Bharata the summons and gifts. They must say nothing about the death or the exile.",
+    "Bharata has dreamt of his father falling from a height, drinking oil and riding south in a cart drawn by asses. His friends try music and jokes. When the messengers arrive he asks after the members of his family one by one. Their instructions allow them to urge haste.",
+    "The nearer he comes to home the less reassurance he finds. The pleasure gardens are empty. There is no bustle of men and women coming out for the day. He asks his driver why a city he knows by its sounds has fallen so quiet."
+   ],
+   "reference": "65–71",
+   "people": [
+    "Bharata",
+    "Vasishtha"
+   ]
+  },
+  {
+   "id": "bharata",
+   "heading": "The heir hears what has been done for him",
+   "paragraphs": [
+    "Kaikeyi tells Bharata that his father has gone the way of all creatures. He falls down. When he can speak he asks what illness took the king, who was there at the end and what message he left. His mother repeats the names Dasharatha called as he died. Only now does Bharata learn that Rama was away.",
+    "What crime could have earned exile? Had Rama taken another man’s property or injured an innocent person? Kaikeyi proudly clears his name. She did it all herself for Bharata. The son for whom she planned a coronation recoils from her and goes in search of Kausalya.",
+    "Kausalya greets him as the beneficiary of her ruin. Bharata answers with a terrible catalogue of oaths, calling down upon himself the fate of every kind of wrongdoer if he knew of the plan. She gathers him into her arms. In the days of funeral duties that follow, Shatrughna seizes Manthara. Bharata stops him by asking how they could ever face Rama again.",
+    "When the ministers bring the materials for his consecration Bharata walks around them, just as Rama did. He orders a road made to the forest. He intends to bring back the king."
+   ],
+   "reference": "72–82",
+   "people": [
+    "Bharata",
+    "Dasharatha",
+    "Kausalya",
+    "Kaikeyi",
+    "Rama",
+    "Shatrughna"
+   ]
+  },
+  {
+   "id": "bharata-guha",
+   "heading": "Guha shows Bharata a bed of grass",
+   "paragraphs": [
+    "From the riverbank Guha sees a great army approaching beneath a familiar standard. He has boats and armed men made ready. If this second son of Dasharatha is coming to secure his throne by killing the first, the river will have to be defended.",
+    "Bharata’s answer changes everything. He wants to take Rama home. Guha tells him how Lakshmana spent the night beside him and takes him to the tree under which the couple slept. In the pressed grass Bharata finds fine particles of gold from Sita’s ornaments. A thread from her clothing has caught there.",
+    "He resolves to wear bark and sleep on the ground himself. The next morning the fleet that Guha prepared to hold him off carries his vast company across the Ganga."
+   ],
+   "reference": "83–89",
+   "people": [
+    "Dasharatha",
+    "Rama",
+    "Bharata",
+    "Lakshmana",
+    "Guha",
+    "Sita"
+   ]
+  },
+  {
+   "id": "bharadvaja",
+   "heading": "A feast for the army",
+   "paragraphs": [
+    "Bharata leaves most of his forces at a distance so the elephants and horses will do no damage to Bharadvaja’s hermitage. Even here he has to answer the question Guha put to him. Does he intend harm to the exiles? The hurt is beginning to show. If even the sage believes this of him, what use is his life?",
+    "Satisfied, Bharadvaja insists on entertaining the entire army. A miraculous encampment appears with halls, baths, music and food. Men who have been marching to bring Rama back announce that they have no particular desire to go on to Dandaka or even to return to Ayodhya.",
+    "By morning the feast has vanished. Bharata introduces the mothers. When he reaches Kaikeyi he can barely contain his bitterness. Bharadvaja asks him to put it aside. The road from here leads up to Chitrakuta."
+   ],
+   "reference": "90–92",
+   "people": [
+    "Bharadvaja",
+    "Kaikeyi",
+    "Rama",
+    "Bharata",
+    "Guha"
+   ]
+  },
+  {
+   "id": "chitrakuta",
+   "heading": "An army seen from a tree",
+   "paragraphs": [
+    "Rama has been pointing out the colours of the mountain and the Mandakini to Sita. Then animals begin to scatter. Lakshmana climbs a tree and recognises Bharata’s standard above a rising cloud of dust. He wants the fire put out and the bows made ready.",
+    "Rama asks what he would do with a kingdom bought by killing his brothers. If Lakshmana wants the throne he can simply ask Bharata to hand it over. Mortified, Lakshmana looks again. Perhaps their father himself has come. But the royal elephant is there without the white umbrella.",
+    "Down below, Bharata is following smoke, cut wood and strips of bark tied to trees to mark the way home. He recognises his brother in hermit’s dress. The speech he has travelled so far to deliver collapses into a single cry as he falls at Rama’s feet."
+   ],
+   "reference": "93–99",
+   "people": [
+    "Lakshmana",
+    "Rama",
+    "Bharata",
+    "Sita"
+   ]
+  },
+  {
+   "id": "questions",
+   "heading": "Questions before the news",
+   "paragraphs": [
+    "Rama draws Bharata close. Why has he come away while their father is alive? What follows is one of the longest examinations of government in the epic. Are ministers chosen with care? Are the soldiers paid on time? Are farmers and herdsmen protected? Can ordinary people see their king in the morning? Does he consult neither too many people nor too few?",
+    "Bharata has to interrupt the assumption beneath every question. He is no king. Their father is dead. Rama falls to the ground. When he recovers, the brothers walk to the river with Sita ahead of them and offer water facing south.",
+    "For the funeral portion Rama has fruit pulp and berries. He puts them on sacred grass. A man must give his dead the food on which he lives. Coming up the path later, Kausalya sees what has been laid out for the lord of Ayodhya."
+   ],
+   "reference": "100–104",
+   "people": [
+    "Kausalya",
+    "Rama",
+    "Bharata",
+    "Sita"
+   ]
+  },
+  {
+   "id": "jabali",
+   "heading": "Can a promise bind the living?",
+   "paragraphs": [
+    "Bharata asks Rama to repair a mistake made by an old man under the influence of desire. He compares himself to someone trying to keep up with a horse on foot. Their father planted a fine tree and brought it to flower. If Rama refuses the kingdom now, who will taste its fruit?",
+    "Rama speaks of the way all gatherings end in separation. He also reminds Bharata of the terms on which their father married Kaikeyi. The younger brother cannot honour their father by setting aside the part of his word that is hardest to bear.",
+    "Jabali tries another course. A man comes into the world alone and leaves it alone. What can a dead father receive from food eaten here by someone else? If offerings could travel so easily, travellers would have no need to carry provisions. The provocation draws a fierce defence of truth from Rama. Jabali explains that he spoke to bring him home. Vasishtha now takes them back through the generations of their house."
+   ],
+   "reference": "105–110",
+   "people": [
+    "Kaikeyi",
+    "Rama",
+    "Bharata",
+    "Vasishtha"
+   ]
+  },
+  {
+   "id": "sandals",
+   "heading": "What Bharata takes home",
+   "paragraphs": [
+    "Bharata has grass spread before the hut. He will remain there fasting until Rama yields. Rama objects to his use of a form of protest inappropriate to a prince. Bharata turns to the citizens for support. They too have heard Rama’s argument. Even his offer to serve the fourteen years in his brother’s place fails.",
+    "Finally he produces sandals ornamented with gold. Will Rama at least step into them? Rama does so and hands them back. Bharata places them on his head. He will wait outside the city for fourteen years. If Rama has not returned when the term ends, he will enter fire.",
+    "At Nandigrama the sandals sit beneath the umbrella. Business is reported to them. Gifts are laid before them. The symbols of rule which Rama sent away on the morning of his exile have come together again around the impression of his feet."
+   ],
+   "reference": "111–115",
+   "people": [
+    "Rama",
+    "Bharata"
+   ]
+  },
+  {
+   "id": "anasuya",
+   "heading": "Sita tells the story of her own wedding",
+   "paragraphs": [
+    "The ascetics of Chitrakuta have begun to leave. Khara’s followers trouble them, and Rama too finds the place changed. Here is where his brothers sat. There is the ground churned by the horses and elephants. The three go on to Atri’s hermitage.",
+    "Atri introduces Anasuya, who once sustained others through a terrible drought. The older woman asks Sita about accompanying her husband into exile. Sita remembers what her mother told her at her wedding and what Kausalya said as she left Ayodhya. Anasuya gives her garments, ornaments and fragrant ointment and asks for a story she has heard from others.",
+    "So the bride tells it. Her father found her as he ploughed, lifted her in his arms and took her to his queen. As she grew, his delight in her became anxiety over finding a husband. She recalls the bow, the stranger who broke it and his wish to have his father’s consent. What occupied two royal houses in [Bala Kanda](/ramayana/bala-kanda#weddings) fits here into an evening between two women.",
+    "The birds are settling in the trees by the time Anasuya asks to see Sita wearing her gifts. In the morning the household shows them the path by which forest dwellers go to gather fruit. It leads into Dandaka."
+   ],
+   "reference": "116–119",
+   "people": [
+    "Anasuya",
+    "Atri",
+    "Kausalya",
+    "Rama",
+    "Sita",
+    "Khara"
+   ]
+  }
  ],
- "readingMap":[[1,6,"An heir is chosen","Rama’s qualities, the succession assembly and ceremonial preparations."],[7,18,"The demand for exile","Manthara persuades Kaikeyi; Dasharatha’s boons are invoked; Rama is summoned."],[19,25,"Rama and his mother","Rama accepts the exile amid Kausalya’s grief and Lakshmana’s objections."],[26,31,"The companions decide","Sita and Lakshmana argue for accompanying Rama."],[32,44,"The palace farewell","Gifts, garments, farewells and the suffering of the royal household."],[45,56,"The road to Chitrakuta","Citizens follow; Guha and Bharadwaja help the travellers; a dwelling is established."],[57,67,"The king’s final days","Sumantra returns, Dasharatha recalls the hunting tragedy, and Ayodhya faces a vacant throne."],[68,82,"Bharata returns","News, mourning, rejection of the throne and the decision to seek Rama."],[83,93,"Bharata’s journey","Guha, Bharadwaja and the approach to Chitrakuta."],[94,104,"The brothers meet","The forest scene, Lakshmana’s suspicion, reunion and news of Dasharatha’s death."],[105,112,"The argument over duty","Bharata, Jabali and Vasishta seek Rama’s return; the sandals resolve the immediate impasse."],[113,115,"A kingdom held for Rama","Bharata returns and establishes his life at Nandigrama."],[116,119,"Leaving Chitrakuta","Rama’s departure and the visit to Atri and Anasuya."]],
- "questions":[{"question":"Did Bharata ask Kaikeyi to exile Rama?","answer":"No. In this account he is away when the demands are made. On returning, he rejects the arrangement and seeks Rama’s restoration."},{"question":"Why does Sita go into exile?","answer":"Sita insists on accompanying Rama after he initially proposes that she remain in Ayodhya. Their sustained exchange is in sargas 26–30."},{"question":"Does Ayodhya Kanda end with Rama becoming king?","answer":"No. Rama remains in exile. Bharata governs on his behalf, and the book closes with the travellers continuing into the forest."}],
- "related":[["The Ramayana: the whole story","/ramayana"],["Ram Naam Chant","/music/ram-naam"],["Diwali and the homecoming tradition","/festivals/diwali"]]
+ "readingMap": [
+  [
+   1,
+   6,
+   "An heir is chosen",
+   "Rama’s qualities, the succession assembly and ceremonial preparations."
+  ],
+  [
+   7,
+   18,
+   "The demand for exile",
+   "Manthara persuades Kaikeyi; Dasharatha’s boons are invoked; Rama is summoned."
+  ],
+  [
+   19,
+   25,
+   "Rama and his mother",
+   "Rama accepts the exile amid Kausalya’s grief and Lakshmana’s objections."
+  ],
+  [
+   26,
+   31,
+   "The companions decide",
+   "Sita and Lakshmana argue for accompanying Rama."
+  ],
+  [
+   32,
+   44,
+   "The palace farewell",
+   "Gifts, garments, farewells and the suffering of the royal household."
+  ],
+  [
+   45,
+   56,
+   "The road to Chitrakuta",
+   "Citizens follow; Guha and Bharadwaja help the travellers; a dwelling is established."
+  ],
+  [
+   57,
+   67,
+   "The king’s final days",
+   "Sumantra returns, Dasharatha recalls the hunting tragedy, and Ayodhya faces a vacant throne."
+  ],
+  [
+   68,
+   82,
+   "Bharata returns",
+   "News, mourning, rejection of the throne and the decision to seek Rama."
+  ],
+  [
+   83,
+   93,
+   "Bharata’s journey",
+   "Guha, Bharadwaja and the approach to Chitrakuta."
+  ],
+  [
+   94,
+   104,
+   "The brothers meet",
+   "The forest scene, Lakshmana’s suspicion, reunion and news of Dasharatha’s death."
+  ],
+  [
+   105,
+   112,
+   "The argument over duty",
+   "Bharata, Jabali and Vasishta seek Rama’s return; the sandals resolve the immediate impasse."
+  ],
+  [
+   113,
+   115,
+   "A kingdom held for Rama",
+   "Bharata returns and establishes his life at Nandigrama."
+  ],
+  [
+   116,
+   119,
+   "Leaving Chitrakuta",
+   "Rama’s departure and the visit to Atri and Anasuya."
+  ]
+ ],
+ "questions": [
+  {
+   "question": "Did Bharata ask Kaikeyi to exile Rama?",
+   "answer": "No. In this account he is away when the demands are made. On returning, he rejects the arrangement and seeks Rama’s restoration."
+  },
+  {
+   "question": "Why does Sita go into exile?",
+   "answer": "Sita insists on accompanying Rama after he initially proposes that she remain in Ayodhya. Their sustained exchange is in sargas 26–30."
+  },
+  {
+   "question": "Does Ayodhya Kanda end with Rama becoming king?",
+   "answer": "No. Rama remains in exile. Bharata governs on his behalf, and the book closes with the travellers continuing into the forest."
+  }
+ ],
+ "related": [
+  [
+   "The Ramayana: the whole story",
+   "/ramayana"
+  ],
+  [
+   "Ram Naam Chant",
+   "/music/ram-naam"
+  ],
+  [
+   "Diwali and the homecoming tradition",
+   "/festivals/diwali"
+  ]
+ ]
 }

@@ -1,39 +1,461 @@
 {
-  "slug":"bala-kanda","number":1,"name":"Bala Kanda","sanskrit":"बालकाण्ड","title":"Bala Kanda: Rama’s Birth, Vishvamitra and Sita’s Marriage","description":"Read Bala Kanda through Rama’s birth, Vishvamitra’s stories, Ahalya, the breaking of Shiva’s bow and the marriages at Mithila, with chapter references.",
-  "dek":"Vishvamitra comes to Ayodhya with an unexpected request. He wants the young Rama to protect his sacrifice. The journey will take Rama and Lakshmana to Mithila, where Janaka keeps Shiva’s bow.",
-  "summary":"Bala Kanda is the first book of the Valmiki Ramayana. It frames the telling of the poem, introduces Ayodhya and Rama’s birth, follows Rama and Lakshmana with Vishvamitra, and culminates in the marriages at Mithila and Rama’s encounter with Parashurama.",
-  "chapterCount":77,"sourceKey":"bala","editionNote":"Sarga numbers follow Desiraju Hanumanta Rao’s edition.",
-  "sections":[
-    {"id":"poem-begins","heading":"Before Rama’s birth, the poem asks a question","reference":"1–4","paragraphs":["Bala Kanda begins with Valmiki asking Narada whether there is a person in the world who brings together courage, truthfulness, gratitude, learning and concern for other beings. Narada names Rama and gives an outline of his life. The story therefore arrives first as an inquiry into character. Its battles will matter because of the person who must decide how to act within them.","The next episode joins poetry to grief. Valmiki sees a hunter kill one of a pair of birds and responds in a measured utterance. Brahma then authorizes the telling of Rama’s story. The opening also places Lava and Kusha in the role of singers, carrying the poem into Rama’s presence. Their appearance is part of the narrative frame: the book does not simply begin at the earliest event and move forward without looking back."]},
-    {"id":"birth","heading":"Ayodhya, Dasharatha and the birth of four brothers","reference":"5–18","paragraphs":["Ayodhya is introduced through its buildings, defences, prosperity, inhabitants and royal administration. Dasharatha’s household has a painful absence: he has no son to continue the dynasty. The account of Rishyasringa and the king’s sacrifices connects that private concern to ritual, kingship and a wider divine purpose.","The gods seek relief from Ravana’s power. Vishnu’s human birth answers a vulnerability in the protection Ravana has obtained. After the sacrificial offering is shared among Dasharatha’s queens, Kausalya gives birth to Rama, Kaikeyi to Bharata, and Sumitra to Lakshmana and Shatrughna. The book also prepares the future alliance by describing the birth of extraordinary vanaras.","The brothers grow up within a network of affection, especially Rama with Lakshmana and Bharata with Shatrughna. The later exile will split a family whose bonds have already been established. For the celebration of Rama’s birth in living tradition, see our [Rama Navami guide](/festivals/rama-navami)."]},
-    {"id":"vishvamitra","heading":"Why Vishvamitra takes Rama into the forest","reference":"19–31","paragraphs":["Vishvamitra asks Dasharatha for Rama’s help against beings who disrupt his sacrifice. Dasharatha hesitates to send his young son, offering other protection instead. Vasishta urges him to honour the request. Rama and Lakshmana leave with the sage, beginning an education that takes place through travel, listening and action.","Vishvamitra teaches protective disciplines and later gives Rama knowledge of divine weapons, including their withdrawal. The encounter with Tataka raises a question about the use of violence: Rama’s initial reluctance meets the sage’s insistence that protecting others is part of his royal duty. At Siddhashrama, Rama defeats the attackers, driving Maricha away and killing Subahu. Maricha’s survival will become important in Aranya Kanda.","These episodes establish more than martial ability. They show an inexperienced prince receiving instructions from an authority outside the palace, then having to carry those instructions into the world."]},
-    {"id":"stories-on-road","heading":"The stories told on the road to Mithila","reference":"32–47","paragraphs":["Bala Kanda repeatedly pauses the journey to tell the history of a place, river or lineage. Vishvamitra recounts his ancestry, the daughters of Kushanabha and their ordeal, and the marriage associated with Brahmadatta. These stories connect ethical conduct with the royal families through which the travellers pass.","The account of Ganga brings together Sagara’s sacrifice, his sons’ destruction, the efforts of later generations and Bhagiratha’s perseverance. Ganga’s descent requires both a purpose and a way to bear its force; Shiva receives the river. The narrative is also a story of descendants taking responsibility for a task their ancestors could not complete. Its later commemoration is discussed in our [Ganga Dussehra guide](/festivals/ganga-dussehra).", "The journey includes accounts of Uma, the birth of Kartikeya, the churning of the ocean, Diti and the Maruts. A short retelling often removes these passages. Reading the whole Kanda shows how the Ramayana places Rama inside a sacred world that already has a long memory."]},
-    {"id":"ahalya","heading":"Ahalya and the limits of a familiar image","reference":"48–50","paragraphs":["Near Mithila, Rama asks about a deserted hermitage. Vishvamitra explains the history of Ahalya, Indra and Gautama. Gautama’s curse separates Ahalya from ordinary human society until Rama’s arrival brings the conditions for restoration.","The version presented here describes an unseen Ahalya living under severe conditions in the hermitage. The familiar image of a literal stone becoming a woman should not be substituted for this passage without identifying the retelling being used. The details of deception, recognition and responsibility also deserve closer reading than a single moral slogan permits.","Rama and Lakshmana honour Ahalya. The restoration leads the narrative onward to Janaka’s court, where another extended history—Vishvamitra’s own—will be told."]},
-    {"id":"sage-history","heading":"How Vishvamitra becomes a brahmarshi","reference":"51–65","paragraphs":["Shatananda recounts Vishvamitra’s struggle with Vasishta. As a king, Vishvamitra discovers that military power cannot simply seize the resources of an ascetic’s life. His attempt to obtain Vasishta’s cow leads to conflict and a recognition of the power of tapas.","What follows is a long and uneven transformation. The stories of Trishanku and Shunahshepa, the encounters involving Menaka and Rambha, and the repeated interruption of austerity by desire or anger show that spiritual achievement cannot be reduced to the accumulation of force. Recognition as a brahmarshi comes only after this extended discipline.","The contrast between royal power and ascetic power runs through the Kanda. Rama hears a story about the education of the very teacher who has been educating him. Readers interested in the relationship between guidance and discipline can continue with [Guru Bodha](/articles/guru-bodha-what-does-a-guru-give)."]},
-    {"id":"marriage","heading":"Shiva’s bow and the marriages at Mithila","reference":"66–73","paragraphs":["Janaka explains how Sita came to him while he was ploughing and describes the condition connected with her marriage: a suitor must demonstrate the strength required by Shiva’s bow. When Rama handles and draws it, the bow breaks. Messengers carry the news to Dasharatha.","The families meet, genealogies are recited and the marriage arrangements extend beyond Rama and Sita. Lakshmana marries Urmila, Bharata marries Mandavi, and Shatrughna marries Shrutakirti. The scene binds two royal houses and gives the four brothers their own households.","The marriage is not the conclusion of Sita’s story. Her choices and speech in the subsequent books will be essential to understanding what this union asks of both partners."]},
-    {"id":"parashurama","heading":"Parashurama and the return to Ayodhya","reference":"74–77","paragraphs":["On the journey after the weddings, Parashurama confronts Rama and introduces the history of the bows associated with Shiva and Vishnu. Rama meets the challenge. The encounter establishes his power while distinguishing him from the other famous bearer of the name Rama.","[Parashurama’s wider story](/deities/parashurama) belongs to several textual settings; this episode should not be used to import every later account of him into Bala Kanda. Here his encounter with Dasharatha’s son marks a transition, after which the newly married family returns to Ayodhya.","The book closes with domestic happiness. That ending matters because Ayodhya Kanda will begin with a seemingly natural next step: Rama’s installation as heir. The security achieved here is the security that the next book takes away."]}
+ "slug": "bala-kanda",
+ "number": 1,
+ "name": "Bala Kanda",
+ "sanskrit": "बालकाण्ड",
+ "title": "Bala Kanda: Rama’s Birth, Vishvamitra and Sita’s Marriage",
+ "description": "Read Bala Kanda through Rama’s birth, Vishvamitra’s stories, Ahalya, the breaking of Shiva’s bow and the marriages at Mithila, with chapter references.",
+ "dek": "Vishvamitra comes to Ayodhya with an unexpected request. He wants the young Rama to protect his sacrifice. The journey will take Rama and Lakshmana to Mithila, where Janaka keeps Shiva’s bow.",
+ "summary": "Bala Kanda is the first book of the Valmiki Ramayana. It frames the telling of the poem, introduces Ayodhya and Rama’s birth, follows Rama and Lakshmana with Vishvamitra, and culminates in the marriages at Mithila and Rama’s encounter with Parashurama.",
+ "chapterCount": 77,
+ "sourceKey": "bala",
+ "editionNote": "Sarga numbers follow Desiraju Hanumanta Rao’s edition.",
+ "sections": [
+  {
+   "id": "poem-begins",
+   "heading": "The first audience for Rama’s story",
+   "paragraphs": [
+    "Valmiki has a particular difficulty for Narada. Courage is easy enough to recognise in a warrior. But can the same man be gentle, grateful for a kindness, true to a promise, master of his anger and terrifying when he does take up arms? And is there anyone like that alive in the world today? Narada pauses before he names Rama. Then, in the space of a single sarga, he tells almost the whole story.",
+    "A little later, on the way to bathe, Valmiki stops beside the Tamasa. He points out the clear water to his pupil Bharadvaja. A pair of krauncha birds are together on the bank. A hunter shoots the male. The surviving bird cries out, and the sage, who a moment ago was admiring the river, finds himself pronouncing a curse.",
+    "On the way home he keeps turning over what he has said. The words have fallen into equal measures. They could be sung to strings. The poem remembers both the suddenness of that first utterance and the patient work that follows it. Brahma directs him to tell Rama’s story in this metre, and Valmiki must find voices to carry it beyond the hermitage.",
+    "Two boys learn the poem. Ascetics listening to Lava and Kusha give them what they own, a water pot, a garment, a seat of grass. When the boys sing in Ayodhya, Rama invites his brothers to listen. For much of the epic we will know more about the man on the throne than he yet knows about the singers."
+   ],
+   "reference": "1–4",
+   "people": [
+    "Valmiki",
+    "Narada",
+    "Rama",
+    "Lava",
+    "Kusha",
+    "Bharadvaja"
+   ]
+  },
+  {
+   "id": "birth",
+   "heading": "An empty place in Dasharatha’s court",
+   "paragraphs": [
+    "The poet takes us into Ayodhya along roads broad enough for processions, past the workshops, merchants, storehouses and defences. He introduces the king’s ministers by name. They know what comes into the treasury and what leaves it. They can keep a confidence and investigate a charge even when it concerns their own sons.",
+    "The one question this elaborate government cannot settle is who will succeed Dasharatha. In private the king settles on a horse sacrifice and sends for his priests. When the council breaks up, Sumantra stays behind. There is an old prediction he thinks the king ought to hear. It concerns a boy brought up far from any city, in a forest where his father has tried to keep every stranger out."
+   ],
+   "reference": "5–8",
+   "people": [
+    "Dasharatha",
+    "Sumantra"
+   ]
+  },
+  {
+   "id": "rishyasringa",
+   "heading": "The boy who brought rain to Anga",
+   "paragraphs": [
+    "Vibhandaka’s son Rishyasringa has grown up with his father and the routines of their hermitage. In neighbouring Anga the rains have failed. King Romapada is told that if the young ascetic comes to his country the drought will break. No one is eager to explain the proposal to Vibhandaka.",
+    "Women of the court go into the forest. Rishyasringa welcomes them as the only kind of visitor he can imagine, other ascetics. They offer him sweets which he takes for remarkably good fruit. After they leave, the places where he used to occupy himself no longer hold his attention. When they return, he goes with them. Rain falls in Anga.",
+    "Rishyasringa marries Shanta. By the time Dasharatha travels to his friend Romapada’s court, the stranger whom it took such trouble to bring to Anga must be persuaded to leave it again. This time the invitation is made openly. The young couple travel together to Ayodhya."
+   ],
+   "reference": "9–11",
+   "people": [
+    "Rishyasringa",
+    "Vibhandaka",
+    "Shanta",
+    "Romapada",
+    "Dasharatha"
+   ]
+  },
+  {
+   "id": "payasa",
+   "heading": "How the offering is divided",
+   "paragraphs": [
+    "On the northern bank of the Sarayu, Vasishtha has work for builders, cooks, scholars and performers. Rooms have to be built before kings arrive. Food is to be given with courtesy, even when the people asking for it are of little consequence to the hosts. The horse returns after a year and the rites proceed.",
+    "While Rishyasringa prepares the offering for sons, the gods put a complaint to Brahma. Ravana had asked for protection against powerful orders of beings. In his contempt for human strength he had left men out. Vishnu agrees to be born in Dasharatha’s house. Elsewhere the gods begin to provide the companions who will one day meet him in the forest.",
+    "From the fire comes a figure carrying a covered vessel of payasa. Dasharatha gives half to Kausalya, half of what remains to Sumitra, then a share to Kaikeyi. After a moment’s thought he takes the last portion back to Sumitra. The order is worth following with the vessel in mind. Sumitra receives it twice.",
+    "Kausalya bears Rama, Kaikeyi bears Bharata and Sumitra bears Lakshmana and Shatrughna. The boys grow up in pairs. Rama will scarcely eat without Lakshmana. Shatrughna follows Bharata. When the king begins to consult his advisers about marriages, a visitor arrives with a quite different use for his eldest son."
+   ],
+   "reference": "12–18",
+   "people": [
+    "Dasharatha",
+    "Kausalya",
+    "Kaikeyi",
+    "Sumitra",
+    "Rama",
+    "Bharata"
+   ]
+  },
+  {
+   "id": "vishvamitra",
+   "heading": "A father offers his army",
+   "paragraphs": [
+    "Vishvamitra asks for ten nights of Rama’s time. At the very moment his sacrifice approaches completion, Maricha and Subahu come to defile it. Bound by the discipline of the rite, he will not spend its strength on a curse. He wants the young prince to stand guard.",
+    "Dasharatha has offered in advance to do whatever the sage asks. Now he begins bargaining. Rama is still a boy. The king will go himself with a whole army. Who are these enemies? At the mention of Ravana even that brave offer begins to come apart. Vasishtha intervenes. He recalls both the promise the king has made and the weapons Vishvamitra already commands. A man who possesses such resources has a reason for wanting the boy.",
+    "Rama and Lakshmana leave with the sage. Before they are far from home, on the bank of the Sarayu, Vishvamitra gives Rama the disciplines called Bala and Atibala. That evening the princes sleep on grass. In the morning their teacher wakes Kausalya’s son for the duties of dawn."
+   ],
+   "reference": "19–22",
+   "people": [
+    "Vishvamitra",
+    "Dasharatha",
+    "Kausalya",
+    "Rama",
+    "Lakshmana",
+    "Vasishtha"
+   ]
+  },
+  {
+   "id": "tataka",
+   "heading": "The voice in Tataka’s wood",
+   "paragraphs": [
+    "A great sound rises where the Sarayu meets the Ganga. Rama asks about it and learns the river’s history. On the farther bank another sound will carry through the trees. This time Rama makes it himself by drawing his bowstring, and the inhabitant of the wood comes to find him.",
+    "Tataka was born to the yaksha Suketu, who had prayed for a child. Her husband Sunda died and her attack on Agastya brought a curse upon her and her son Maricha. Vishvamitra wants her killed. Rama hesitates over killing a woman and at first tries to take away her power to attack. Dust rises. Stones fall. She disappears from sight. With twilight coming, the sage presses him to finish the encounter. Rama follows the sound and strikes.",
+    "The next morning Vishvamitra gives him celestial weapons. They appear before him ready for service. Rama asks a second lesson of his teacher. Having learnt how to send them out, he wants to know how to call them back."
+   ],
+   "reference": "23–28",
+   "people": [
+    "Rama",
+    "Maricha",
+    "Vishvamitra",
+    "Agastya"
+   ]
+  },
+  {
+   "id": "siddhashrama",
+   "heading": "Six nights at Siddhashrama",
+   "paragraphs": [
+    "The place they are to protect has already seen a remarkable sacrifice. Here Vishnu as Vamana asked Bali for as much land as three steps would cover. Vishvamitra tells the story before entering the silence required of the officiant. For the duration of the vow the boys must get their instructions from the other ascetics.",
+    "For five days and nights they keep watch. On the sixth the fire flares up and the air fills with noise. Rama uses a weapon that hurls Maricha out to sea alive. Subahu dies. Years later, when Ravana comes to [ask a favour of Maricha](/ramayana/aranya-kanda#maricha), the survivor will remember exactly what a boy with a bow could do.",
+    "The brothers ask what service remains. The sages are going to a sacrifice in Mithila. There is a bow there, they add, which Rama might like to see."
+   ],
+   "reference": "29–31",
+   "people": [
+    "Rama",
+    "Ravana",
+    "Maricha",
+    "Vishvamitra"
+   ]
+  },
+  {
+   "id": "stories-on-road",
+   "heading": "A hundred sisters and the river Kaushiki",
+   "paragraphs": [
+    "Beside the Shona, Rama asks who once possessed the country around them. Vishvamitra tells him of Kushanabha’s hundred daughters. Vayu offered them youth and marriage. When they refused to bypass their father in choosing a husband, the wind entered their bodies and bent them out of shape.",
+    "They went home together. Kushanabha listened as they described what had happened and praised their restraint in sparing a power they believed they could curse. At their wedding to Brahmadatta each sister recovered her former appearance as he took her hand.",
+    "Only towards the end does the storyteller disclose his own place in this family. Kushanabha’s son Gadhi was his father. His sister Satyavati has become the river Kaushiki. He loves the country beside that river, he says, and ordinarily lives there. For once the princes hear where their wandering teacher would go if he were free to go home."
+   ],
+   "reference": "32–34",
+   "people": [
+    "Rama",
+    "Vayu",
+    "Vishvamitra"
+   ]
+  },
+  {
+   "id": "sagara",
+   "heading": "The horse beneath the earth",
+   "paragraphs": [
+    "When the travellers reach the Ganga, Rama wants to know how one river can have three courses. The answer takes several generations. First come the daughters of the mountain, Ganga and Uma, and the birth of the commander Skanda. Then Vishvamitra turns to a king of Rama’s own line.",
+    "Sagara’s two queens had been offered a choice. One would have a son who continued the dynasty. The other would have sixty thousand sons. The single son, Asamanja, grew up to throw children into the Sarayu for sport. His father banished him. It was his son Anshuman whom the people loved.",
+    "When the horse of Sagara’s sacrifice vanished, the sixty thousand went looking for it. Each was allotted a stretch of earth to excavate. They broke through the ground, encountered the elephants that uphold the quarters and at last saw the horse beside Kapila. They rushed at the sage, accusing him of theft. His angry utterance reduced them to ash.",
+    "Anshuman went down after his uncles. He recovered the horse, but when he looked for water to offer the dead he found none. Garuda told him what would be required. Only the waters of Ganga could release them. The horse could go back to the sacrifice immediately. The funeral offering would have to wait."
+   ],
+   "reference": "35–41",
+   "people": [
+    "Sagara",
+    "Asamanja",
+    "Anshuman",
+    "Rama",
+    "Vishvamitra",
+    "Garuda"
+   ]
+  },
+  {
+   "id": "bhagiratha",
+   "heading": "Bhagiratha leads the river",
+   "paragraphs": [
+    "Anshuman grew old trying to bring the river down. His son Dilipa died with the work still unfinished. Bhagiratha entrusted the government to his ministers and went away to practise austerities. When Brahma finally agreed to let Ganga descend, he named a further difficulty. The earth could never bear the first impact.",
+    "Shiva agreed to receive it. Ganga, confident she could sweep even him underground, fell into his hair and found no way out. The king who had spent so long persuading her to come now had to persuade Shiva to let her go. Released in several streams, one followed Bhagiratha’s chariot.",
+    "On the way the flood swept over Jahnu’s sacrificial ground. The sage drank the river up. When the company pleaded with him he let her out through his ears, and Ganga acquired another name, Jahnavi, Jahnu’s daughter. Only after this last interruption did the water touch the ashes. Bhagiratha could stand in the river and offer water to the men for whom his great-grandfather had looked in vain."
+   ],
+   "reference": "42–44",
+   "people": [
+    "Bhagiratha",
+    "Dilipa",
+    "Anshuman"
+   ]
+  },
+  {
+   "id": "vishala",
+   "heading": "Diti’s broken vow",
+   "paragraphs": [
+    "At Vishala the story turns from the river to the rivalry of two mothers’ children. Vishvamitra tells of the churning of the ocean, the dangers that rose before the nectar and the struggle for possession of it. Diti, bereaved of sons, asks Kashyapa for a child who can kill Indra.",
+    "Her wish depends on a long observance. Indra himself comes to wait upon her, bringing fuel, water and roots. Near the end she tells him how little time is left and speaks of making peace between him and the child. Then, exhausted, she falls asleep in a posture that breaks the conditions of her vow.",
+    "Indra enters her womb and divides the foetus. When the pieces cry out he tells them not to weep. Diti wakes and pleads for them. The account connects his words with the name of the Maruts, the storm gods. The sons who were to destroy Indra will have a place beside him."
+   ],
+   "reference": "45–47",
+   "people": [
+    "Vishvamitra"
+   ]
+  },
+  {
+   "id": "ahalya",
+   "heading": "The first question Shatananda asks",
+   "paragraphs": [
+    "There is a hermitage outside Mithila, old and apparently unoccupied. Vishvamitra explains why no one can see the woman who lives there. Indra came to Ahalya in Gautama’s likeness. In this telling she recognised him. Gautama returned before Indra could get clear of the hermitage and pronounced a curse upon each of them.",
+    "For Ahalya there were years of penance, sustained by air, lying in ashes, hidden from the sight of those who came there. The familiar image of a woman turned to stone belongs to other tellings. Here the poet struggles to describe a living presence coming into view, like the brilliance of the sun seen in water.",
+    "Rama and Lakshmana touch her feet. She gives them water for theirs. The return of ordinary hospitality is the first thing we see her do. Gautama returns. Later, at Janaka’s court, the priest Shatananda learns where the visitors have been. He is Ahalya’s son. Did his mother receive Rama? Has she been reunited with his father? Only after he has his answers does he begin the long story of Rama’s teacher."
+   ],
+   "reference": "48–50",
+   "people": [
+    "Ahalya",
+    "Gautama",
+    "Shatananda",
+    "Rama",
+    "Lakshmana",
+    "Janaka"
+   ]
+  },
+  {
+   "id": "sage-history",
+   "heading": "A king tries to buy a cow",
+   "paragraphs": [
+    "Vishvamitra was still a king when he brought an army to Vasishtha’s hermitage. He tried to spare his host the expense of feeding them. The welcome he had already received was ample, he said. Vasishtha insisted, and called for Shabala. Out of the cow’s abundance came food and drink suited to every rank of the company.",
+    "Vishvamitra immediately saw what such a cow would mean to a king. He offered cattle, gold, elephants and chariots. Vasishtha refused each offer. Shabala provided the milk and ghee of his daily rites. When the king had her dragged away she broke free and came back to ask her master what she had done to deserve abandonment.",
+    "With his permission she produced warriors to meet the army. The king lost his forces and all but one of his sons. He left the survivor in charge of the kingdom and went to the mountains. There he won from Shiva the weapons with which he meant to settle the matter.",
+    "He came back and emptied his new armoury against a single staff. Vasishtha’s brahmadanda absorbed even the weapon of Brahma. The defeated king now wanted the kind of power that could stand quietly in front of everything he had learnt to fire."
+   ],
+   "reference": "51–56",
+   "people": [
+    "Vasishtha",
+    "Vishvamitra"
+   ]
+  },
+  {
+   "id": "trishanku",
+   "heading": "The king suspended head down",
+   "paragraphs": [
+    "Trishanku wanted to enter heaven in the body he already had. Vasishtha refused to conduct the sacrifice. When Trishanku approached the sage’s sons they took the second request as an insult to their father and cursed him. By morning his appearance had so changed that ministers and subjects fled from him.",
+    "Vishvamitra saw the ruined king and promised him heaven. When the gods failed to come for their shares of the offering, the sage spent his own accumulated merit to send Trishanku up. Indra ordered him down. Falling head first, the king cried out to the one man who had undertaken to see him through.",
+    "Vishvamitra ordered him to stop. There, between the two commands, Trishanku hung. The sage began making stars and seers in the southern sky and threatened to make another Indra. The gods came to negotiate. The stars could remain and the king could live among them, still inverted. Vishvamitra had kept his word. He had also spent years of austerity on another quarrel with the household of Vasishtha."
+   ],
+   "reference": "57–60",
+   "people": [
+    "Trishanku",
+    "Vasishtha",
+    "Vishvamitra"
+   ]
+  },
+  {
+   "id": "shunahshepa",
+   "heading": "The son neither parent chose",
+   "paragraphs": [
+    "At Pushkara a boy came upon Vishvamitra resting among his sons and fell into his lap. He was Shunahshepa, the sage’s sister’s son. King Ambarisha had lost his sacrificial animal. In searching for a substitute he had offered a fortune to the boy’s father, Richika.",
+    "Richika would not part with his eldest. His wife would not give up her youngest. The middle son drew the conclusion himself and went with the king. Now he asked his uncle for a way in which the king might complete his sacrifice and he himself might live long enough to practise austerities.",
+    "Vishvamitra first asked his own sons to take the boy’s place. They refused, appalled that he should sacrifice his children for someone else’s. He cursed them. Then he taught Shunahshepa two hymns. Bound at the post, the boy addressed the gods. Indra granted him life and the king obtained the fruit of the rite. The boy had found words for both halves of his request."
+   ],
+   "reference": "61–62",
+   "people": [
+    "Shunahshepa",
+    "Vishvamitra"
+   ]
+  },
+  {
+   "id": "menaka",
+   "heading": "Ten years with Menaka, a moment with Rambha",
+   "paragraphs": [
+    "When Menaka came to bathe at Pushkara, Vishvamitra asked her to stay. Ten years passed. Looking back he felt they had gone in a day and a night. Menaka stood trembling before him. He spoke gently to her and let her go. He would begin again in the north.",
+    "When Brahma called him a maharshi, Vishvamitra wanted to know whether he had mastered his senses. The answer was that there was work left to do. Indra next sent Rambha. She protested that she was afraid of the sage’s anger. Indra promised to be near her in the form of a cuckoo.",
+    "Vishvamitra heard the bird and saw through the arrangement. He cursed Rambha to remain a stone for ten thousand years. At once he saw what he had done. The first interruption had taken ten years. This one had taken only as long as it took him to speak."
+   ],
+   "reference": "63–64",
+   "people": [
+    "Menaka",
+    "Rambha",
+    "Vishvamitra"
+   ]
+  },
+  {
+   "id": "brahmarshi",
+   "heading": "The meal given away in silence",
+   "paragraphs": [
+    "Vishvamitra went east and undertook a vow of silence. At the end of a long fast he had prepared rice and was about to eat when a brahmin appeared asking for food. It was Indra again. Vishvamitra gave him the entire meal. He neither ate nor spoke.",
+    "The austerities continued until the gods appealed to Brahma. This time Brahma addressed him as brahmarshi. Vishvamitra still wanted something that the gods alone could not give him. Let Vasishtha, he asked, acknowledge him by that name. Vasishtha came and did so.",
+    "Shatananda ends his account in the court at Mithila. The two princes who have watched Vishvamitra teach them the use of weapons have now heard how long it took him to put his own down. Janaka asks his guests to rest. In the morning there will be the matter of the bow."
+   ],
+   "reference": "65",
+   "people": [
+    "Vasishtha",
+    "Janaka",
+    "Vishvamitra",
+    "Shatananda"
+   ]
+  },
+  {
+   "id": "marriage",
+   "heading": "The bow comes out of storage",
+   "paragraphs": [
+    "Janaka explains that he found Sita while ploughing ground for a sacrifice. He had made strength the price of her hand. Kings who could scarcely stir Shiva’s bow had been quite capable of besieging Mithila when he refused them. For a year the city had lived on dwindling supplies.",
+    "Men bring the iron chest on a carriage with eight wheels. Rama looks at the weapon and asks whether he may try to lift and string it. He takes it by the middle, strings it and draws. The crash as it breaks leaves most of the gathering senseless.",
+    "Janaka has his answer. Rama’s father has yet to hear the question. Messengers leave at once for Ayodhya. In [Sita’s own recollection of the day](/ramayana/ayodhya-kanda#anasuya), the interval between the breaking of the bow and Dasharatha’s consent will matter a great deal."
+   ],
+   "reference": "66–68",
+   "people": [
+    "Janaka",
+    "Dasharatha",
+    "Rama",
+    "Sita"
+   ]
+  },
+  {
+   "id": "weddings",
+   "heading": "Four brides at the fire",
+   "paragraphs": [
+    "Dasharatha travels with his sons and priests. Janaka sends for his brother Kushadhvaja. Before anyone approaches the fire, Vasishtha recites the descent of the princes of Ayodhya and Janaka traces his own line down to the two brothers now present. What sounds like a pause in the proceedings supplies the names that make the next proposal possible.",
+    "Janaka offers Sita to Rama and Urmila to Lakshmana. Vishvamitra asks about Kushadhvaja’s daughters. The two princes who stayed behind when the journey began have come to Mithila too. Mandavi will marry Bharata and Shrutakirti will marry Shatrughna.",
+    "Janaka brings Sita before Rama, calls her his companion in dharma and asks him to take her hand. Water is poured. Each of the other princes is called forward in turn. The four couples circle the fire. [Follow the two branches of the family](/ramayana/four-marriages) through the account Sita will later give Anasuya."
+   ],
+   "reference": "69–73",
+   "people": [
+    "Urmila",
+    "Kushadhvaja",
+    "Mandavi",
+    "Shrutakirti",
+    "Dasharatha",
+    "Rama"
+   ]
+  },
+  {
+   "id": "parashurama",
+   "heading": "A second Rama with a second bow",
+   "paragraphs": [
+    "On the way home birds cry overhead while deer pass on the auspicious side of the travellers. Vasishtha reads danger in one sign and reassurance in the other. Then a wind lifts the dust. Out of it comes the axe-bearing son of Jamadagni.",
+    "Parashurama has heard about the broken bow. He carries another, once Vishnu’s, and wants Dasharatha’s son to string it. The old king pleads that his sons have only just married. The two Ramas conduct the encounter almost entirely between themselves.",
+    "When the arrow is fitted there must be a target. Rama offers a choice between Parashurama’s freedom to travel and the worlds he has earned by austerity. The elder warrior must reach Mount Mahendra before night. He yields the worlds. The road clears and the party reaches Ayodhya.",
+    "In time Bharata leaves with his maternal uncle Yudhajit, taking Shatrughna with him. Rama and Sita settle into married life. The absence of those two brothers will make it possible for Dasharatha to arrange [an installation in great haste](/ramayana/ayodhya-kanda#coronation)."
+   ],
+   "reference": "74–77",
+   "people": [
+    "Parashurama",
+    "Yudhajit",
+    "Dasharatha",
+    "Rama",
+    "Bharata",
+    "Shatrughna"
+   ]
+  }
+ ],
+ "readingMap": [
+  [
+   1,
+   4,
+   "The making and singing of the epic",
+   "Valmiki’s question, Narada’s answer, the origin of poetic speech and the poem’s singers."
   ],
-  "readingMap":[
-    [1,4,"The making and singing of the epic","Valmiki’s question, Narada’s answer, the origin of poetic speech and the poem’s singers."],
-    [5,7,"The royal city","Ayodhya, Dasharatha and the administration of his kingdom."],
-    [8,18,"Sacrifice and birth","Rishyasringa, the royal sacrifices, the divine plan and the four princes."],
-    [19,31,"Rama’s first journey","Vishvamitra’s request, Tataka, instruction in weapons and the protection of the sacrifice."],
-    [32,34,"Lineages on the road","Kushanabha’s daughters, Brahmadatta and Vishvamitra’s ancestry."],
-    [35,37,"Ganga, Uma and Kartikeya","Divine relationships and origins associated with the travellers’ surroundings."],
-    [38,44,"Bhagiratha’s undertaking","Sagara’s descendants and the descent of Ganga."],
-    [45,47,"Other divine histories","The ocean’s churning, Diti and the Maruts."],
-    [48,50,"Ahalya and Mithila","The hermitage’s history and the travellers’ reception."],
-    [51,56,"Vishvamitra and Vasishta","The royal attempt to command ascetic power and its consequences."],
-    [57,60,"Trishanku","A king’s extraordinary ambition and Vishvamitra’s intervention."],
-    [61,62,"Shunahshepa","A threatened sacrificial victim seeks help."],
-    [63,65,"The sage’s discipline","Further austerities and the overcoming of desire and anger."],
-    [66,73,"The bow and four weddings","Janaka’s condition, Rama’s achievement and the royal marriages."],
-    [74,77,"Two Ramas meet","Parashurama’s challenge and the return to family life."]
+  [
+   5,
+   7,
+   "The royal city",
+   "Ayodhya, Dasharatha and the administration of his kingdom."
   ],
-  "questions":[
-    {"question":"Is Bala Kanda only about Rama’s childhood?","answer":"No. It also contains the epic’s opening frame, divine and royal genealogies, histories of rivers and sages, Vishvamitra’s transformation, and the marriages at Mithila."},
-    {"question":"How many chapters are in Bala Kanda?","answer":"The edition followed here has 77 sargas. Counts and numbering can differ between editions; use the source note when comparing references."},
-    {"question":"Does Parashurama meet Rama before or after the wedding?","answer":"In this Bala Kanda narrative, the encounter occurs on the journey after the marriages at Mithila, in sargas 74–76."}
+  [
+   8,
+   18,
+   "Sacrifice and birth",
+   "Rishyasringa, the royal sacrifices, the divine plan and the four princes."
   ],
-  "related":[["Rama Navami: the birth celebration","/festivals/rama-navami"],["Parashurama: the warrior-sage","/deities/parashurama"],["Ganga Dussehra","/festivals/ganga-dussehra"]]
+  [
+   19,
+   31,
+   "Rama’s first journey",
+   "Vishvamitra’s request, Tataka, instruction in weapons and the protection of the sacrifice."
+  ],
+  [
+   32,
+   34,
+   "Lineages on the road",
+   "Kushanabha’s daughters, Brahmadatta and Vishvamitra’s ancestry."
+  ],
+  [
+   35,
+   37,
+   "Ganga, Uma and Kartikeya",
+   "Divine relationships and origins associated with the travellers’ surroundings."
+  ],
+  [
+   38,
+   44,
+   "Bhagiratha’s undertaking",
+   "Sagara’s descendants and the descent of Ganga."
+  ],
+  [
+   45,
+   47,
+   "Other divine histories",
+   "The ocean’s churning, Diti and the Maruts."
+  ],
+  [
+   48,
+   50,
+   "Ahalya and Mithila",
+   "The hermitage’s history and the travellers’ reception."
+  ],
+  [
+   51,
+   56,
+   "Vishvamitra and Vasishta",
+   "The royal attempt to command ascetic power and its consequences."
+  ],
+  [
+   57,
+   60,
+   "Trishanku",
+   "A king’s extraordinary ambition and Vishvamitra’s intervention."
+  ],
+  [
+   61,
+   62,
+   "Shunahshepa",
+   "A threatened sacrificial victim seeks help."
+  ],
+  [
+   63,
+   65,
+   "The sage’s discipline",
+   "Further austerities and the overcoming of desire and anger."
+  ],
+  [
+   66,
+   73,
+   "The bow and four weddings",
+   "Janaka’s condition, Rama’s achievement and the royal marriages."
+  ],
+  [
+   74,
+   77,
+   "Two Ramas meet",
+   "Parashurama’s challenge and the return to family life."
+  ]
+ ],
+ "questions": [
+  {
+   "question": "Is Bala Kanda only about Rama’s childhood?",
+   "answer": "No. It also contains the epic’s opening frame, divine and royal genealogies, histories of rivers and sages, Vishvamitra’s transformation, and the marriages at Mithila."
+  },
+  {
+   "question": "How many chapters are in Bala Kanda?",
+   "answer": "The edition followed here has 77 sargas. Counts and numbering can differ between editions; use the source note when comparing references."
+  },
+  {
+   "question": "Does Parashurama meet Rama before or after the wedding?",
+   "answer": "In this Bala Kanda narrative, the encounter occurs on the journey after the marriages at Mithila, in sargas 74–76."
+  }
+ ],
+ "related": [
+  [
+   "Rama Navami: the birth celebration",
+   "/festivals/rama-navami"
+  ],
+  [
+   "Parashurama: the warrior-sage",
+   "/deities/parashurama"
+  ],
+  [
+   "Ganga Dussehra",
+   "/festivals/ganga-dussehra"
+  ]
+ ]
 }

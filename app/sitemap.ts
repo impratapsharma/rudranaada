@@ -53,13 +53,13 @@ export default function sitemap():MetadataRoute.Sitemap{
     ...staticRoutes.map(route=>({
       url:site.url+route.path,
       changeFrequency:route.frequency,
-      ...(route.path==='/mahabharata/educators'?{lastModified:new Date('2026-12-30')}:route.path.startsWith('/ramayana')?{lastModified:new Date('2026-12-30')}:route.path===characterPath?{lastModified:new Date(charactersUpdatedAt)}:route.path===parvaDirectoryPath?{lastModified:new Date(parvasUpdatedAt)}:{}),
+      ...(route.path==='/mahabharata/educators'?{lastModified:new Date('2026-12-30')}:route.path.startsWith('/ramayana')?{lastModified:new Date('2026-12-31')}:route.path===characterPath?{lastModified:new Date(charactersUpdatedAt)}:route.path===parvaDirectoryPath?{lastModified:new Date(parvasUpdatedAt)}:{}),
       priority:route.priority
     })),
     ...parvaGuides.map(guide=>({url:site.url+parvaDirectoryPath+'/'+guide.slug,lastModified:new Date(parvaDate(guide)),changeFrequency:'monthly' as const,priority:0.9})),
     ...kandaGuides.map(guide=>({
       url:site.url+'/ramayana/'+guide.slug,
-      lastModified:new Date('2026-12-30'),
+      lastModified:new Date('2026-12-31'),
       changeFrequency:'monthly' as const,
       priority:0.82
     })),

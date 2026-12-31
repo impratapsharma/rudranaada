@@ -1,21 +1,669 @@
 {
- "slug":"yuddha-kanda","number":6,"name":"Yuddha Kanda","sanskrit":"युद्धकाण्ड","title":"Yuddha Kanda: The War in Lanka and Rama’s Return to Ayodhya","description":"Follow Yuddha Kanda through Vibhishana’s refuge, the bridge, the war, Ravana’s death, Sita’s fire ordeal and Rama’s coronation, with chapter references.",
- "dek":"Rama’s army has reached the sea. Before the vanaras can cross to Lanka, Ravana’s brother Vibhishana arrives seeking refuge.",
- "summary":"Yuddha Kanda tells of the march to Lanka, Vibhishana’s refuge, the building of the bridge and the war against Ravana. After Ravana’s death it narrates Sita’s fire ordeal, the journey home, the reunion with Bharata and Rama’s coronation.",
- "chapterCount":128,"sourceKey":"yuddha","editionNote":"Some traditions call this book Lanka Kanda. Sarga numbers follow K. M. K. Murthy’s Yuddha Kanda.",
- "sections":[
-  {"id":"preparation","heading":"The news of Sita becomes a plan of action","reference":"1–8","paragraphs":["Rama honours Hanuman for accomplishing what seemed almost impossible. His report gives the allies information about Lanka, its defences and Sita’s condition. Yet Rama now has to solve a problem larger than the messenger’s crossing: an army must reach the island and remain capable of fighting there.","Sugriva encourages him, and the forces march toward the ocean. On the other side, Ravana consults his ministers. Praise and assurances of strength fill the court. The contrast between useful advice and flattering speech will become one of the book’s recurring political concerns."]},
-  {"id":"vibhishana","heading":"Vibhishana leaves his brother and asks for refuge","reference":"9–20","paragraphs":["Vibhishana repeatedly urges Ravana to return Sita. He describes the danger of continuing in an action that has already brought disaster closer. Ravana treats the unwelcome advice as hostility, and the disagreement ends in Vibhishana’s departure.","At Rama’s camp, his arrival prompts debate. Sugriva and others consider the risk of accepting someone from the enemy’s household. Hanuman weighs his words and conduct. Rama decides to offer protection, making refuge a matter of principle as well as military advantage.","The episode does not erase the need for judgment. It stages the risk openly before Rama makes his commitment. Vibhishana subsequently contributes knowledge of Lanka and its warriors, but that usefulness is not the only reason given for receiving him."]},
-  {"id":"bridge","heading":"The ocean and Nala’s bridge","reference":"21–22","paragraphs":["Rama seeks a passage across the ocean. When waiting brings no response, anger and the threatened use of force change the encounter. The ocean’s personified deity appears and explains how a crossing can be made without simply abolishing the nature of the sea.","Nala’s skill becomes central to building the bridge. The vanara forces bring materials and carry out the work. The account combines divine encounter with organized labour; it does not make the entire crossing the result of one hero’s solitary act.","The familiar story of every stone floating because Rama’s name is written on it should not replace the bridge-building passage in this edition. Likewise, the poem’s account and modern claims about identifying or dating physical formations are different kinds of claim."]},
-  {"id":"before-battle","heading":"Scouts, deception and a final embassy","reference":"23–41","paragraphs":["The allies reach Lanka and assess the opposing forces. Spies move between the camps, descriptions establish the scale of the armies, and Ravana receives warnings he does not want to accept. Malyavan also counsels a different course.","Sita is subjected to the deception of an apparent severed head of Rama. Sarama helps restore her confidence. This is part of the war even though it does not take place between armies: misinformation is used against a captive to break her resistance.","After surveying Lanka from Suvela, Rama sends Angada as an envoy. Returning Sita remains the demand. The approach to battle contains opportunities to avoid what follows, making Ravana’s continued refusal part of the explanation for the destruction."]},
-  {"id":"early-war","heading":"The first reversals of the war","reference":"42–59","paragraphs":["The fighting opens in multiple duels and assaults. Indrajit uses concealment and extraordinary weapons against Rama and Lakshmana. Their apparent defeat brings fear to the allies and anguish to Sita, who is shown the fallen brothers. Trijata offers a different reading of what she sees.","Garuda’s arrival releases the brothers from the serpent weapon’s bonds. Further commanders enter the battle, including Dhumraksha, Vajradamshtra, Akampana and Prahasta. Their deaths do not immediately end Lanka’s resistance.","Ravana himself fights. The sequence of danger, recovery and renewed combat prevents the war from becoming a simple straight line toward a predetermined victory. The allies repeatedly need rescue, information, treatment and encouragement."]},
-  {"id":"kumbhakarna","heading":"Kumbhakarna knows the error and still fights","reference":"60–72","paragraphs":["Ravana orders Kumbhakarna to be awakened. The sleeping warrior’s size and appetite make his arrival spectacular, but the conversation with his brother gives him more than a monstrous body. He can recognize the flawed decision that has brought the kingdom to this point.","Kumbhakarna nevertheless chooses to fight for Ravana. His intervention terrifies and scatters the vanaras before Rama kills him. Loyalty here does not necessarily coincide with approval of the cause being served.","Further warriors fall, including Narantaka, Trishiras and Atikaya. Ravana’s grief grows, yet loss does not lead him to release Sita. The deaths of those closest to him instead pull him further into the war."]},
-  {"id":"indrajit","heading":"Healing, illusion and the death of Indrajit","reference":"73–94","paragraphs":["Another devastating attack leaves the allied forces in need of help. Hanuman’s journey for medicinal herbs answers a crisis of survival. The mountain episode belongs to Yuddha Kanda, not to the earlier search for Sita in Sundara Kanda.","Indrajit creates an illusory Sita and appears to kill her, spreading despair among those who witness it. Vibhishana explains the deception and the importance of interrupting Indrajit’s ritual preparations. Lakshmana goes with support to confront him.","The combat ends in Indrajit’s death. Lanka’s grief is not confined to Ravana; women lament their dead, and the narrative lets the cost of the war be heard from the other side. A complete account should retain these voices alongside the victories of Rama’s allies."]},
-  {"id":"ravana","heading":"The final confrontation with Ravana","reference":"95–112","paragraphs":["The final phase includes further commanders’ deaths, another grave injury to Lakshmana and another mission for healing herbs. The story should not collapse all wounds and all healing episodes into a single scene. Different crises call Hanuman into action at different points.","Rama and Ravana meet in a sustained contest. Matali serves as Rama’s charioteer. In the edition followed here, Agastya’s instruction includes the Aditya Hridaya hymn in sarga 105. Rama eventually kills Ravana in sarga 108.","Victory is followed by funeral responsibility. Rama directs that Ravana receive the rites due to the dead, while Mandodari and the other women lament. Vibhishana is installed. The defeated king’s conduct has been condemned, but his body is not left outside the obligations that death places on the living."]},
-  {"id":"sita-fire","heading":"Sita’s fire ordeal must not disappear from the reunion","reference":"113–120","paragraphs":["Hanuman carries news of victory to Sita. When he proposes punishing her guards, she argues against retaliation. Her response introduces restraint at the very moment when the victors possess the power to inflict it.","The meeting with Rama is then painful rather than immediately celebratory. His public words question her position after captivity. Sita protests and asks for a fire to be prepared. She enters it, and Agni returns her unharmed while affirming her fidelity.","Rama subsequently explains his conduct in terms of public recognition of her purity. Readers and traditions have debated this explanation and the ordeal itself. The narrative, Sita’s protest and Rama’s stated reason should all remain visible. A devotional reading need not pretend the scene is emotionally uncomplicated.","The gods appear, Rama’s divine identity is addressed, Dasharatha is encountered and the fallen allies receive restoration. These events bring the war toward closure without making the suffering that preceded them unreal."]},
-  {"id":"homecoming","heading":"The journey home completes Bharata’s waiting","reference":"121–128","paragraphs":["Rama, Sita, Lakshmana and their companions travel in the Pushpaka. Rama points out places connected with their journey, turning the return into a recollection of what exile has cost and made possible. A landscape once crossed in uncertainty is revisited with the story now known.","Hanuman goes ahead to Bharata. His message closes the long suspense of the brother who has governed in Rama’s name. Bharata prepares the welcome and returns the responsibility he has held. The coronation restores Rama to Ayodhya after the fourteen-year exile.","Later traditions connect Rama’s victory with [Dussehra](/festivals/dussehra) and his homecoming with [Diwali](/festivals/diwali). Those festival associations deserve their own explanation; the narrative of the return is not itself a modern festival calendar.","For RudraNāda’s artistic response to the epic, listen to [Ramayana: Orchestral Journey](/music/ramayana-orchestral). For what the received seven-book text narrates after the coronation, continue to [Uttara Kanda](/ramayana/uttara-kanda)."]}
+ "slug": "yuddha-kanda",
+ "number": 6,
+ "name": "Yuddha Kanda",
+ "sanskrit": "युद्धकाण्ड",
+ "title": "Yuddha Kanda: The War in Lanka and Rama’s Return to Ayodhya",
+ "description": "Follow Yuddha Kanda through Vibhishana’s refuge, the bridge, the war, Ravana’s death, Sita’s fire ordeal and Rama’s coronation, with chapter references.",
+ "dek": "Rama’s army has reached the sea. Before the vanaras can cross to Lanka, Ravana’s brother Vibhishana arrives seeking refuge.",
+ "summary": "Yuddha Kanda tells of the march to Lanka, Vibhishana’s refuge, the building of the bridge and the war against Ravana. After Ravana’s death it narrates Sita’s fire ordeal, the journey home, the reunion with Bharata and Rama’s coronation.",
+ "chapterCount": 128,
+ "sourceKey": "yuddha",
+ "editionNote": "Some traditions call this book Lanka Kanda. Sarga numbers follow K. M. K. Murthy’s Yuddha Kanda.",
+ "sections": [
+  {
+   "id": "preparation",
+   "heading": "A reward Rama can give",
+   "paragraphs": [
+    "Rama tries to put a value on Hanuman’s service. A messenger may carry out exactly the charge laid upon him. The very best sees what more his master needs and accomplishes that too. Hanuman has found Sita, spoken to her, assessed Lanka and returned with knowledge that has saved the lives of everyone waiting for him. In exile Rama has nothing to give him. He takes him in his arms.",
+    "Then comes the question that troubled Sita. How will an army cross the ocean? Sugriva asks Rama to give them a bridge and leave the fighting to him. Hanuman describes four gates, the moats, the engines on the walls, the causeways that can be raised and the damage he has already done.",
+    "Nila goes ahead to look for a route with water and fruit and to see that neither has been poisoned. Rama travels on Hanuman’s shoulders, Lakshmana on Angada’s. At the coast the movement stops. Hearing the sea at evening, Rama thinks that at least he and Sita sleep on the same earth. The wind that touches her can come here and touch him."
+   ],
+   "reference": "1–5",
+   "people": [
+    "Nila",
+    "Rama",
+    "Lakshmana",
+    "Sita",
+    "Sugriva",
+    "Angada"
+   ]
+  },
+  {
+   "id": "council",
+   "heading": "What one vanara has done",
+   "paragraphs": [
+    "In Lanka Ravana asks his council how a single vanara could have done so much damage. He begins with a careful account of what makes good counsel. The commanders answer by naming the enemies their king has defeated, the kingdoms he has entered and the feats each of them is prepared to perform alone. One offers to approach the enemy disguised as an ally sent by Bharata.",
+    "Vibhishana asks a question that changes the subject. What injury had Rama done to Ravana before the abduction? Khara attacked and was killed in battle. A man can hardly be blamed for defending his life. Give Sita back before the army arrives.",
+    "Next morning he tries again in private. There are snakes near the fires, ants in the offerings, cows with little milk and elephants from which the signs of vigour have disappeared. Ask the other ministers, he says. They have seen these things too. They may be afraid to tell you."
+   ],
+   "reference": "6–10",
+   "people": [
+    "Rama",
+    "Bharata",
+    "Sita",
+    "Ravana",
+    "Vibhishana",
+    "Khara"
+   ]
+  },
+  {
+   "id": "vibhishana",
+   "heading": "The dinner that should have come first",
+   "paragraphs": [
+    "The council assembles again. Kumbhakarna, lately awake, hears what his brother has done. He compares a king who acts first and consults afterwards to a man who sets about a piece of work from the wrong end. Yet he offers to go out and kill Rama. Ravana can count on his assistance without ever having accepted his advice.",
+    "Mahaparshva suggests that Ravana simply use force against Sita. Ravana tells him of an assault he once committed on Punjikasthala and the curse of Brahma that followed it. The boastful king has a very particular reason to fear the consequences of another assault.",
+    "Vibhishana describes Sita in the palace as a serpent coiled about the king. Indrajit mocks his uncle’s timidity. Ravana says he could live beside an open enemy more easily than a kinsman who envies his good fortune. Vibhishana rises into the air with four companions. Before going he gives the brother who has just insulted him one last warning. Men willing to say pleasant things are easy to find. Who will speak an unwelcome truth, and who will listen?"
+   ],
+   "reference": "11–16",
+   "people": [
+    "Rama",
+    "Sita",
+    "Ravana",
+    "Indrajit",
+    "Kumbhakarna",
+    "Vibhishana"
+   ]
+  },
+  {
+   "id": "refuge",
+   "heading": "A decision made while the visitor waits",
+   "paragraphs": [
+    "Sugriva looks up to see five armed rakshasas above the camp. The leader announces his name, his relationship to Ravana and the advice he has given. Sugriva urges his men to be ready with rocks and trees. The strangers may be here to divide them from within.",
+    "Rama asks his companions separately what they think. Angada would weigh the good and bad in the visitor. Jambavan distrusts the time and place of his arrival. Others propose questioning him through an intermediary. Hanuman asks how a stranger could be put to the test without first being given work and how much an intelligent man would reveal to an obvious questioner. A man who sees Ravana’s folly and Rama’s strength has good reason to come now.",
+    "Sugriva returns to the risk. A man who leaves one brother in trouble could leave anyone. Rama knows that all brothers are not like Bharata. He also makes a promise that settles what to do before they can settle the visitor’s motives. Let him come, even if it should be Ravana himself.",
+    "Vibhishana descends, names the principal fighters in Lanka and hears Rama pledge him the kingdom. Lakshmana brings seawater for his consecration. The first counsel of the new king is to approach the ocean itself. Meanwhile Ravana’s messenger Shuka tries in vain to persuade Sugriva to withdraw."
+   ],
+   "reference": "17–20",
+   "people": [
+    "Vibhishana",
+    "Rama",
+    "Bharata",
+    "Lakshmana",
+    "Sugriva",
+    "Angada"
+   ]
+  },
+  {
+   "id": "bridge",
+   "heading": "The sea cannot cease to be deep",
+   "paragraphs": [
+    "Rama spreads kusha grass at the water’s edge and lies down with his arm for a pillow. For three nights he waits. At the end of them he calls for his bow. The arrows trouble the waters down to their depths. Lakshmana catches the bow and tries to calm him. Rama prepares a weapon that will leave dry ground for the crossing.",
+    "The ocean rises, surrounded by rivers. Earth, air, fire and water have their own properties. The sea cannot simply make itself shallow for an army. It can, however, hold a crossing steady. In the ranks is Nala, son of Vishvakarma. There is also the question of where the arrow already fitted to the bow will go. The sea directs it away from the crossing towards the country of Drumakulya.",
+    "Nala says his father gave him the skill to do this work. No one had asked him and he had been unwilling to boast. Now vanaras bring whole trees and pieces of mountain. Some stretch measuring cords. Others carry poles. The lengths credited to the five days are fourteen, twenty, twenty-one, twenty-two and twenty-three yojanas. The poem gives the finished bridge a length of a hundred and a width of ten.",
+    "The army pours over it. Some take to the air, others go along the sides. The sea which a few days ago made the noise of the whole camp seem small is now almost drowned out by the sound of the crossing."
+   ],
+   "reference": "21–22",
+   "people": [
+    "Nala",
+    "Rama",
+    "Lakshmana"
+   ]
+  },
+  {
+   "id": "before-battle",
+   "heading": "Ravana asks for a lesson in faces",
+   "paragraphs": [
+    "From the farther shore the allies form up. Shuka returns with the answer to Ravana’s attempt to separate the two friends. More spies go out in vanara form. Vibhishana recognises Shuka and Sarana among the troops and brings them to Rama.",
+    "Have they seen everything they came to see? If anything remains, Rama offers to have Vibhishana show them. They can tell their master that tomorrow he will see what strength he relied on when he carried off Sita. The men return alive and recommend that Ravana restore her.",
+    "From a height the king asks them to identify the chiefs below. One after another the animal shapes on the plain acquire names, countries, companions and histories. Ravana listens until he can no longer endure what sounds like praise of the enemy. He dismisses the very men he commissioned to tell him what they saw."
+   ],
+   "reference": "23–30",
+   "people": [
+    "Shuka",
+    "Sarana",
+    "Rama",
+    "Sita",
+    "Ravana",
+    "Vibhishana"
+   ]
+  },
+  {
+   "id": "sarama",
+   "heading": "Sita is shown a head and a bow",
+   "paragraphs": [
+    "Ravana has Vidyujjihva produce a likeness of Rama’s head and bow. In the grove he tells Sita that a surprise attack on the sleeping camp has ended the expedition. She recognises the hair, the features and the weapon. She thinks of Kausalya waiting for the return of her son and asks to be killed beside her husband.",
+    "A summons from the commanders interrupts the performance. Once Ravana leaves, the head and bow vanish. Sarama comes to Sita. She has heard what passed and knows that Rama is alive. Listen to the drums. Those are the sounds of a city preparing to defend itself.",
+    "Sarama offers to go unseen to Rama. Sita has another use for a friend who can come and go. Find out what Ravana means to do. The answer is that even the entreaties of his own family have failed. In council the elder Malyavan urges peace with an enemy whose strength is at least their equal. Ravana accuses him of taking the other side."
+   ],
+   "reference": "31–36",
+   "people": [
+    "Sarama",
+    "Malyavan",
+    "Kausalya",
+    "Rama",
+    "Sita",
+    "Ravana"
+   ]
+  },
+  {
+   "id": "suvela",
+   "heading": "The king who leaves his post",
+   "paragraphs": [
+    "Vibhishana’s scouts report the distribution of the defenders. Prahasta holds the east, Mahaparshva and Mahodara the south, Indrajit the west and Ravana the north. Nila, Angada and Hanuman receive their assignments. Rama and Lakshmana will face Ravana. The vanaras are to retain their own forms so that the small number of allies fighting in human shape can be recognised.",
+    "From Suvela the companions look down at gardens and the high buildings of a beautiful city. Sugriva sees Ravana on a roof. Before anyone can stop him he is across the intervening space, knocking the crown from the head of the man who took his friend’s wife. They wrestle until Sugriva anticipates the use of magic and springs away.",
+    "Rama embraces him and rebukes him. What would victory or the recovery of Sita be worth if Sugriva had died? He sends Angada with a final demand. Ravana orders him seized. The son of Vali rises with his captors clinging to him, shakes them off and breaks the roof under his feet as he leaves."
+   ],
+   "reference": "37–41",
+   "people": [
+    "Rama",
+    "Lakshmana",
+    "Sita",
+    "Vali",
+    "Sugriva",
+    "Angada"
+   ]
+  },
+  {
+   "id": "early-war",
+   "heading": "A victory no one can see clearly",
+   "paragraphs": [
+    "The first fighting is a confusion of individual encounters. Trees meet chariots, rocks fall among horses and fighters call out their names. As night falls men have to ask one another which side they are on. Angada wrecks Indrajit’s chariot. The prince disappears from view.",
+    "Arrows come from a place the brothers cannot see. They become the coils of serpents around Rama and Lakshmana. Searchers sent up into the air can find no archer. The two princes fall together. Indrajit names the enemies he claims to have killed and goes home to his father.",
+    "Sugriva stands beside the fallen men in tears. Vibhishana washes his eyes, tells him to master his fear and begins restoring order. Inside Lanka Ravana receives his son with delight. He wants a particular witness to see the bodies before the night is over."
+   ],
+   "reference": "42–46",
+   "people": [
+    "Rama",
+    "Lakshmana",
+    "Sugriva",
+    "Angada",
+    "Ravana",
+    "Indrajit"
+   ]
+  },
+  {
+   "id": "garuda",
+   "heading": "Trijata looks at the living",
+   "paragraphs": [
+    "Sita is taken up in Pushpaka. This time she sees the actual bodies of the brothers. She remembers the women who read the marks on her hands and feet and told her she would live to see a royal consecration. How could everyone who examined those signs have been wrong?",
+    "Trijata asks her to look at the army. The men are anxious but they are holding their positions and guarding their commanders. An army whose leaders had died would look quite different. The brothers’ faces have kept their colour. She gives Sita her word that they are alive.",
+    "Rama regains consciousness and sees Lakshmana beside him. He can imagine another expedition, even another wife, but where could he find another brother? He tells Sugriva to take the vanaras home. Then a wind flattens trees and drives the waters into commotion. Garuda arrives. The serpents flee. At the touch of his wings the wounds close and strength returns. Ravana hears the cheering and sends to find out what it means."
+   ],
+   "reference": "47–50",
+   "people": [
+    "Garuda",
+    "Rama",
+    "Lakshmana",
+    "Sita",
+    "Sugriva",
+    "Ravana"
+   ]
+  },
+  {
+   "id": "commanders",
+   "heading": "Four departures from the gates",
+   "paragraphs": [
+    "Dhumraksha comes out on the side held by Hanuman. Hanuman smashes his chariot with a rock and ends the encounter with a mountain peak. News goes back to the palace. Vajradamshtra is sent against Angada. After a struggle in which the vanaras give ground, the young prince meets him with a sword.",
+    "Akampana’s arrows keep the attackers at a distance until Hanuman advances under fire with an uprooted tree. When the survivors bring back the news, Ravana goes round the defences himself. The next man he calls is Prahasta, commander of his forces.",
+    "Prahasta reminds the king that the choice between giving up Sita and going to war was discussed long ago. He is ready to give his life for the man who has honoured him. His duel with Nila ends after the horses are down and the bow is broken. Prahasta strikes with a pestle. Nila answers with a rock. The way back through the gate fills with men running from the death of their commander."
+   ],
+   "reference": "51–58",
+   "people": [
+    "Prahasta",
+    "Sita",
+    "Angada",
+    "Hanuman",
+    "Nila",
+    "Ravana"
+   ]
+  },
+  {
+   "id": "first-duel",
+   "heading": "Rama sends Ravana home",
+   "paragraphs": [
+    "Ravana comes out himself. Vibhishana names the warriors around him for Rama. Sugriva falls wounded. Hanuman and Ravana exchange blows. Nila makes himself a tiny moving target on the king’s chariot. Lakshmana takes the field and is struck down by a spear.",
+    "Ravana tries to carry him away. The man who boasted of moving mountains cannot lift the fallen prince. Hanuman strikes Ravana and carries Lakshmana back with ease. The poet makes the difference depend on the affection between the bearer and the man he carries.",
+    "Rama accepts Hanuman’s shoulders as a place from which to fight. He cuts down the horses, flag and equipment of Ravana’s car, breaks the bow and strikes away the crown. The king stands exhausted. Go back into Lanka, Rama tells him. Rest, get another chariot and come again. The king who returns on foot has to think about the human beings he left out of his request for invulnerability."
+   ],
+   "reference": "59",
+   "people": [
+    "Rama",
+    "Lakshmana",
+    "Sugriva",
+    "Hanuman",
+    "Nila",
+    "Ravana"
+   ]
+  },
+  {
+   "id": "kumbhakarna",
+   "heading": "Breakfast before the briefing",
+   "paragraphs": [
+    "The problem of waking Kumbhakarna occupies an entire company. They heap up meat, bring jars of drink, blow conches, shout, beat drums and drive elephants over him. His breath sends them reeling. At last he stirs, yawns and reaches for the provisions.",
+    "Once fed, he asks why he has been awakened so soon. Have the gods attacked? The messengers explain that the danger comes from men and vanaras. He would like to go straight out and deal with them. The ministers want him to see his brother first.",
+    "Ravana tells him how far the war has gone. Kumbhakarna reminds him of the earlier council. There was a time when advice might have saved him. Ravana asks what use there is in telling a drowning man how he fell in. If there is any affection left between them, this is the time to show it.",
+    "Mahodara proposes a deception. They could return wounded, announce Rama’s death and let Sita hear the celebration. Kumbhakarna has had enough of such counsel. He arms himself. On the other side of the walls, the sight of his enormous head sends the vanaras running."
+   ],
+   "reference": "60–65",
+   "people": [
+    "Kumbhakarna",
+    "Rama",
+    "Sita",
+    "Ravana"
+   ]
+  },
+  {
+   "id": "giant",
+   "heading": "Sugriva wakes in the enemy’s arms",
+   "paragraphs": [
+    "Angada calls the fugitives back by name. The rocks they throw break against Kumbhakarna. Hanuman intercepts a spear meant for Sugriva, but the giant strikes the king unconscious and carries him towards Lanka. Hanuman considers going after them. He knows what Sugriva can do if given a chance to recover.",
+    "From the houses above, people shower the victor with scented water and flowers. The cool drops revive his captive. Sugriva tears at Kumbhakarna’s ears and nose, is flung down and springs back over the wall. The triumphal entry has restored the opposing army’s king.",
+    "Kumbhakarna returns to the battle. Rama cuts away the arms that reach for him and the legs that carry the huge body forward. Even then the open mouth comes towards him. The head falls into Lanka and the body into the sea. When Ravana hears, he remembers the brother on whose strength he had relied and the brother whose advice he threw away."
+   ],
+   "reference": "66–68",
+   "people": [
+    "Rama",
+    "Sugriva",
+    "Angada",
+    "Hanuman",
+    "Ravana",
+    "Kumbhakarna"
+   ]
+  },
+  {
+   "id": "sons",
+   "heading": "The next generation goes out",
+   "paragraphs": [
+    "The princes who comfort Ravana offer to avenge their uncle. Narantaka rides through the vanaras with a lance. Angada stands in his path empty-handed and invites him to strike his chest. The weapon shatters. The two meet with their fists and Narantaka falls.",
+    "In the encounters that follow, Hanuman kills Devantaka and Trishiras. Nila brings down Mahodara in this sequence. The account later names a combatant called Mahodara again in Sugriva’s fighting. The repeated name is easier to follow if the two passages are kept distinct.",
+    "Atikaya towers over his chariot. He wants an opponent worthy of his arrows and at first dismisses Lakshmana as a child. Ordinary shafts glance off his armour. Vayu tells Lakshmana where the armour came from and which weapon can pass it. The weapon of Brahma ends the duel. In the palace Ravana begins looking for an explanation for the survival of the two men his sons have tried to kill."
+   ],
+   "reference": "69–72",
+   "people": [
+    "Atikaya",
+    "Lakshmana",
+    "Sugriva",
+    "Angada",
+    "Hanuman",
+    "Vayu"
+   ]
+  },
+  {
+   "id": "indrajit",
+   "heading": "The question Jambavan asks in the dark",
+   "paragraphs": [
+    "After a rite at the fire Indrajit goes out again. Unseen, he covers the field with arrows charged with the power of Brahma. Rama recognises the weapon and tells Lakshmana they must submit to it. When the princes fall silent Indrajit returns to the city. Night comes down on an army of wounded men.",
+    "With torches Hanuman and Vibhishana go from one body to another. They find Jambavan unable to open his eyes. He recognises Vibhishana by his voice and asks whether Hanuman is alive. Why ask first about Hanuman, Vibhishana wonders, when even the princes and Sugriva are down? Because if Hanuman lives, Jambavan says, the army can live. Without him even the survivors are lost.",
+    "Hanuman takes his feet. The elder describes the mountain of herbs between Himalayan peaks and names four medicines for reviving, drawing out weapons, restoring colour and joining wounds. The plants hide themselves from the stranger. Furious at the delay, Hanuman tears up the summit and carries it back. The fragrance revives the fallen. He returns the mountain to its place. It will be needed again."
+   ],
+   "reference": "73–74",
+   "people": [
+    "Rama",
+    "Lakshmana",
+    "Sugriva",
+    "Hanuman",
+    "Jambavan",
+    "Indrajit"
+   ]
+  },
+  {
+   "id": "second-fire",
+   "heading": "The fathers’ quarrels return",
+   "paragraphs": [
+    "At Sugriva’s command the vanaras enter Lanka with torches. The city that burned once during a messenger’s escape burns again during a coordinated assault. People looking out from the walls can see the light reflected on the sea.",
+    "Kumbha and Nikumbha, sons of Kumbhakarna, come out. Sugriva acknowledges the skill of Kumbha before they close and wrestle. Thrown into the sea, Kumbha comes back to fight and dies under Sugriva’s blow. Nikumbha seizes Hanuman and tries to carry him away. Hanuman breaks free and kills him.",
+    "Makaraksha has been waiting since the destruction of Janasthana for a chance to meet the man who killed his father Khara. He challenges Rama to choose the weapons. The old fight at the forest hut has found its way to an island across the sea. Rama destroys the spear hurled at him and kills Makaraksha with a fiery arrow."
+   ],
+   "reference": "75–79",
+   "people": [
+    "Kumbha",
+    "Nikumbha",
+    "Makaraksha",
+    "Rama",
+    "Sugriva",
+    "Hanuman"
+   ]
+  },
+  {
+   "id": "illusion",
+   "heading": "Indrajit gives Hanuman something to report",
+   "paragraphs": [
+    "Indrajit takes an image of Sita into his chariot. He makes sure Hanuman can see the woman’s single braid, the dirt on her clothing and her emaciated face. The witness who once used precisely these details to establish Sita’s identity now sees what looks like her death.",
+    "Hanuman withdraws his forces. What purpose remains in fighting if the person for whom they came is dead? He goes to tell Rama. At the news Rama falls. Lakshmana, holding him, questions what protection righteousness has ever afforded his brother when a man like Ravana can prosper.",
+    "Vibhishana rejects the report. He has sat in too many councils listening to Ravana refuse to give Sita up. He knows what his nephew stands to gain from a pause in the fighting. At Nikumbhila there is a rite which must be interrupted before Indrajit can finish it. The army must move immediately."
+   ],
+   "reference": "80–84",
+   "people": [
+    "Rama",
+    "Lakshmana",
+    "Sita",
+    "Hanuman",
+    "Ravana",
+    "Indrajit"
+   ]
+  },
+  {
+   "id": "nikumbhila",
+   "heading": "An uncle and a nephew at Nikumbhila",
+   "paragraphs": [
+    "Rama sends Lakshmana with Vibhishana, Hanuman and a force of vanaras. They attack the troops protecting the rite. Indrajit has to come out. Vibhishana points out a great tree associated with the prince’s preparations for battle. The place where he made himself invisible has become a place where he can be found.",
+    "Seeing his uncle, Indrajit asks how a man born in Lanka can guide its enemies against his own family. One’s own people, even with their faults, are preferable to outsiders. Vibhishana answers with the offences he could no longer live beside. Their dispute gives words to the choice Kumbhakarna made in the opposite direction.",
+    "Lakshmana and Indrajit break one another’s armour. Vanaras fall on the chariot horses. Indrajit manages to slip away and return in a fresh car. At last Lakshmana fits the weapon of Indra. If Rama is righteous, true to his word and unequalled in courage, he asks, let this arrow kill Ravana’s son. The head falls. The long expectation of another unseen attack ends.",
+    "Lakshmana leans on his companions to get back. Rama takes him on his lap and asks Sushena to attend to the wounds. The healer has work to do among the vanaras too."
+   ],
+   "reference": "85–91",
+   "people": [
+    "Indrajit",
+    "Rama",
+    "Lakshmana",
+    "Hanuman",
+    "Ravana",
+    "Kumbhakarna"
+   ]
+  },
+  {
+   "id": "women",
+   "heading": "News reaches the inner rooms",
+   "paragraphs": [
+    "Ravana takes up a sword and goes towards the Ashoka grove. The woman his son pretended to kill is now in danger of dying at his own hands. Sita sees him coming and wonders whether the brothers have been killed. Suparshva intercepts him. Let him take his anger into battle against Rama.",
+    "The forces sent out against Rama suffer terrible losses. In the city the women begin to name the fathers, sons and husbands who will not return. They go back over the report of a woman in the forest, Shurpanakha’s visit to the brothers and their own king’s refusal to heed Vibhishana.",
+    "In the earlier councils the dead were the prospective cost of a decision. The women can identify the houses to which each of those costs has come."
+   ],
+   "reference": "92–94",
+   "people": [
+    "Rama",
+    "Sita",
+    "Ravana",
+    "Vibhishana",
+    "Shurpanakha",
+    "Suparshva"
+   ]
+  },
+  {
+   "id": "spear",
+   "heading": "The second journey for medicine",
+   "paragraphs": [
+    "Ravana comes out again. Sugriva meets Virupaksha and Mahodara. Angada kills Mahaparshva. As the fighting closes round the king, Vibhishana strikes down the horses of his brother’s chariot. Ravana aims a weapon at him. Lakshmana saves him and draws the next attack upon himself.",
+    "The spear goes deep into Lakshmana’s chest. Rama has to draw it out under fire. He looks at his brother and finds he has no interest left in the prospect of victory. How can he stand before Sumitra without the son she placed in his care?",
+    "Sushena points out what Rama in his grief has missed. Lakshmana’s features have not changed. There is life in him. He sends Hanuman back to the mountain. Again the peak comes south because the messenger cannot distinguish the required herbs. Sushena administers the medicine and Lakshmana rises. Almost at once he reminds Rama of the promise to make Vibhishana king."
+   ],
+   "reference": "95–101",
+   "people": [
+    "Sushena",
+    "Sumitra",
+    "Rama",
+    "Lakshmana",
+    "Sugriva",
+    "Angada"
+   ]
+  },
+  {
+   "id": "ravana",
+   "heading": "Two charioteers and a weary archer",
+   "paragraphs": [
+    "Indra sees Rama fighting from the ground against a man in a chariot. He sends Matali down with his own car, armour and weapons. The two archers exchange volleys until Ravana’s driver, seeing the condition of his master and horses, takes him out of range.",
+    "Ravana accuses him of accepting a bribe. The driver explains his profession. He must know the ground, the condition of the horses, the turns of the battle and the changes in his master’s face. He withdrew to give them all time to recover. Ravana gives him an ornament and asks to be taken back.",
+    "On the other side Rama stands absorbed in thought, tired from fighting. Agastya comes to him with the [Aditya Hrudayam](/stotrams/aditya-hrudayam). He directs his attention to the sun which rises on both armies. Rama purifies himself, recites the hymn and takes up his bow again."
+   ],
+   "reference": "102–105",
+   "people": [
+    "Matali",
+    "Rama",
+    "Ravana",
+    "Agastya"
+   ]
+  },
+  {
+   "id": "last-arrow",
+   "heading": "The arrow that returns to the quiver",
+   "paragraphs": [
+    "Rama asks Matali to drive straight at Ravana, then catches himself. What instruction can he give the driver of Indra? The two cars turn, close, separate and meet so nearly that the horses face one another. Each archer tries to cut down the other’s standard.",
+    "An arrow takes off a head of Ravana. Another appears in its place. The same thing happens again. Rama considers the weapons that killed Khara and Vali, pierced the trees and troubled the sea. Why are they failing him here?",
+    "Matali asks why he is still answering his enemy blow for blow. The moment has come for the weapon of Brahma. Rama takes the arrow Agastya gave him. The wind is in its flight, fire and sun in its point, the weight of mountains in its body. It enters Ravana’s chest, passes into the earth and returns to the quiver. The bow slips from the king’s hand."
+   ],
+   "reference": "106–108",
+   "people": [
+    "Rama",
+    "Vali",
+    "Ravana",
+    "Khara",
+    "Agastya",
+    "Matali"
+   ]
+  },
+  {
+   "id": "mandodari",
+   "heading": "Who will perform the funeral?",
+   "paragraphs": [
+    "Vibhishana mourns the brother who would not listen to him. The women come out of Lanka looking among the bodies. Mandodari remembers a man before whom even the gods had reason to tremble. At first she can scarcely believe a human prince could have brought him down.",
+    "She recalls the signs she should have understood, particularly the arrival of one vanara across an impassable sea. She thinks too of Sita, living on the ground while Ravana possessed everything his wives could offer. The restraint by which he had once mastered his senses has given way to their mastery over him.",
+    "When Vibhishana hesitates to honour a man guilty of such acts, Rama tells him their hostility ended with Ravana’s death. The dead man is as much his responsibility as Vibhishana’s. The household brings the materials for the rites. Only after the funeral does Lakshmana install the new king in Lanka."
+   ],
+   "reference": "109–112",
+   "people": [
+    "Mandodari",
+    "Rama",
+    "Lakshmana",
+    "Sita",
+    "Ravana",
+    "Vibhishana"
+   ]
+  },
+  {
+   "id": "sita-fire",
+   "heading": "The first favour Hanuman asks",
+   "paragraphs": [
+    "Hanuman goes to the grove with the news. For a while Sita cannot speak. She can think of no gift equal to what he has brought her. He asks for leave to punish the guards who tormented her. She refuses. They served under orders. She tells him a story about a bear who kept faith with a man who had betrayed him. Who, she asks, has never done wrong?",
+    "Her one wish is to see Rama. Vibhishana comes with orders for a bath and fine garments. She would prefer to go as she is. When her litter approaches, attendants start beating a way through the crowd. Rama stops them. These are his own people. Let her come on foot where they can see her.",
+    "Before them all he tells her he has avenged the injury to his house. He speaks of the time she has lived under another man’s roof and tells her she is free to go where she wishes. Sita asks why he did not send word of this decision through Hanuman. She could have spared the army its losses. What power had she over the body carried away by force? Her heart was her own.",
+    "She turns to Lakshmana and asks him to prepare a fire. He looks to his brother. Receiving no sign to stop, he builds it. Sita walks around Rama, calls on Agni to witness her fidelity and enters the flames."
+   ],
+   "reference": "113–116",
+   "people": [
+    "Rama",
+    "Lakshmana",
+    "Sita",
+    "Hanuman",
+    "Vibhishana"
+   ]
+  },
+  {
+   "id": "agni",
+   "heading": "The fathers who come to the field",
+   "paragraphs": [
+    "The gods ask Rama how he can stand by while Sita enters the fire. He understands himself to be a man, Dasharatha’s son, he says. Let them tell him who he is. Brahma names him as Narayana. Agni rises with Sita unhurt and testifies to her constancy.",
+    "Rama says he knew her fidelity and wanted the worlds to know it. The explanation comes after Sita has spoken and acted. The reader who goes on to [Uttara Kanda](/ramayana/uttara-kanda#sita-exile) will hear how little protection even this public witness affords her.",
+    "Dasharatha appears. Rama asks his father to withdraw the words with which he repudiated Kaikeyi and Bharata. The old king embraces Lakshmana and speaks to Sita. When Indra offers a boon, Rama asks that the vanaras and bears who died for him rise again and that food and water be abundant wherever they go. The companions get to their feet as if waking from sleep."
+   ],
+   "reference": "117–120",
+   "people": [
+    "Dasharatha",
+    "Kaikeyi",
+    "Rama",
+    "Bharata",
+    "Lakshmana",
+    "Sita"
+   ]
+  },
+  {
+   "id": "homecoming",
+   "heading": "Sita asks to stop at Kishkindha",
+   "paragraphs": [
+    "Vibhishana wants his guests to rest and accept the hospitality of Lanka. Rama can think only of Bharata counting the days. Pushpaka can take them home quickly. Sugriva, Vibhishana and the vanaras ask to see Ayodhya and the consecration. The whole company boards.",
+    "Rama points out the locations of the battles below, the bridge, the shore and the mountain from which Hanuman leapt. At Kishkindha Sita asks that Tara and the wives of the vanara chiefs be brought with them. The women join the journey. From above, Rama and Sita can see the place where Jatayu fell and the dwelling from which she was taken.",
+    "At Bharadvaja’s hermitage Rama asks about Ayodhya. He also asks for fruit and honey to appear on the trees along the remaining road. An army that went out to find Sita will have enough to eat on its way into his home country."
+   ],
+   "reference": "121–124",
+   "people": [
+    "Rama",
+    "Bharata",
+    "Sita",
+    "Sugriva",
+    "Tara",
+    "Hanuman"
+   ]
+  },
+  {
+   "id": "nandigrama",
+   "heading": "One last errand for Hanuman",
+   "paragraphs": [
+    "Go first to Guha, Rama tells Hanuman. Then go to Nandigrama. Tell Bharata everything and watch his face as he hears it. Years in possession of a prosperous kingdom might make a man reluctant to surrender it. If Bharata wants to keep it, Rama would have him do so.",
+    "Hanuman finds a man dressed in bark and skins, thin from observance, ruling in the presence of a pair of sandals. At the news Bharata falls unconscious. He recovers, embraces the messenger and wants to know how his brother came to be friends with vanaras. Once again Hanuman tells the story, this time to someone who last saw Rama at Chitrakuta.",
+    "As the reception party waits, Bharata begins to fear he has been teased by a vanara. Hanuman points out the dust and the noise of the travellers stopping at the trees. The car comes in sight. Bharata takes the sandals back to the feet that wore them and gives an account of the kingdom he has held in trust."
+   ],
+   "reference": "125–127",
+   "people": [
+    "Rama",
+    "Bharata",
+    "Guha",
+    "Hanuman"
+   ]
+  },
+  {
+   "id": "coronation",
+   "heading": "The water gathered for a second coronation",
+   "paragraphs": [
+    "The brothers have their matted hair cut. The queens attend to Sita and the women who have travelled with her. Bharata takes the reins of Rama’s chariot. The streets prepared for a prince fourteen years earlier fill with people again.",
+    "Vanara messengers bring water from the seas and rivers. Vasishtha and the priests seat Rama and Sita together for the consecration. Gifts pass from the royal couple to their friends. Sita looks from the pearl necklace in her hands to Rama and then to the vanaras. He invites her to give it to the one whose qualities she most honours. She places it on Hanuman.",
+    "The book closes with an account of the prosperity of Rama’s reign and the blessings associated with hearing the poem. A recitation can end here, with the long-delayed installation complete. In the received seventh book, the first visitors to the new court have much to tell Rama about the enemy he defeated."
+   ],
+   "reference": "128",
+   "people": [
+    "Rama",
+    "Bharata",
+    "Vasishtha",
+    "Sita",
+    "Hanuman"
+   ]
+  }
  ],
- "readingMap":[[1,8,"Two camps prepare","Hanuman is honoured, the march begins and Ravana consults his ministers."],[9,20,"Advice and refuge","Vibhishana’s appeals fail; he leaves Lanka and is received by Rama."],[21,22,"Making a crossing","Rama confronts the ocean and Nala organizes the bridge."],[23,30,"Intelligence and reconnaissance","The armies are surveyed and spies report their findings."],[31,36,"Fear within Lanka","Deception is used against Sita; Sarama reassures her; further advice is rejected."],[37,41,"The last approach","The allies survey Lanka and Angada carries Rama’s demand."],[42,50,"The opening battles","Indrajit’s attack, the fallen brothers, Sita’s anguish and Garuda’s intervention."],[51,59,"Lanka’s commanders fight","Successive leaders fall and Ravana enters combat."],[60,67,"Kumbhakarna","His awakening, counsel, battle and death."],[68,72,"More of Ravana’s family falls","Narantaka, Trishiras and Atikaya enter the fighting."],[73,79,"Healing and renewed battle","Hanuman brings medicinal help; further warriors confront the allies."],[80,91,"Indrajit’s deception and defeat","An illusory killing, Vibhishana’s explanation and Lakshmana’s decisive encounter."],[92,98,"Grief and continuing losses","Ravana and Lanka mourn as further commanders die."],[99,104,"The final duel develops","Lakshmana is wounded, healing is sought and Rama and Ravana renew combat."],[105,108,"Ravana’s death","Agastya’s instruction, Matali’s aid and the decisive battle."],[109,112,"Rites and succession","Mourning for Ravana and Vibhishana’s installation."],[113,120,"Sita and the fire","Victory is announced, the painful reunion unfolds, and Agni affirms Sita’s fidelity."],[121,128,"Ayodhya receives its king","The flight home, Hanuman’s message to Bharata, reunion and coronation."]],
- "questions":[{"question":"Who builds the bridge to Lanka?","answer":"Nala directs the work, with the vanara forces supplying materials and building the crossing. The episode is in sarga 22 of this edition."},{"question":"Where is the Aditya Hridaya in the Ramayana?","answer":"In the edition followed here, Agastya’s instruction to Rama appears in Yuddha Kanda 105. Numbering differs in other editions."},{"question":"Does the Ramayana end at the coronation?","answer":"Yuddha Kanda closes with the coronation and its concluding passages. The received seven-book Ramayana continues with Uttara Kanda."}],
- "related":[["Dussehra: victory and its traditions","/festivals/dussehra"],["Diwali: the homecoming tradition","/festivals/diwali"],["Ramayana: Orchestral Journey","/music/ramayana-orchestral"]]
+ "readingMap": [
+  [
+   1,
+   8,
+   "Two camps prepare",
+   "Hanuman is honoured, the march begins and Ravana consults his ministers."
+  ],
+  [
+   9,
+   20,
+   "Advice and refuge",
+   "Vibhishana’s appeals fail; he leaves Lanka and is received by Rama."
+  ],
+  [
+   21,
+   22,
+   "Making a crossing",
+   "Rama confronts the ocean and Nala organizes the bridge."
+  ],
+  [
+   23,
+   30,
+   "Intelligence and reconnaissance",
+   "The armies are surveyed and spies report their findings."
+  ],
+  [
+   31,
+   36,
+   "Fear within Lanka",
+   "Deception is used against Sita; Sarama reassures her; further advice is rejected."
+  ],
+  [
+   37,
+   41,
+   "The last approach",
+   "The allies survey Lanka and Angada carries Rama’s demand."
+  ],
+  [
+   42,
+   50,
+   "The opening battles",
+   "Indrajit’s attack, the fallen brothers, Sita’s anguish and Garuda’s intervention."
+  ],
+  [
+   51,
+   59,
+   "Lanka’s commanders fight",
+   "Successive leaders fall and Ravana enters combat."
+  ],
+  [
+   60,
+   67,
+   "Kumbhakarna",
+   "His awakening, counsel, battle and death."
+  ],
+  [
+   68,
+   72,
+   "More of Ravana’s family falls",
+   "Narantaka, Trishiras and Atikaya enter the fighting."
+  ],
+  [
+   73,
+   79,
+   "Healing and renewed battle",
+   "Hanuman brings medicinal help; further warriors confront the allies."
+  ],
+  [
+   80,
+   91,
+   "Indrajit’s deception and defeat",
+   "An illusory killing, Vibhishana’s explanation and Lakshmana’s decisive encounter."
+  ],
+  [
+   92,
+   98,
+   "Grief and continuing losses",
+   "Ravana and Lanka mourn as further commanders die."
+  ],
+  [
+   99,
+   104,
+   "The final duel develops",
+   "Lakshmana is wounded, healing is sought and Rama and Ravana renew combat."
+  ],
+  [
+   105,
+   108,
+   "Ravana’s death",
+   "Agastya’s instruction, Matali’s aid and the decisive battle."
+  ],
+  [
+   109,
+   112,
+   "Rites and succession",
+   "Mourning for Ravana and Vibhishana’s installation."
+  ],
+  [
+   113,
+   120,
+   "Sita and the fire",
+   "Victory is announced, the painful reunion unfolds, and Agni affirms Sita’s fidelity."
+  ],
+  [
+   121,
+   128,
+   "Ayodhya receives its king",
+   "The flight home, Hanuman’s message to Bharata, reunion and coronation."
+  ]
+ ],
+ "questions": [
+  {
+   "question": "Who builds the bridge to Lanka?",
+   "answer": "Nala directs the work, with the vanara forces supplying materials and building the crossing. The episode is in sarga 22 of this edition."
+  },
+  {
+   "question": "Where is the Aditya Hridaya in the Ramayana?",
+   "answer": "In the edition followed here, Agastya’s instruction to Rama appears in Yuddha Kanda 105. Numbering differs in other editions."
+  },
+  {
+   "question": "Does the Ramayana end at the coronation?",
+   "answer": "Yuddha Kanda closes with the coronation and its concluding passages. The received seven-book Ramayana continues with Uttara Kanda."
+  }
+ ],
+ "related": [
+  [
+   "Dussehra: victory and its traditions",
+   "/festivals/dussehra"
+  ],
+  [
+   "Diwali: the homecoming tradition",
+   "/festivals/diwali"
+  ],
+  [
+   "Ramayana: Orchestral Journey",
+   "/music/ramayana-orchestral"
+  ]
+ ]
 }

@@ -2,6 +2,7 @@ import {getArticle} from '@/lib/content';
 import {hymns,hymnUrl} from '@/lib/hymns';
 import {renderHymnText} from '@/lib/recitation';
 import {getFestivalGuide} from '@/lib/festival-guides';
+import {verseByScene} from '@/lib/ramayana-passages';
 import {getKanda,kandaGuides,ramayanaOverview,ramayanaSources} from '@/lib/ramayana';
 import {getMusic,fullSongs} from '@/lib/music';
 import {getRichMusic} from '@/lib/rich-music';
@@ -58,13 +59,15 @@ function ramayanaMarkdown(kanda?:string){
   if(kanda){
     const guide=getKanda(kanda);
     if(!guide)return null;
-    const sourceKeys=guide.number===7?[guide.sourceKey,'scholarship']:[guide.sourceKey];
+    const sourceKeys=guide.number===7?[guide.sourceKey,'scholarship','uttaraVerse']:guide.number===1?[guide.sourceKey,'gitaPress']:[guide.sourceKey];
     const lines=[
       '# '+guide.title,'','> '+guide.dek,'',
       'Canonical: '+site.url+'/ramayana/'+guide.slug,'',
     ];
     for(const section of guide.sections){
       lines.push('## '+section.heading,'',...section.paragraphs.flatMap(p=>[p,'']));
+      const stanza=verseByScene[section.id]
+      if(stanza)lines.push(...stanza,'')
     }
     lines.push('## Chapter-range guide','');
     for(const row of guide.readingMap)lines.push('- **'+(row.from===row.to?row.from:row.from+'–'+row.to)+': '+row.title+'** — '+row.summary);
