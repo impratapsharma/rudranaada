@@ -9,6 +9,7 @@ const blockers = [
   /\b(?:a guide to the seven-book text should|linking them should make that difference clear|this (?:guide|article|page) should (?:include|explain|mention|link|identify)|the writer should (?:add|include|cite))\b/i
 ];
 const review = [
+  /\b(?:the (?:poet|author|narrator) (?:takes|leads|guides|brings|invites|shows|tells) us|the poet (?:compares|struggles|describes|introduces)|the poem (?:takes us|gives the)|the narrative (?:moves|turns|shifts)|the book allows|the audience we glimpsed)\b/i,
   /\b(?:this (?:guide|article) (?:explores|delves|attributes)|the reader (?:can|should|is asked)|readers should|invites us to|the narrative foundation|in narrative terms|serves as a (?:reminder|testament))\b/i,
   /\bnot (?:just|merely|simply)\b[^.!?]{1,75}\bbut\b/i,
   /^one [^.,!?]{1,38}[,.] (?:one|two|many|heard)\b/i,
@@ -25,6 +26,9 @@ if (process.argv.includes('--test')) {
   assert.equal(classify('A teacher is not just a scholar but a guide.'),'review');
   assert.equal(classify('Rama asks the trees'),undefined);
   assert.equal(classify('Why did Sita refuse Hanuman’s offer?'),undefined);
+  assert.equal(classify('The poet takes us into Ayodhya.'),'review');
+  assert.equal(classify('Valmiki describes the streets of Ayodhya.'),undefined);
+  assert.equal(classify('The poet Valmiki lived in a hermitage.'),undefined);
   console.log('Editorial fixtures passed.');
   process.exit(0);
 }

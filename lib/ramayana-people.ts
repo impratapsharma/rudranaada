@@ -40,7 +40,7 @@ Nala||yuddha-bridge|Vishvakarma’s son speaks up after the ocean names him. He 
 Nila|Neela|yuddha-preparation|A commander trusted to find a route with water, fruit and shelter. The march to the coast depends on choices made ahead of the main army.
 Swayamprabha|Svayamprabha|kishkindha-cave|The guardian of a wondrous underground dwelling feeds the exhausted searchers. She asks them to close their eyes before carrying them beyond a boundary they cannot cross alone.
 Lanka
-Ravana|Ravan Dashagriva Dashanana|aranya-abduction|He waits until the brothers are absent and approaches Sita dressed as a wandering mendicant. The welcome a householder owes a guest gives him the opening he has planned.
+Ravana|Ravan Dashagriva Dashanana|aranya-abduction|He waits until the brothers are absent and approaches Sita dressed as a wandering sage. The welcome a householder owes a guest gives him the opening he has planned.
 Mandodari||yuddha-mandodari|Beside Ravana’s body she remembers the power that once made his defeat seem impossible. Her lament turns to the woman he would not release and the advice he would not take.
 Indrajit|Meghanada Meghnad|yuddha-nikumbhila|Ravana’s son can strike while unseen. At Nikumbhila his enemies gain something more useful than sight of him in the sky. Vibhishana knows where he must go to complete his rite.
 Kumbhakarna|Kumbhakaran|yuddha-kumbhakarna|Awakened for battle, he tells Ravana that counsel should have come before the abduction. He then goes out to fight for the brother whose decision he condemns.

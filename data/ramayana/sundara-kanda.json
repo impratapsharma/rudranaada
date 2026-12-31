@@ -6,16 +6,16 @@
  "title": "Sundara Kanda: Hanuman’s Journey to Lanka and Meeting with Sita",
  "description": "A detailed guide to Valmiki’s Sundara Kanda: the ocean crossing, Sita in Ashoka grove, Rama’s ring, Hanuman’s mission and the return, with chapter references.",
  "dek": "In the Ashoka grove, Hanuman finds Sita guarded by rakshasis. How can he speak to her without frightening her or alerting the guards?",
- "summary": "Sundara Kanda follows Hanuman’s journey to Lanka, his discovery of Sita, their exchange of messages and tokens, his confrontation with Ravana’s forces and his return to Rama. Its central achievement is the restoration of communication between Rama and Sita.",
+ "summary": "Hanuman crosses the sea and finds Sita in the Ashoka grove. He gives her Rama’s ring. Sita sends back a jewel and a message for Rama.",
  "chapterCount": 68,
  "sourceKey": "sundara",
  "editionNote": "The sarga numbers follow K. M. K. Murthy’s edition of Valmiki’s Sundara Kanda. Tulsidas’s Sundar Kand follows a different structure.",
  "sections": [
   {
    "id": "crossing",
-   "heading": "The mountain under Hanuman’s feet",
+   "heading": "Hanuman leaps from Mount Mahendra",
    "paragraphs": [
-    "Hanuman turns east to salute his father, the wind, before facing south. He plants his hands and feet on Mahendra. Water pours from the rock as if a wet cloth were being twisted. Serpents strike the stones. The beings who have been feasting on the mountain leave their vessels where they lie and rise into the air to see what is happening.",
+    "On Mount Mahendra, Hanuman turns east to honour his father Vayu, the wind god. Then he faces south towards Lanka. As he presses his hands and feet against the mountain, water pours out of the rocks like water from a cloth being squeezed. Snakes strike the stones. The guests at a feast on the mountain leave their cups behind and rise into the air to see what is happening.",
     "He tells the vanaras how far he is prepared to go. If Sita is absent from Lanka he will go on to heaven. If he cannot find her even there he will bring Ravana back bound. Then he draws himself in and springs. Trees go up with him, roots and all. For a little distance they travel beside him like relatives seeing a loved one off on a long road.",
     "One by one they fall. Flowers scatter on the water. From above, his arms stretch out like serpents. Down below, the movement of his chest drives the sea apart and exposes creatures ordinarily hidden beneath it."
    ],
@@ -128,9 +128,9 @@
    "id": "sita",
    "heading": "How Hanuman recognises Sita in the Ashoka grove",
    "paragraphs": [
-    "Below him sits a thin woman in a single soiled garment, her hair gathered into one braid. She is surrounded by guards. Hanuman compares her with the woman he glimpsed in the sky above the mountain. He has Rama’s description of the ornaments she was wearing. Some have been hanging on branches so long that their surfaces have changed.",
-    "He accounts for the gaps. The pieces that are absent are the ones that fell among the vanaras. The cloth is of a colour that agrees with the piece dropped with them. Her condition explains why recognition has taken him so long. The poet compares the effort to understanding a passage of learning only imperfectly retained.",
-    "Once he is sure, the scale of Rama’s grief seems entirely reasonable to him. He thinks of the battles already fought on the way to this tree. If the world were turned upside down for the sake of this woman, he thinks, it would be worth it. He still has no way to let her know anyone has come."
+    "Hanuman looks down from the tree. A thin woman sits among the guards. Her clothes are dirty and she wears her hair in a single braid. Could this be the woman he saw Ravana carrying through the sky? Hanuman remembers how Rama described Sita’s jewellery. He can see some of those ornaments hanging from the branches.",
+    "Hanuman knows where the missing jewels are. Sita dropped them as Ravana carried her over the vanaras. Even the cloth she wrapped them in matches the colour of the clothes she is wearing now.",
+    "Now Hanuman is sure he has found Sita. Seeing how much she has suffered, he understands why Rama is so eager to rescue her. How can he let her know that Rama has sent him?"
    ],
    "reference": "15–17",
    "people": [
@@ -327,7 +327,7 @@
    "heading": "Jambavan recognises Hanuman’s roar",
    "paragraphs": [
     "Jambavan hears the roar and judges from its exuberance that the search has succeeded. The vanaras run from height to height waving branches and garments. Hanuman lands, bows to the elders and gives them the essential news. He has seen Sita. Only then can they settle down to hear the journey.",
-    "At Jambavan’s request Hanuman tells the story again. What occupied a reader for most of the book becomes a report delivered on a mountain. His companions hear about the woman in the grove, the king, the fighting and the fire. He thinks they have the strength to defeat Lanka themselves.",
+    "Jambavan asks Hanuman to tell them what happened in Lanka. Hanuman describes his meeting with Sita in the Ashoka grove, his fight with the rakshasas and the fire that spread through the city. He believes the vanaras gathered on the mountain could defeat Ravana’s army themselves.",
     "Angada takes up the idea. How can they go back without Sita after finding her? Jambavan reminds them of their commission. Rama must hear what has happened and decide how to act. The company turns towards Kishkindha."
    ],
    "reference": "57–60",
@@ -360,9 +360,9 @@
    "id": "jewel",
    "heading": "Rama recognises Sita’s jewel",
    "paragraphs": [
-    "Hanuman bows towards the south. He tells Rama where Sita is, who surrounds her, how she lives and how long she believes she can endure it. He places the jewel in Rama’s hands. Rama remembers Janaka giving it at the wedding and his own father at that gathering.",
-    "He presses it to his heart. Sita says she can live a month. He can scarcely bear an hour. Tell me again, he asks, what did she say? Hanuman repeats the story of the crow and the words she sent for Lakshmana. He recalls her anxiety over the crossing and the assurances he gave her.",
-    "The book ends with the messenger still speaking. A traveller who set out with a ring and no certain knowledge of his destination has come back with the address of a single tree, a deadline and the words of the person waiting there."
+    "Hanuman bows towards Lanka and tells Rama that he has found Sita in the Ashoka grove. He describes the guards watching her and places her jewel in Rama’s hands. Rama remembers Janaka giving Sita the jewel at their wedding. He thinks of his own father, Dasharatha, who was there too.",
+    "Rama holds the jewel to his chest. Sita has said she can wait one more month. Rama says he can hardly bear another hour without her. He asks Hanuman to repeat her words.",
+    "Hanuman tells Rama about the crow at Chitrakuta and passes on Sita’s message to Lakshmana. He also tells them what worried Sita most. How would Rama and Lakshmana cross the sea? Hanuman had promised her that he could carry them both on his shoulders."
    ],
    "reference": "65–68",
    "people": [

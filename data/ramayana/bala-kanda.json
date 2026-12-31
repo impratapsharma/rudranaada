@@ -6,19 +6,19 @@
  "title": "Bala Kanda: Rama’s Birth, Vishvamitra and Sita’s Marriage",
  "description": "Read Bala Kanda through Rama’s birth, Vishvamitra’s stories, Ahalya, the breaking of Shiva’s bow and the marriages at Mithila, with chapter references.",
  "dek": "Vishvamitra comes to Ayodhya with an unexpected request. He wants the young Rama to protect his sacrifice. The journey will take Rama and Lakshmana to Mithila, where Janaka keeps Shiva’s bow.",
- "summary": "Bala Kanda is the first book of the Valmiki Ramayana. It frames the telling of the poem, introduces Ayodhya and Rama’s birth, follows Rama and Lakshmana with Vishvamitra, and culminates in the marriages at Mithila and Rama’s encounter with Parashurama.",
+ "summary": "Dasharatha, the king of Ayodhya, has four sons. Rama and Lakshmana go with Vishvamitra to protect his sacrifice. At Mithila, Rama breaks Shiva’s bow and marries Sita.",
  "chapterCount": 77,
  "sourceKey": "bala",
  "editionNote": "Sarga numbers follow Desiraju Hanumanta Rao’s edition.",
  "sections": [
   {
    "id": "poem-begins",
-   "heading": "The first audience for Rama’s story",
+   "heading": "How Valmiki began the Ramayana",
    "paragraphs": [
-    "Valmiki has a particular difficulty for Narada. Courage is easy enough to recognise in a warrior. But can the same man be gentle, grateful for a kindness, true to a promise, master of his anger and terrifying when he does take up arms? And is there anyone like that alive in the world today? Narada pauses before he names Rama. Then, in the space of a single sarga, he tells almost the whole story.",
-    "A little later, on the way to bathe, Valmiki stops beside the Tamasa. He points out the clear water to his pupil Bharadvaja. A pair of krauncha birds are together on the bank. A hunter shoots the male. The surviving bird cries out, and the sage, who a moment ago was admiring the river, finds himself pronouncing a curse.",
-    "On the way home he keeps turning over what he has said. The words have fallen into equal measures. They could be sung to strings. Brahma directs him to tell Rama’s story in this metre, and Valmiki must find voices to carry it beyond the hermitage.",
-    "Two boys learn the poem. Ascetics listening to Lava and Kusha give them what they own, a water pot, a garment, a seat of grass. When the boys sing in Ayodhya, Rama invites his brothers to listen. For much of the epic we will know more about the man on the throne than he yet knows about the singers."
+    "One day, Valmiki asks Narada if he knows anyone who always keeps his word, remembers a kindness and controls his anger. Can such a man also be a brave warrior whom enemies fear in battle? Narada says he knows someone who has all these qualities. His name is Rama. Narada then tells Valmiki about Rama’s life.",
+    "Later, Valmiki goes to the Tamasa River with his student Bharadvaja. As they stand by the clear water, Valmiki sees a pair of krauncha birds on the bank. A hunter shoots the male. When Valmiki hears the other bird cry out, he curses the hunter.",
+    "On his way home, Valmiki thinks about the words he spoke in anger. To his surprise, they form a verse. Each of its four parts has the same number of syllables. Brahma asks Valmiki to tell Rama’s story in verses like this one.",
+    "Valmiki teaches the Ramayana to two boys, Lava and Kusha. The sages who hear them sing give them what they have, including a water pot, a piece of cloth and a mat of grass. Later, when the boys sing in Ayodhya, Rama calls his brothers to listen. He does not yet know that the boys are his own sons."
    ],
    "reference": "1–4",
    "people": [
@@ -32,10 +32,12 @@
   },
   {
    "id": "birth",
-   "heading": "Dasharatha seeks an heir",
+   "heading": "Ayodhya and King Dasharatha",
    "paragraphs": [
-    "The poet takes us into Ayodhya along roads broad enough for processions, past the workshops, merchants, storehouses and defences. He introduces the king’s ministers by name. They know what comes into the treasury and what leaves it. They can keep a confidence and investigate a charge even when it concerns their own sons.",
-    "The one question this elaborate government cannot settle is who will succeed Dasharatha. In private the king settles on a horse sacrifice and sends for his priests. When the council breaks up, Sumantra stays behind. There is an old prediction he thinks the king ought to hear. It concerns a boy brought up far from any city, in a forest where his father has tried to keep every stranger out."
+    "King Dasharatha ruled Kosala. His capital, Ayodhya, stood on the banks of the Sarayu River. Valmiki describes the city’s wide roads, busy markets and workshops. Merchants came from many places to sell their goods.",
+    "Eight ministers helped Dasharatha run the kingdom. They kept track of how much money the kingdom collected and spent. Dasharatha trusted them to keep his plans secret. If their own sons broke the law, the ministers would punish them too.",
+    "Dasharatha had no son. He worried about who would rule Kosala after him. He called his priests and told them he wanted to perform the Ashvamedha, a ritual in which a horse was sent out to roam for a year.",
+    "After the meeting, Sumantra, one of the eight ministers, stayed behind. He told Dasharatha about a young sage named Rishyasringa who could help him have children."
    ],
    "reference": "5–8",
    "people": [
@@ -47,9 +49,9 @@
    "id": "rishyasringa",
    "heading": "The boy who brought rain to Anga",
    "paragraphs": [
-    "Vibhandaka’s son Rishyasringa has grown up with his father and the routines of their hermitage. In neighbouring Anga the rains have failed. King Romapada is told that if the young ascetic comes to his country the drought will break. No one is eager to explain the proposal to Vibhandaka.",
-    "Women of the court go into the forest. Rishyasringa welcomes them as the only kind of visitor he can imagine, other ascetics. They offer him sweets which he takes for remarkably good fruit. After they leave, the places where he used to occupy himself no longer hold his attention. When they return, he goes with them. Rain falls in Anga.",
-    "Rishyasringa marries Shanta. By the time Dasharatha travels to his friend Romapada’s court, the stranger whom it took such trouble to bring to Anga must be persuaded to leave it again. This time the invitation is made openly. The young couple travel together to Ayodhya."
+    "Rishyasringa grew up in a forest with his father, the sage Vibhandaka. He had never met anyone else. In the nearby kingdom of Anga, a long drought had left the people desperate for rain. King Romapada’s advisers told him that it would rain if Rishyasringa came to Anga. They feared that his father would be angry if they took him away.",
+    "Some women from the king’s court went to the forest. Rishyasringa thought they were sages like his father. He welcomed them and tasted the sweets they brought. He thought he had never eaten such delicious fruit. After they left, he missed their company. When they returned, he went with them. As soon as he reached Anga, it began to rain.",
+    "Rishyasringa married Shanta. Dasharatha went to Anga to visit his friend Romapada and invited the couple to Ayodhya. Rishyasringa and Shanta travelled back with him."
    ],
    "reference": "9–11",
    "people": [
@@ -64,10 +66,10 @@
    "id": "payasa",
    "heading": "How the offering is divided",
    "paragraphs": [
-    "On the northern bank of the Sarayu, Vasishtha has work for builders, cooks, scholars and performers. Rooms have to be built before kings arrive. Food is to be given with courtesy, even when the people asking for it are of little consequence to the hosts. The horse returns after a year and the rites proceed.",
-    "While Rishyasringa prepares the offering for sons, the gods put a complaint to Brahma. Ravana had asked for protection against powerful orders of beings. In his contempt for human strength he had left men out. Vishnu agrees to be born in Dasharatha’s house. Elsewhere the gods begin to provide the companions who will one day meet him in the forest.",
-    "From the fire comes a figure carrying a covered vessel of payasa. Dasharatha gives half to Kausalya, half of what remains to Sumitra, then a share to Kaikeyi. After a moment’s thought he takes the last portion back to Sumitra. The order is worth following with the vessel in mind. Sumitra receives it twice.",
-    "Kausalya bears Rama, Kaikeyi bears Bharata and Sumitra bears Lakshmana and Shatrughna. The boys grow up in pairs. Rama will scarcely eat without Lakshmana. Shatrughna follows Bharata. When the king begins to consult his advisers about marriages, a visitor arrives with a quite different use for his eldest son."
+    "Vasishtha asked the builders to prepare rooms for the visiting kings on the north bank of the Sarayu. He told those serving food to treat every guest with respect. A year after the horse left Ayodhya, it returned and the priests performed the Ashvamedha.",
+    "Rishyasringa then began a second ritual to help Dasharatha have sons. Meanwhile, the gods went to Brahma for help against Ravana. Ravana had asked Brahma to protect him from the gods and other powerful beings. He thought humans were too weak to harm him, so he had left them out. Vishnu agreed to be born as a son of Dasharatha.",
+    "A divine being rose from the fire carrying a bowl of payasa, a sweet milk pudding. Dasharatha gave half to Kausalya. He gave Sumitra half of what was left. He divided the rest between Kaikeyi and Sumitra. So Sumitra received two portions.",
+    "Kausalya gave birth to Rama, Kaikeyi to Bharata, and Sumitra to twins, Lakshmana and Shatrughna. As the boys grew up, Rama and Lakshmana were always together. Rama hardly ate a meal without Lakshmana beside him. Shatrughna was just as close to Bharata. One day, while Dasharatha was discussing his sons’ marriages with his advisers, Vishvamitra arrived."
    ],
    "reference": "12–18",
    "people": [
@@ -83,8 +85,8 @@
    "id": "vishvamitra",
    "heading": "Why Dasharatha offers to go in Rama’s place",
    "paragraphs": [
-    "Vishvamitra asks for ten nights of Rama’s time. At the very moment his sacrifice approaches completion, Maricha and Subahu come to defile it. Bound by the discipline of the rite, he will not spend its strength on a curse. He wants the young prince to stand guard.",
-    "Dasharatha has offered in advance to do whatever the sage asks. Now he begins bargaining. Rama is still a boy. The king will go himself with a whole army. Who are these enemies? At the mention of Ravana even that brave offer begins to come apart. Vasishtha intervenes. He recalls both the promise the king has made and the weapons Vishvamitra already commands. A man who possesses such resources has a reason for wanting the boy.",
+    "Vishvamitra asks Dasharatha to send Rama with him for ten nights. Each time the sage is about to finish his sacrifice, two rakshasas, Maricha and Subahu, spoil it. Vishvamitra has taken a vow that prevents him from cursing them during the ceremony. He needs Rama to stand guard.",
+    "Dasharatha has already promised to give Vishvamitra whatever he asks for. But Rama is still a boy. Dasharatha offers to go himself with his army. When he learns that Maricha and Subahu serve Ravana, he doubts that even his army can stop them. Vasishtha reminds him of his promise. He assures the king that Vishvamitra knows how to use the divine weapons and can protect Rama.",
     "Rama and Lakshmana leave with the sage. Before they are far from home, on the bank of the Sarayu, Vishvamitra gives Rama the disciplines called Bala and Atibala. That evening the princes sleep on grass. In the morning their teacher wakes Kausalya’s son for the duties of dawn."
    ],
    "reference": "19–22",
@@ -117,7 +119,7 @@
    "id": "siddhashrama",
    "heading": "Six nights at Siddhashrama",
    "paragraphs": [
-    "The place they are to protect has already seen a remarkable sacrifice. Here Vishnu as Vamana asked Bali for as much land as three steps would cover. Vishvamitra tells the story before entering the silence required of the officiant. For the duration of the vow the boys must get their instructions from the other ascetics.",
+    "At Siddhashrama, Vishvamitra tells the brothers how Vishnu once appeared here as Vamana. Vamana asked King Bali for as much land as he could cover in three steps. Vishvamitra must now remain silent for six days while he performs the sacrifice. The other sages tell Rama and Lakshmana when to stand guard.",
     "For five days and nights they keep watch. On the sixth the fire flares up and the air fills with noise. Rama uses a weapon that hurls Maricha out to sea alive. Subahu dies. Years later, when Ravana comes to [ask a favour of Maricha](/ramayana/aranya-kanda#maricha), the survivor will remember exactly what a boy with a bow could do.",
     "The brothers ask what service remains. The sages are going to a sacrifice in Mithila. There is a bow there, they add, which Rama might like to see."
    ],
@@ -182,9 +184,9 @@
    "id": "vishala",
    "heading": "Diti’s broken vow",
    "paragraphs": [
-    "At Vishala the story turns from the river to the rivalry of two mothers’ children. Vishvamitra tells of the churning of the ocean, the dangers that rose before the nectar and the struggle for possession of it. Diti, bereaved of sons, asks Kashyapa for a child who can kill Indra.",
+    "At Vishala, Vishvamitra tells the brothers how the devas and asuras churned the ocean together. When the nectar of immortality appeared, they fought over it. Diti lost her sons in the fighting. She asked her husband Kashyapa for a son strong enough to kill Indra.",
     "Her wish depends on a long observance. Indra himself comes to wait upon her, bringing fuel, water and roots. Near the end she tells him how little time is left and speaks of making peace between him and the child. Then, exhausted, she falls asleep in a posture that breaks the conditions of her vow.",
-    "Indra enters her womb and divides the foetus. When the pieces cry out he tells them not to weep. Diti wakes and pleads for them. The account connects his words with the name of the Maruts, the storm gods. The sons who were to destroy Indra will have a place beside him."
+    "Indra enters Diti’s womb and cuts the unborn child into pieces. He hears them crying and asks them to stop. Diti wakes up and begs him to spare her children. Valmiki links the name of the Maruts, the gods of the storm, to the words Indra spoke to them. They become Indra’s companions."
    ],
    "reference": "45–47",
    "people": [
@@ -196,7 +198,7 @@
    "heading": "The first question Shatananda asks",
    "paragraphs": [
     "There is a hermitage outside Mithila, old and apparently unoccupied. Vishvamitra explains why no one can see the woman who lives there. Indra came to Ahalya in Gautama’s likeness. In this telling she recognised him. Gautama returned before Indra could get clear of the hermitage and pronounced a curse upon each of them.",
-    "For Ahalya there were years of penance, sustained by air, lying in ashes, hidden from the sight of those who came there. The familiar image of a woman turned to stone belongs to other tellings. Here the poet struggles to describe a living presence coming into view, like the brilliance of the sun seen in water.",
+    "For years Ahalya lay in the ashes, living on air alone. No one who came to the hermitage could see her. When Rama and Lakshmana finally see her, Valmiki compares her radiance to sunlight reflected in water. In some later versions of the story, Ahalya turns to stone.",
     "Rama and Lakshmana touch her feet. She gives them water for theirs. Gautama returns. Later, at Janaka’s court, the priest Shatananda learns where the visitors have been. He is Ahalya’s son. Did his mother receive Rama? Has she been reunited with his father? Only after he has his answers does he begin the long story of Rama’s teacher."
    ],
    "reference": "48–50",
@@ -343,7 +345,7 @@
    1,
    4,
    "The making and singing of the epic",
-   "Valmiki’s question, Narada’s answer, the origin of poetic speech and the poem’s singers."
+   "Valmiki asks Narada about Rama. Later he teaches the Ramayana to Lava and Kusha."
   ],
   [
    5,

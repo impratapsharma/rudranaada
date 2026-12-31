@@ -9,6 +9,17 @@ Use this checklist for articles, epic guides, dictionaries, translations, festiv
 - Verify dates, kinship, names, places and direct speech. Never invent a quotation, private thought or motive. Check Sanskrit and transliteration against the source. Mark translations and paraphrases accurately. If a detail cannot be verified, omit it or state the uncertainty.
 - Check existing pages for a fuller account. Link to the relevant passage and avoid publishing another introduction with the same opening.
 
+## Plain English for stories
+
+Write as if you were telling the story to a family member who has never heard it. Check a paragraph by asking what happened, who did it and why. If a child would need you to translate your English into simpler English, rewrite it.
+
+- Begin with the person or place. Write “King Dasharatha ruled Kosala. His capital was Ayodhya.” Avoid “The poet takes us into Ayodhya.”
+- When it matters whose account you are using, name Valmiki, Vyasa or the actual author. For example, “Valmiki describes the city’s wide roads, busy markets and workshops.” Check that attribution. Never replace every occurrence of “poet” with one name.
+- Use everyday verbs. “The ministers would punish even their own sons if they broke the law” is clearer than “They could investigate a charge even when it concerned their own sons.”
+- Explain who people are when they first appear. Repeat the name when “he” or “she” could refer to two people. Explain an unfamiliar term where it appears, such as “payasa, a sweet milk pudding”.
+- Give each sentence one main job. Keep cause and effect together. Combine short fragments when they sound choppy. Preserve the telling details, the source’s meaning and the order of events.
+- Read the entire section, including its summary and the link to the next scene. Remove commentary about how the author guides the reader. Keep differences between traditions clear. Put technical notes about editions in the sources.
+
 ## Writing the page
 
 Use plain English. Read the opening aloud. A child should be able to follow the events, and a returning reader should be able to find a particular passage.

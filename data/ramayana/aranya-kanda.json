@@ -6,17 +6,17 @@
  "title": "Aranya Kanda: Forest Life, Sita’s Abduction and the Search",
  "description": "Explore Aranya Kanda from Dandaka and Panchavati to the golden deer, Sita’s abduction, Jatayu, Kabandha and Shabari, with chapter references.",
  "dek": "On the banks of the Godavari, Lakshmana builds a home for the three exiles. One day Sita sees a golden deer among the trees.",
- "summary": "Aranya Kanda is the forest book of the Valmiki Ramayana. Rama, Sita and Lakshmana visit hermitages and settle at Panchavati. Conflict with Shurpanakha and Khara leads toward Ravana’s plot, the golden deer and Sita’s abduction. Rama’s search then brings him to Jatayu, Kabandha, Shabari and the threshold of Kishkindha.",
+ "summary": "Rama, Sita and Lakshmana make a home at Panchavati. Ravana tricks the brothers into leaving Sita alone and carries her away. As they search for her, Rama and Lakshmana meet Jatayu, Kabandha and Shabari.",
  "chapterCount": 75,
  "sourceKey": "aranya",
  "editionNote": "Sarga numbers follow Desiraju Hanumanta Rao’s edition.",
  "sections": [
   {
    "id": "dandaka",
-   "heading": "Who rules in the forest?",
+   "heading": "The sages of Dandaka ask Rama for protection",
    "paragraphs": [
-    "The first people the travellers meet in Dandaka live in a clearing bright with sacrificial fires. There are ladles, water jars, bark garments drying, heaps of fruit and deer moving about without fear. The residents press close to see the strangers. They have been expecting something from Rama that he thought he left behind in Ayodhya.",
-    "A king, they tell him, has authority over them wherever he lives. They have put down the means of punishing an aggressor. Their anger is under discipline. In a place where each householder has agreed to this restraint, who will answer for what happens when an armed man comes among them? They give the travellers fruit and roots and lay their claim before the eldest prince."
+    "When Rama, Sita and Lakshmana enter the Dandaka forest, they come to a clearing where sages live. Fires burn at the altars. Clothes made of tree bark hang out to dry. Deer wander freely among the huts.",
+    "The sages welcome the three visitors with fruit and roots. They ask Rama to protect them. They have given up weapons and have vowed to control their anger. Who will defend them if someone attacks? They remind Rama that a king must protect his people wherever they live, even in the forest."
    ],
    "reference": "1",
    "people": [
@@ -163,7 +163,7 @@
    "paragraphs": [
     "Khara sends fourteen fighters with his sister. She points out the hut. Rama asks them to withdraw if they value their lives and kills them when they attack. Shurpanakha returns to Khara a second time. If he cannot defend the territory, she tells him, he had better leave it.",
     "Dushana musters the army. On the march a rain of blood falls, the horses stumble and a bird settles on the standard. Khara dismisses each warning. At Panchavati Rama sees indications of a different kind. He tells Lakshmana to take Sita to a cave in the hills and to stay with her regardless of what he hears.",
-    "The poem gives the force at Janasthana as fourteen thousand. Out of the mass of weapons falling on Rama it brings individual opponents into view. Dushana loses his arms as he comes on with his iron club. Trishiras asks Khara for the privilege of going first. When he falls the survivors try to shelter behind Khara himself.",
+    "Valmiki says Khara led 14,000 rakshasas into battle at Janasthana. When Dushana charges at Rama with an iron club, Rama cuts off his arms. Trishiras asks Khara to let him fight Rama next. After Rama kills Trishiras, the surviving rakshasas run to Khara for protection.",
     "Khara breaks Rama’s bow. Rama takes up the one Agastya gave him. By the time Khara tears up a tree to use as a weapon he has lost his chariot and mace. He dies within the space of an afternoon. Sita comes out to meet Rama and embraces him again and again."
    ],
    "reference": "19–30",
@@ -234,7 +234,7 @@
    "paragraphs": [
     "Lakshmana knows his brother’s strength. He also knows what a rakshasa can do with a voice. Sita hears a man in mortal danger and sees another man standing still. The longer Lakshmana holds to his orders the more sinister his refusal appears to her. She accuses him of wanting her for himself or acting for Bharata.",
     "Lakshmana appeals to the forest beings to protect her and leaves, looking back repeatedly. In this account he draws no line at the door. The celebrated Lakshmana Rekha comes from other traditions of the story.",
-    "A mendicant approaches with a staff, umbrella and water vessel. Sita offers a seat, water and food. He praises her beauty with an insistence strange in an ascetic. She gives him the history of the family and asks about his own lineage. He is Ravana, lord of Lanka, and he wants her to come with him.",
+    "A stranger dressed as a wandering sage comes to the hut. He carries a staff, an umbrella and a water pot. Sita offers him a seat, water and food. He keeps praising her beauty. Sita tells him about her family and asks who he is. He reveals that he is Ravana, the king of Lanka, and asks her to come with him.",
     "Sita answers with images of impossible ambition. He might as well try to take the sun and moon in his hands. He throws off the disguise, seizes her and carries her to his chariot. Sita calls out to the river, the trees and the creatures who will still be here when Rama returns."
    ],
    "reference": "45–49",
@@ -316,9 +316,9 @@
    "id": "shabari",
    "heading": "Shabari welcomes Rama and Lakshmana",
    "paragraphs": [
-    "Shabari comes out to meet the brothers, touches their feet and offers water. Rama asks about her observances, her service to her teachers and the fruit of her long discipline. Today, she says, all of it has borne fruit. The teachers who went on ahead had told her that Rama would come. She has gathered forest produce for him.",
+    "Shabari touches the brothers’ feet and offers them water. Rama asks how she has been living and whether she has been able to serve her teachers. Shabari tells him that her teachers had promised her a visit from Rama. She has waited years for this day and has gathered fruit for him.",
     "She wants to show him their old home. Here are the altars where the elders worshipped. Here is the water they called to them when they grew too frail for long pilgrimages. Their wet garments have still not dried. The flowers they offered have not faded. The place preserves the last actions of the people she loved.",
-    "With Rama’s leave she enters the fire and goes to join them. The brothers bathe and continue to Pampa. The woods are in flower. The first thing all this beauty will do is make Rama miss Sita more acutely. On the mountain above the lake, [someone has already seen them coming](/ramayana/kishkindha-kanda#meeting-hanuman)."
+    "With Rama’s permission, Shabari enters the fire to join her teachers. The brothers bathe and walk on to Lake Pampa. The trees are in bloom. Rama wishes Sita were there to see them. From the mountain above the lake, [Sugriva spots the brothers](/ramayana/kishkindha-kanda#meeting-hanuman)."
    ],
    "reference": "74–75",
    "people": [
