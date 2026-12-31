@@ -35,7 +35,7 @@ export const commissioned7:Article={
       "id": "section-2"
     },
     {
-      "heading": "The two branches",
+      "heading": "The children of Dhritarashtra and Pandu",
       "paragraphs": [
         "Dhritarashtra married Gandhari; their hundred sons included Duryodhana and Duhshasana, and their daughter was Duhshala. Dhritarashtra also had a son, Yuyutsu, by a Vaishya woman. Yuyutsu allied with the Pandavas during the war.",
         "Pandu married Kunti and Madri. A curse prevented him from fathering children in the ordinary way. The narrative connects their sons with divine fathers through the boon received by Kunti. Karna, Kunti’s son by Surya before her marriage, was therefore the elder maternal half-brother of the Pandavas."

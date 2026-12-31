@@ -35,7 +35,7 @@ export const commissioned12:Article={
       "id": "section-2"
     },
     {
-      "heading": "The weeks in which a king became a student",
+      "heading": "Yudhishthira seeks Bhishma’s advice on kingship",
       "paragraphs": [
         "The eighteen days of war ended before Bhishma chose to leave his body. Yudhishthira, burdened by the deaths of his relatives and unsure whether he should assume the throne, came to him on Krishna’s advice. The Shanti and Anushasana Parvas preserve the extensive discourse that follows.",
         "Bhishma speaks about kingship, governance, the moral duties of individuals, generosity, liberation and the many dilemmas that arise when good principles collide. The recitation of the Vishnu Sahasranama to Yudhishthira also belongs to this setting in the Anushasana Parva."
@@ -43,7 +43,7 @@ export const commissioned12:Article={
       "id": "section-3"
     },
     {
-      "heading": "The departure described in the epic",
+      "heading": "Bhishma’s death in the Anushasana Parva",
       "paragraphs": [
         "In the closing account of the Anushasana Parva, Bhishma recognizes the chosen time, with Krishna, Yudhishthira and the others gathered around him. His final act is described in yogic and sacred terms. He addresses those present and withdraws his life breath; Ganga mourns her son, and Krishna consoles her.",
         "Ganguli’s translation refers to the month of Magha and the elapsed nights on the bed of arrows. Exact counts and calendar identifications require care across editions and should not obscure the narrative’s emphasis on the time chosen by Bhishma."

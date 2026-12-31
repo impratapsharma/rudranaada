@@ -22,7 +22,7 @@ export const commissioned14:Article={
       "heading": "Four sons of Brahma",
       "paragraphs": [
         "Sanaka, Sanandana, Sanatana and Sanatkumara are the four youthful sages often called the Kumaras. In the Bhagavata Purana (3.12.4) they appear early in Brahma’s creation. They are described as mind-born sons in another passage, when Brahma recalls their wanderings to the gods. Their physical youth is one of the most enduring features of their iconography.",
-        "Brahma asks them to continue the work of creation by producing offspring. They decline. Their desire is directed towards liberation and devotion, and the narrative presents them as committed to celibacy. A kumāra is a boy or youth; in this story childhood becomes the outward form of extremely ancient sages. The following verse describes the anger Brahma experiences at their refusal, leading into the account of Rudra’s appearance. This is one reason the Kumaras are encountered not only in Vishnu’s stories but also near the beginning of Puranic accounts of Shiva."
+        "Brahma asks them to continue the work of creation by producing offspring. They decline. Their desire is directed towards liberation and devotion, and the narrative presents them as committed to celibacy. A kumāra is a boy or youth; in this story childhood becomes the outward form of extremely ancient sages. The following verse describes the anger Brahma experiences at their refusal, leading into the account of Rudra’s appearance."
       ],
       "id": "section-1"
     },

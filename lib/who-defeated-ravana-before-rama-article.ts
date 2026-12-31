@@ -44,7 +44,7 @@ export const commissioned10:Article={
       "id": "section-3"
     },
     {
-      "heading": "What these stories tell us about the boons",
+      "heading": "What protection did Brahma grant Ravana?",
       "paragraphs": [
         "Ravana’s longevity and strength derive in part from the boons he obtained through austerity. Familiar summaries sometimes say he was absolutely invincible until Rama. The episodes in the Uttara Kanda give a more nuanced picture: a mighty king might still be humbled without being killed. The protection against certain classes of beings did not make every encounter a guaranteed victory.",
         "There are traditions of other confrontations too. The stories associated with Bali or Shiva lifting Kailasa have different settings and textual forms. The two incidents here can be located in successive cantos of the Uttara Kanda."

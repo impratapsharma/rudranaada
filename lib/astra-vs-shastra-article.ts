@@ -19,7 +19,7 @@ export const commissioned11:Article={
   "readingMinutes": 3,
   "body": [
     {
-      "heading": "Two Sanskrit terms",
+      "heading": "What do astra and shastra mean in Sanskrit?",
       "paragraphs": [
         "Astra (अस्त्र) normally suggests a missile, something that is discharged, thrown or launched; śastra (शस्त्र) commonly indicates a weapon, particularly a hand-held cutting or striking implement. Both are used more broadly as weapons in Sanskrit literature, so it is not always possible to establish a sharp boundary between them.",
         "One linguistic difficulty is that the word śāstra (शास्त्र), with a long first vowel, looks very similar in English transliteration. It refers to a body of teaching, treatise or authoritative discipline. It should not be confused with śastra, the weapon."
@@ -27,7 +27,7 @@ export const commissioned11:Article={
       "id": "section-1"
     },
     {
-      "heading": "Some examples from the epics",
+      "heading": "Swords, maces and divine missiles in the epics",
       "paragraphs": [
         "The ordinary sword and mace are recognizable pieces of equipment; the bow is the means through which many missiles are sent. Named divine astras have identities associated with gods, cosmic powers and particular boons. The epics often describe them in ways that exceed the capabilities of physical implements.",
         "An arrow associated with a named divine astra combines a tangible missile with a supernatural power within the narrative. The language is flexible: a weapon called a Shakti may be hurled, and the epic may also use general terms for weapons."

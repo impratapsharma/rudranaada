@@ -76,7 +76,7 @@ export const commissioned9:Article={
       "id": "section-2"
     },
     {
-      "heading": "The familiar explanation about social rejection",
+      "heading": "How later retellings explain Krishna’s marriages",
       "paragraphs": [
         "Many retellings explain that captivity could have compromised the women’s standing in their families and that marriage to Krishna restored their social position. This is a meaningful way readers have understood the episode. The Bhagavata’s own verses, however, emphasize the women’s captivity, their wish to marry Krishna and the extraordinary marriages themselves. A specific conversation in which every family refuses its daughter should not be presented as a verbatim account of the chapter."
       ],

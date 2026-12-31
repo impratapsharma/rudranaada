@@ -27,7 +27,7 @@ export const commissioned8:Article={
       "id": "section-1"
     },
     {
-      "heading": "A welcome that Arjuna rejects",
+      "heading": "Why Arjuna rebukes Babruvahana for welcoming him",
       "paragraphs": [
         "Babruvahana comes out with honoured elders, intending to receive his father peacefully. Arjuna rebukes him. He has arrived with the sacrificial horse as a warrior, and regards the king's conciliatory welcome as a failure to observe the demands of his role.",
         "The prince has apparently tried to act with filial respect. Arjuna demands that he act as a king defending his realm. The tension between these obligations is what makes the scene so painful. Then a third person appears: Ulupi, Arjuna’s Naga wife."
@@ -51,7 +51,7 @@ export const commissioned8:Article={
       "id": "section-4"
     },
     {
-      "heading": "Why this story belongs after the war",
+      "heading": "Arjuna’s journey with the sacrificial horse after Kurukshetra",
       "paragraphs": [
         "The encounter is sometimes told as an independent tale of a son who defeats his famous father. Its position in the Ashvamedhika Parva is equally important. The surviving Pandavas are still living with consequences of the decisions made at Kurukshetra. Ulupi’s intervention brings the story of Bhishma back into the generation that follows him."
       ],

@@ -52,7 +52,7 @@ export const commissioned15:Article={
       "id": "section-4"
     },
     {
-      "heading": "Learning the meaning before copying a design",
+      "heading": "Tilaka at the temple and in daily worship",
       "paragraphs": [
         "A tilaka received from a temple priest is an invitation to participate in that particular worship. For a daily practice involving specific mantras or a prescribed sequence of marks, it is good to learn from a family elder or qualified teacher in the relevant tradition. This preserves the meaning of the practice alongside its visible form."
       ],
