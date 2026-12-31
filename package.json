@@ -11,7 +11,10 @@
     "articles:images": "node scripts/generate-article-images.mjs",
     "articles:verify-live": "node scripts/verify-production-article.mjs",
     "articles:smoke": "node scripts/verify-article-images.mjs --slug hanuman-mainaka-surasa-simhika-sundara-kanda",
-    "articles:calendar": "node scripts/test-calendar.mjs"
+    "articles:calendar": "node scripts/test-calendar.mjs",
+    "editorial:check": "node scripts/check-editorial.mjs",
+    "editorial:test": "node scripts/check-editorial.mjs --test",
+    "prebuild": "npm run editorial:test && npm run editorial:check -- --quiet"
   },
   "dependencies": {
     "next": "16.3.3",

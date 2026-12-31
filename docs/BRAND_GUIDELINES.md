@@ -1,9 +1,10 @@
 # RudraNāda Brand & Editorial Bible
 
-**Version:** 1.2
+Read the [editorial guidelines](EDITORIAL_GUIDELINES.md) before writing or publishing.
+**Version:** 1.1
 **Owner:** Pratap Sharma  
 **Status:** Source of truth  
-**Last updated:** 27 December 2026
+**Last updated:** 23 December 2026
 
 > **Ancient in spirit. Contemporary in execution.**
 
@@ -340,40 +341,40 @@ Handle/domain form: **rudranaada**
 
 ## 17. Long-form article standard
 
-Choose the structure that serves the reader, rather than imposing a fixed template.
-For an Itihasa or Purana narrative: open with the story, move through meaningful
-sections in sequence, use illustrations and shlokas when they enrich the narrative,
-and link naturally to characters, places and related stories.
+All long-form editorial content should follow this hierarchy when appropriate:
 
-- Write directly; remove production notes, progress labels, repeated disclaimers,
-  generic summaries, decorative eyebrow labels and forced philosophical conclusions.
-- Use a table of contents when it helps readers navigate a long work.
-- A direct answer or a compact reference table is useful when it meets a real
-  reader need. Do not add “In brief”, key takeaways or FAQs by default.
-- Include FAQs only where they answer distinct, substantive questions that the
-  narrative has not already resolved. Do not repeat them for search extraction.
-- Structured data, canonical URLs and internal navigation should support the
-  publication without dictating its prose.
+1. Direct answer opening
+2. **In brief**
+3. 3–5 key takeaways
+4. Detailed story / explanation
+5. Clear, descriptive H2s
+6. Visual breaks
+7. Internal links
+8. Visible FAQ
+9. Research references
+10. Author attribution
+
+### AI-search principle
+Write sections so a useful paragraph can stand on its own when extracted, without making every paragraph sound like a search snippet.
+
+### FAQ
+Use 5–8 genuinely useful questions for substantial research articles when the topic supports them.
+
+FAQ content is for human clarity and machine extraction. Do not assume FAQ markup creates ranking benefits.
 
 ## 18. Sources
 
-Take ownership of the published account. Verify facts and quotations before
-publication; a bibliography does not make an unsupported claim reliable.
-Keep a concise, collapsed **Edition notes and sources** section at the end of
-long-form narrative pages, after related reading. Exact passage references
-should remain available there. Preserve shloka references adjacent to the
-actual verses where helpful; explain genuinely significant variants in the story.
+Research references should be visible as **plain-text citations/references** on RudraNāda unless there is a strong editorial reason to send the reader away.
 
-Distinguish sources actually consulted from editions merely recommended for
-further reading. Do not claim an edition was checked when only a catalogue
-was available. Prefer primary Sanskrit texts, established translations and
-traditional commentaries; use scholarly sources where useful. Never add
-citations just to signal authority. Keep readers within RudraNāda for the
-main reading journey, while making verification possible.
+Prefer:
+- primary texts;
+- established translations;
+- critical editions;
+- traditional commentaries;
+- reputable academic sources;
+- credible cultural/government institutions.
 
-Explain the common editorial approach once on the About page.
-Apply these standards to new RudraNāda content and gradually revise existing
-pages, beginning with the Mahabharata library and character glossary.
+Sources exist to establish trust, not decorate the article.
 
 ## 19. Author identity
 

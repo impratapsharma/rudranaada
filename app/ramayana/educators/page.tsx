@@ -3,7 +3,7 @@ import Link from 'next/link'
 import {Print} from '../Explorer'
 export const metadata={"title": "Teaching the Ramayana", "description": "Six lessons for secondary school or an introductory literature class. Each takes 40 minutes. Give pairs the linked passages and a sheet of paper. The prompts below can be printed.", "alternates": {"canonical": "/ramayana/educators"}}
 export default function Page(){return <Reading title="Teaching the Ramayana"><p>Six lessons for secondary school or an introductory literature class. Each takes 40 minutes. Give pairs the linked passages and a sheet of paper. The prompts below can be printed.</p>
-<Print/><section><h2>Who gets to tell a wedding story?</h2>
+<Print/><section><h2>How do Janaka and Sita describe the wedding?</h2>
 <p>Read the wedding in Bala Kanda and Sita’s conversation with Anasuya in Ayodhya Kanda. Spend five minutes drawing the two families. Give each pair ten minutes to mark one detail that only appears in their assigned telling.</p>
 <p>For fifteen minutes, exchange accounts. Where does the public account spend time on ancestry? What does Sita remember about her father’s worries? Ask students to explain how the listener shapes what gets told.</p>
 <p>Final ten minutes. Write a museum label for the broken bow using one detail from each account. Check that students distinguish Janaka’s daughters from his nieces and identify who is speaking.</p>

@@ -27,6 +27,7 @@ are preserved as published and are not independent verification of their claims.
 
 RudraNāda's brand and editorial rules live in the repository and should be treated as source-of-truth documentation before changing the website, editorial system, artwork or social identity.
 
+- [Editorial guidelines](docs/EDITORIAL_GUIDELINES.md) for drafting, reviewing, scheduling and publishing content.
 - `docs/BRAND_GUIDELINES.md` — human-facing brand and editorial bible.
 - `docs/DESIGN_SYSTEM.md` — implementation rules for product/UI work.
 - `data/brand-tokens.json` — machine-readable design tokens and guardrails.

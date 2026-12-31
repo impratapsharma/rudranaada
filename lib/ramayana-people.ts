@@ -17,7 +17,7 @@ Sumantra||ayodhya-departure|The charioteer drives the exiles out of the capital.
 Vasishtha|Vasistha Vashishta|ayodhya-coronation|The royal priest directs preparations for Rama’s installation. The very speed with which the city prepares leaves almost no time to reckon with the king’s earlier promises.
 Guha||ayodhya-guha|The Nishada king offers hospitality at the Ganga. Rama declines a royal welcome but asks that the horses, dear to Dasharatha, be fed.
 Lava|Lav Luv|uttara-singers|One of the two singers taught by Valmiki. When the brothers perform at the sacrifice, Rama hears his own history from sons raised far from his court.
-Kusha|Kush|uttara-singers|With Lava he declines the gold offered for their performance. What use would forest dwellers have for money? The question briefly brings their upbringing into the royal assembly.
+Kusha|Kush|uttara-singers|With Lava he declines the gold offered for their performance. What use would forest dwellers have for money?
 Mithila
 Janaka|Siradhvaja Seeradhwaja|bala-marriage|He tells how he found Sita in a furrow while ploughing the sacrificial ground. The formidable bow kept by his house becomes the test for her suitors.
 Sita|Janaki Vaidehi Maithili Siya|sundara-crow|In Lanka she gives Hanuman a story to take back with her jewel. Rama will remember the crow at Chitrakuta and a wound so small that only the two of them would know its significance.
@@ -65,7 +65,7 @@ Mainaka|Mynaka|sundara-mainaka|The mountain rises from the sea to offer Hanuman 
 Surasa||sundara-surasa|She insists that Hanuman enter her mouth. He grows until she opens it wide, then shrinks, darts in and out and claims the condition has been met.
 Simhika|Sinhika|sundara-surasa|Hanuman feels his speed fail before he sees his attacker. She has caught his shadow, drawing him down from the sky.
 Sages and storytellers
-Valmiki|Valmiki Maharshi|bala-poem-begins|He asks Narada whether one living person possesses a long list of virtues. The answer supplies a story. Grief at the killing of a bird gives him a metre in which to tell it.
+Valmiki|Valmiki Maharshi|bala-poem-begins|He asks Narada whether one living person possesses a long list of virtues. Narada names Rama and recounts his life. Grief at the killing of a bird gives him a metre in which to tell it.
 Narada|Narad|bala-poem-begins|His answer to Valmiki gives away much of the plot on the opening pages. The listener knows where the journey leads long before the travellers do.
 Vishvamitra|Vishwamitra Kaushika|bala-vishvamitra|He comes to court asking for Rama’s help at a sacrifice. On the road the prince’s first teacher outside the palace also becomes his guide to the histories of the places they pass.
 Ahalya|Ahalya|bala-ahalya|At a seemingly empty hermitage Vishvamitra tells the princes who lives there. When Ahalya becomes visible again the brothers honour her as their host.
