@@ -36,7 +36,11 @@ export const karnaFamily:Article={
       'In K. M. Ganguli’s translation, Karna strings the bow. The Pandavas are so sure of his skill that they think the contest is as good as over. Before he shoots, Draupadi says she will not choose a Suta as her husband. Karna looks up at the sun and puts the bow aside.',
       'The Critical Edition gives a different account. When Arjuna steps forward dressed as a Brahmana, some of the men around him wonder how he can bend a bow that even Karna and Shalya could not bend. In this version Draupadi never makes that announcement.',
       'Arjuna hits the target. Draupadi later [marries the five Pandavas](/mahabharata/parvas/adi-parva#marriage). She never marries Karna.',
-      'Years later, Krishna tells Karna that if he joins the Pandavas, Draupadi will come to him in a sixth turn. Krishna is speaking privately to Karna. Draupadi is absent from this conversation, and we do not hear her views on the proposal. Karna declines.'
+    ]},
+    {id:'coronation',heading:'Why does Krishna mention Draupadi when he offers Karna the throne?',paragraphs:[
+      'Before the war, Krishna describes how the Pandavas would welcome Karna as their elder brother. He tells Karna who would bring the vessels, herbs and gems for his coronation. In the same passage, he says that Draupadi too would come to him.',
+      'The Sanskrit words “ṣaṣṭhe kāle” mean “at the sixth period”. The word “sixth” describes a time. Krishna does not call Karna Draupadi’s sixth husband.',
+      'Telugu scholar Malladi Chandrasekhara Sastry explains that this was the time set aside for the king to hold court. In his reading, Draupadi would join the other royal women in bringing gifts to honour Karna as king. Karna declined the throne, so the ceremony never took place.'
     ]},
     {id:'sons',heading:'How many sons did Karna have?',paragraphs:[
       'The battle accounts in Ganguli’s translation name at least six sons. They appear at different points in the fighting, so we cannot tell from these passages alone how many children Karna had in all.'
@@ -76,6 +80,8 @@ export const karnaFamily:Article={
   ],
   sources:[
     {label:'Udyoga Parva, Critical Edition 5.138.9–18 and 5.139.5–14',note:'Krishna’s offer and Karna’s reply. Compare K. M. Ganguli, sections 140–141.'},
+    {label:'Udyoga Parva 5.138.15 and K. M. Ganguli, section 140',note:'Ganguli adds “as a wife” in parentheses. Those words are his interpretation. The Sanskrit says that Draupadi will approach Karna.'},
+    {label:'Malladi Chandrasekhara Sastry, Telugu interview, VSK Telangana archives',note:'పురాణ ప్రవచనమే ఆ పుణ్యమూర్తి జీవితం. Sastry explains the sixth period in the context of the royal court. Dr Lakshmi Telidevara also discusses the coronation in “What Did Krishna Offer Karna?”, Indica Today, 20 November 2020.'},
     {label:'Adi Parva, Critical Edition 1.178–179 and Ganguli, section 189',note:'The bow contest. See also V. S. Sukthankar’s introduction to the Adi Parva on the rejection passage.'},
     {label:'Karna Parva, Critical Edition 8.32.40–55 and Ganguli, sections 48, 82 and 84–85',note:'The chariot guards, the different names in the account of Bhima’s fight, Prasena and Vrishasena.'},
     {label:'Shalya Parva, Critical Edition 9.9 and Ganguli, section 10',note:'Nakula’s encounters with Chitrasena, Satyasena and Sushena.'},
