@@ -78,7 +78,8 @@ const originalArticles:Article[]=[
   ],relatedLinks:[{label:'Explore Guru Bodha',href:'/guru'}]}
 ];
 
-export const articles:Article[]=[leaf,gita1866Article,gita121314Article,dhruvaTapasArticle,vishnuSahasranamaOriginArticle,mahishasuramardiniArticle,annapurnaDeviArticle,mahamrityunjayaMantraArticle,gita635Article,vibhishanaSharanagatiArticle,damodaraLilaArticle,hanumanOceanEncountersArticle,gita247Article,ganeshaVighneshwaraArticle,gajendraMokshaArticle,kanakadharaArticle,bhajaGovindamArticle,rasaLilaArticle,dakshinamurtiArticle,neelkanthaArticle,adiShankaracharyaArticle,narasimhaPillarArticle,vishvarupaArticle,hanumanForgotPowersArticle,...researchArticles.filter(article=>article.category!=='Festivals'),...originalArticles];
+import {karnaFamily} from './karna-family-article';
+export const articles:Article[]=[karnaFamily,leaf,gita1866Article,gita121314Article,dhruvaTapasArticle,vishnuSahasranamaOriginArticle,mahishasuramardiniArticle,annapurnaDeviArticle,mahamrityunjayaMantraArticle,gita635Article,vibhishanaSharanagatiArticle,damodaraLilaArticle,hanumanOceanEncountersArticle,gita247Article,ganeshaVighneshwaraArticle,gajendraMokshaArticle,kanakadharaArticle,bhajaGovindamArticle,rasaLilaArticle,dakshinamurtiArticle,neelkanthaArticle,adiShankaracharyaArticle,narasimhaPillarArticle,vishvarupaArticle,hanumanForgotPowersArticle,...researchArticles.filter(article=>article.category!=='Festivals'),...originalArticles];
 
 export const deityHubs=[
   {slug:'krishna',name:'Krishna',description:"Yashoda ties Krishna to a mortar. Years later, Arjuna asks him to drive his chariot."},

@@ -1361,13 +1361,139 @@ export const remainingCharacters:Character[]=[
     ]
   },
   {
+    "slug": "sushena",
+    "name": "Sushena",
+    "sanskrit": "सुषेण",
+    "aliases": "Sushena",
+    "group": "warriors",
+    "role": "Son of Karna",
+    "family": "Brother of Vrishasena.",
+    "story": "He guarded Karna’s chariot and fought Bhima. Nakula killed him on the last day of the war.",
+    "legacy": "",
+    "refs": [
+      [
+        9,
+        "Karna’s sons in battle"
+      ]
+    ],
+    "related": [
+      "karna",
+      "vrishasena"
+    ],
+    "reading": {
+      "label": "Karna’s wives and sons",
+      "href": "/articles/karna-wife-sons-family-mahabharata"
+    }
+  },
+  {
+    "slug": "satyasena",
+    "name": "Satyasena",
+    "sanskrit": "सत्यसेन",
+    "aliases": "Satyasena",
+    "group": "warriors",
+    "role": "Son of Karna",
+    "family": "Brother of Vrishasena.",
+    "story": "He guarded Karna’s chariot. The Shalya Parva describes him fighting Nakula beside Sushena after Chitrasena fell.",
+    "legacy": "",
+    "refs": [
+      [
+        9,
+        "Karna’s sons in battle"
+      ]
+    ],
+    "related": [
+      "karna",
+      "vrishasena"
+    ],
+    "reading": {
+      "label": "Karna’s wives and sons",
+      "href": "/articles/karna-wife-sons-family-mahabharata"
+    }
+  },
+  {
+    "slug": "chitrasena-karna",
+    "name": "Chitrasena (son of Karna)",
+    "sanskrit": "चित्रसेन",
+    "aliases": "Chitrasena",
+    "group": "warriors",
+    "role": "Son of Karna",
+    "family": "Brother of Vrishasena.",
+    "story": "He destroyed Nakula’s chariot. Nakula fought on foot, climbed onto Chitrasena’s chariot and killed him.",
+    "legacy": "",
+    "refs": [
+      [
+        9,
+        "Karna’s sons in battle"
+      ]
+    ],
+    "related": [
+      "karna",
+      "vrishasena"
+    ],
+    "reading": {
+      "label": "Karna’s wives and sons",
+      "href": "/articles/karna-wife-sons-family-mahabharata"
+    }
+  },
+  {
+    "slug": "prasena",
+    "name": "Prasena",
+    "sanskrit": "प्रसेन",
+    "aliases": "Prasena",
+    "group": "warriors",
+    "role": "Son of Karna",
+    "family": "Brother of Vrishasena.",
+    "story": "Karna protected him from Ugrakarman, but Satyaki killed him soon afterwards.",
+    "legacy": "",
+    "refs": [
+      [
+        8,
+        "Karna’s sons in battle"
+      ]
+    ],
+    "related": [
+      "karna",
+      "vrishasena"
+    ],
+    "reading": {
+      "label": "Karna’s wives and sons",
+      "href": "/articles/karna-wife-sons-family-mahabharata"
+    }
+  },
+  {
+    "slug": "bhanusena",
+    "name": "Bhanusena",
+    "sanskrit": "भानुसेन",
+    "aliases": "Bhanusena",
+    "group": "warriors",
+    "role": "Son of Karna",
+    "family": "Brother of Vrishasena.",
+    "story": "Ganguli’s translation names him as the son Bhima killed while Karna’s sons defended their father. The Critical Edition gives the name Satyasena here.",
+    "legacy": "",
+    "refs": [
+      [
+        8,
+        "Karna’s sons in battle"
+      ]
+    ],
+    "related": [
+      "karna",
+      "vrishasena"
+    ],
+    "reading": {
+      "label": "Karna’s wives and sons",
+      "href": "/articles/karna-wife-sons-family-mahabharata"
+    }
+  },
+  {
     "slug": "vrishasena",
+    "reading":{"label":"Karna’s wives and sons","href":"/articles/karna-wife-sons-family-mahabharata"},
     "name": "Vrishasena",
     "sanskrit": "वृषसेन",
     "aliases": "Vrishasena",
     "group": "warriors",
-    "role": "Son of Karna",
-    "family": "",
+    "role": "Eldest son of Karna",
+    "family": "Brother of Sushena and Satyasena.",
     "story": "Fights for the Kauravas and is killed by Arjuna before the final encounter with Karna.",
     "legacy": "",
     "refs": [
